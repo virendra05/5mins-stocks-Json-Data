@@ -1,0 +1,5935 @@
+{
+  "stockName": "BLUESTONE JEWEL LFSTL",
+  "candles": [
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T09:45:00+05:30",
+      "Open": 510,
+      "High": 510,
+      "Low": 510,
+      "Close": 510,
+      "Volume": 0,
+      "PricePercentageChange": 5.88
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T09:55:00+05:30",
+      "Open": 510,
+      "High": 510,
+      "Low": 510,
+      "Close": 510,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T10:00:00+05:30",
+      "Open": 512.45,
+      "High": 527,
+      "Low": 508.1,
+      "Close": 523.15,
+      "Volume": 1776486,
+      "PricePercentageChange": 2.51
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T10:05:00+05:30",
+      "Open": 523.7,
+      "High": 533,
+      "Low": 522,
+      "Close": 531,
+      "Volume": 968142,
+      "PricePercentageChange": 1.48
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T10:10:00+05:30",
+      "Open": 531.1,
+      "High": 534,
+      "Low": 528.2,
+      "Close": 530.5,
+      "Volume": 425732,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T10:15:00+05:30",
+      "Open": 530.75,
+      "High": 532,
+      "Low": 525.75,
+      "Close": 528.35,
+      "Volume": 274716,
+      "PricePercentageChange": -0.41
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T10:20:00+05:30",
+      "Open": 528.35,
+      "High": 530.6,
+      "Low": 527,
+      "Close": 528,
+      "Volume": 157909,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T10:25:00+05:30",
+      "Open": 528.15,
+      "High": 531.7,
+      "Low": 527.6,
+      "Close": 531,
+      "Volume": 148376,
+      "PricePercentageChange": 0.56
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T10:30:00+05:30",
+      "Open": 530.65,
+      "High": 534,
+      "Low": 530.3,
+      "Close": 532.1,
+      "Volume": 237248,
+      "PricePercentageChange": 0.21
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T10:35:00+05:30",
+      "Open": 532,
+      "High": 532.9,
+      "Low": 528.05,
+      "Close": 529.75,
+      "Volume": 116111,
+      "PricePercentageChange": -0.44
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T10:40:00+05:30",
+      "Open": 530,
+      "High": 532,
+      "Low": 529.2,
+      "Close": 530,
+      "Volume": 158593,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T10:45:00+05:30",
+      "Open": 530,
+      "High": 531.4,
+      "Low": 529.1,
+      "Close": 529.6,
+      "Volume": 108749,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T10:50:00+05:30",
+      "Open": 529.6,
+      "High": 530,
+      "Low": 528.75,
+      "Close": 529.15,
+      "Volume": 48964,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T10:55:00+05:30",
+      "Open": 529.25,
+      "High": 530.85,
+      "Low": 528.3,
+      "Close": 528.3,
+      "Volume": 50117,
+      "PricePercentageChange": -0.16
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T11:00:00+05:30",
+      "Open": 528.45,
+      "High": 530.9,
+      "Low": 527.75,
+      "Close": 530.15,
+      "Volume": 127863,
+      "PricePercentageChange": 0.35
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T11:05:00+05:30",
+      "Open": 530.15,
+      "High": 533.5,
+      "Low": 530,
+      "Close": 531.6,
+      "Volume": 92891,
+      "PricePercentageChange": 0.27
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T11:10:00+05:30",
+      "Open": 531.85,
+      "High": 534.95,
+      "Low": 531.7,
+      "Close": 533.75,
+      "Volume": 184318,
+      "PricePercentageChange": 0.40
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T11:15:00+05:30",
+      "Open": 533.95,
+      "High": 535,
+      "Low": 531,
+      "Close": 532.8,
+      "Volume": 86029,
+      "PricePercentageChange": -0.18
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T11:20:00+05:30",
+      "Open": 532.8,
+      "High": 534.8,
+      "Low": 532.5,
+      "Close": 533.8,
+      "Volume": 57081,
+      "PricePercentageChange": 0.19
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T11:25:00+05:30",
+      "Open": 533.85,
+      "High": 542,
+      "Low": 533.55,
+      "Close": 537.6,
+      "Volume": 374786,
+      "PricePercentageChange": 0.71
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T11:30:00+05:30",
+      "Open": 537.6,
+      "High": 539.95,
+      "Low": 537.35,
+      "Close": 539.15,
+      "Volume": 94244,
+      "PricePercentageChange": 0.29
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T11:35:00+05:30",
+      "Open": 539.35,
+      "High": 539.95,
+      "Low": 538.5,
+      "Close": 539.65,
+      "Volume": 68775,
+      "PricePercentageChange": 0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T11:40:00+05:30",
+      "Open": 539.6,
+      "High": 539.8,
+      "Low": 537,
+      "Close": 537.35,
+      "Volume": 85623,
+      "PricePercentageChange": -0.43
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T11:45:00+05:30",
+      "Open": 537.6,
+      "High": 537.75,
+      "Low": 535,
+      "Close": 535.65,
+      "Volume": 68824,
+      "PricePercentageChange": -0.32
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T11:50:00+05:30",
+      "Open": 535.65,
+      "High": 536.95,
+      "Low": 535.45,
+      "Close": 536.7,
+      "Volume": 64957,
+      "PricePercentageChange": 0.20
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T11:55:00+05:30",
+      "Open": 536.7,
+      "High": 540.85,
+      "Low": 535.9,
+      "Close": 540.65,
+      "Volume": 108903,
+      "PricePercentageChange": 0.73
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T12:00:00+05:30",
+      "Open": 540.65,
+      "High": 547.3,
+      "Low": 540.15,
+      "Close": 545,
+      "Volume": 299303,
+      "PricePercentageChange": 0.80
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T12:05:00+05:30",
+      "Open": 545,
+      "High": 548.3,
+      "Low": 544.05,
+      "Close": 547.1,
+      "Volume": 123115,
+      "PricePercentageChange": 0.38
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T12:10:00+05:30",
+      "Open": 547.1,
+      "High": 548.05,
+      "Low": 544.05,
+      "Close": 544.95,
+      "Volume": 120358,
+      "PricePercentageChange": -0.39
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T12:15:00+05:30",
+      "Open": 544.95,
+      "High": 545,
+      "Low": 543.05,
+      "Close": 543.05,
+      "Volume": 67734,
+      "PricePercentageChange": -0.35
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T12:20:00+05:30",
+      "Open": 543.45,
+      "High": 544.75,
+      "Low": 543.05,
+      "Close": 543.55,
+      "Volume": 52418,
+      "PricePercentageChange": 0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T12:25:00+05:30",
+      "Open": 543.7,
+      "High": 545,
+      "Low": 543.4,
+      "Close": 544.45,
+      "Volume": 62080,
+      "PricePercentageChange": 0.17
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T12:30:00+05:30",
+      "Open": 544.9,
+      "High": 546,
+      "Low": 544.25,
+      "Close": 544.25,
+      "Volume": 73066,
+      "PricePercentageChange": -0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T12:35:00+05:30",
+      "Open": 544.5,
+      "High": 545,
+      "Low": 544.15,
+      "Close": 544.7,
+      "Volume": 33214,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T12:40:00+05:30",
+      "Open": 544.55,
+      "High": 545,
+      "Low": 544.15,
+      "Close": 545,
+      "Volume": 32585,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T12:45:00+05:30",
+      "Open": 544.9,
+      "High": 545,
+      "Low": 543.8,
+      "Close": 545,
+      "Volume": 53468,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T12:50:00+05:30",
+      "Open": 545,
+      "High": 546,
+      "Low": 544.05,
+      "Close": 544.4,
+      "Volume": 62105,
+      "PricePercentageChange": -0.11
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T12:55:00+05:30",
+      "Open": 544.4,
+      "High": 545,
+      "Low": 544.35,
+      "Close": 544.7,
+      "Volume": 32995,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T13:00:00+05:30",
+      "Open": 544.75,
+      "High": 545.45,
+      "Low": 544.4,
+      "Close": 544.85,
+      "Volume": 38467,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T13:05:00+05:30",
+      "Open": 544.9,
+      "High": 546.85,
+      "Low": 543.5,
+      "Close": 543.8,
+      "Volume": 99132,
+      "PricePercentageChange": -0.19
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T13:10:00+05:30",
+      "Open": 543.85,
+      "High": 543.85,
+      "Low": 535.8,
+      "Close": 540,
+      "Volume": 164370,
+      "PricePercentageChange": -0.70
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T13:15:00+05:30",
+      "Open": 540,
+      "High": 541.9,
+      "Low": 538.7,
+      "Close": 541.9,
+      "Volume": 73670,
+      "PricePercentageChange": 0.35
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T13:20:00+05:30",
+      "Open": 541.65,
+      "High": 543.4,
+      "Low": 541.65,
+      "Close": 543.3,
+      "Volume": 43124,
+      "PricePercentageChange": 0.26
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T13:25:00+05:30",
+      "Open": 543.3,
+      "High": 544.3,
+      "Low": 542.5,
+      "Close": 543.8,
+      "Volume": 46286,
+      "PricePercentageChange": 0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T13:30:00+05:30",
+      "Open": 543.95,
+      "High": 552,
+      "Low": 543.7,
+      "Close": 546.95,
+      "Volume": 293218,
+      "PricePercentageChange": 0.58
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T13:35:00+05:30",
+      "Open": 546.95,
+      "High": 556.8,
+      "Low": 546.85,
+      "Close": 554,
+      "Volume": 333882,
+      "PricePercentageChange": 1.27
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T13:40:00+05:30",
+      "Open": 554,
+      "High": 564,
+      "Low": 552.4,
+      "Close": 554.7,
+      "Volume": 542475,
+      "PricePercentageChange": 0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T13:45:00+05:30",
+      "Open": 554.65,
+      "High": 558.8,
+      "Low": 554.2,
+      "Close": 557.5,
+      "Volume": 167352,
+      "PricePercentageChange": 0.50
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T13:50:00+05:30",
+      "Open": 557.5,
+      "High": 562,
+      "Low": 557.45,
+      "Close": 560.15,
+      "Volume": 173646,
+      "PricePercentageChange": 0.47
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T13:55:00+05:30",
+      "Open": 560.6,
+      "High": 562.85,
+      "Low": 558,
+      "Close": 558.45,
+      "Volume": 146512,
+      "PricePercentageChange": -0.30
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T14:00:00+05:30",
+      "Open": 558.7,
+      "High": 559.95,
+      "Low": 547.3,
+      "Close": 547.65,
+      "Volume": 212311,
+      "PricePercentageChange": -1.97
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T14:05:00+05:30",
+      "Open": 547.3,
+      "High": 550.1,
+      "Low": 543.6,
+      "Close": 549,
+      "Volume": 174901,
+      "PricePercentageChange": 0.25
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T14:10:00+05:30",
+      "Open": 549.4,
+      "High": 550.7,
+      "Low": 546.5,
+      "Close": 548.9,
+      "Volume": 59959,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T14:15:00+05:30",
+      "Open": 548.9,
+      "High": 554.45,
+      "Low": 548.55,
+      "Close": 553.6,
+      "Volume": 86094,
+      "PricePercentageChange": 0.85
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T14:20:00+05:30",
+      "Open": 553.6,
+      "High": 554.8,
+      "Low": 552.5,
+      "Close": 553.7,
+      "Volume": 59760,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T14:25:00+05:30",
+      "Open": 553.7,
+      "High": 553.8,
+      "Low": 546,
+      "Close": 550,
+      "Volume": 83164,
+      "PricePercentageChange": -0.67
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T14:30:00+05:30",
+      "Open": 549.95,
+      "High": 550.2,
+      "Low": 548.3,
+      "Close": 549.7,
+      "Volume": 31145,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T14:35:00+05:30",
+      "Open": 549.55,
+      "High": 551.95,
+      "Low": 549.1,
+      "Close": 551.85,
+      "Volume": 51433,
+      "PricePercentageChange": 0.39
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T14:40:00+05:30",
+      "Open": 551.95,
+      "High": 552.6,
+      "Low": 550.75,
+      "Close": 552,
+      "Volume": 50436,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T14:45:00+05:30",
+      "Open": 551.8,
+      "High": 554.8,
+      "Low": 551,
+      "Close": 554.2,
+      "Volume": 63912,
+      "PricePercentageChange": 0.40
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T14:50:00+05:30",
+      "Open": 554,
+      "High": 554.25,
+      "Low": 550,
+      "Close": 550.3,
+      "Volume": 56456,
+      "PricePercentageChange": -0.71
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T14:55:00+05:30",
+      "Open": 550.4,
+      "High": 550.5,
+      "Low": 546,
+      "Close": 549.8,
+      "Volume": 98477,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T15:00:00+05:30",
+      "Open": 549.65,
+      "High": 550.95,
+      "Low": 547.75,
+      "Close": 548.6,
+      "Volume": 203136,
+      "PricePercentageChange": -0.22
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T15:05:00+05:30",
+      "Open": 548.75,
+      "High": 549.6,
+      "Low": 544,
+      "Close": 544.8,
+      "Volume": 200092,
+      "PricePercentageChange": -0.70
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T15:10:00+05:30",
+      "Open": 544.8,
+      "High": 546.8,
+      "Low": 542.2,
+      "Close": 544.7,
+      "Volume": 167088,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T15:15:00+05:30",
+      "Open": 544.5,
+      "High": 546.9,
+      "Low": 544,
+      "Close": 544.8,
+      "Volume": 144433,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T15:20:00+05:30",
+      "Open": 544.9,
+      "High": 548.8,
+      "Low": 544.55,
+      "Close": 545.65,
+      "Volume": 149906,
+      "PricePercentageChange": 0.16
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-19T15:25:00+05:30",
+      "Open": 544.65,
+      "High": 546,
+      "Low": 541.25,
+      "Close": 542,
+      "Volume": 167254,
+      "PricePercentageChange": -0.67
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T09:15:00+05:30",
+      "Open": 544.85,
+      "High": 544.85,
+      "Low": 531.35,
+      "Close": 536.35,
+      "Volume": 154699,
+      "PricePercentageChange": -1.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T09:20:00+05:30",
+      "Open": 536.65,
+      "High": 538.2,
+      "Low": 533.15,
+      "Close": 535.8,
+      "Volume": 113785,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T09:25:00+05:30",
+      "Open": 535.8,
+      "High": 541.45,
+      "Low": 535.55,
+      "Close": 540.6,
+      "Volume": 114790,
+      "PricePercentageChange": 0.89
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T09:30:00+05:30",
+      "Open": 540.6,
+      "High": 540.6,
+      "Low": 534.15,
+      "Close": 535.85,
+      "Volume": 82104,
+      "PricePercentageChange": -0.89
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T09:35:00+05:30",
+      "Open": 537.9,
+      "High": 538,
+      "Low": 536.85,
+      "Close": 537.05,
+      "Volume": 23099,
+      "PricePercentageChange": 0.22
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T09:40:00+05:30",
+      "Open": 537,
+      "High": 537.3,
+      "Low": 534.45,
+      "Close": 536.05,
+      "Volume": 36075,
+      "PricePercentageChange": -0.19
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T09:45:00+05:30",
+      "Open": 535.75,
+      "High": 540.75,
+      "Low": 535.55,
+      "Close": 540.35,
+      "Volume": 34838,
+      "PricePercentageChange": 0.80
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T09:50:00+05:30",
+      "Open": 540.1,
+      "High": 542.65,
+      "Low": 539.05,
+      "Close": 539.3,
+      "Volume": 51910,
+      "PricePercentageChange": -0.19
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T09:55:00+05:30",
+      "Open": 538.8,
+      "High": 542.25,
+      "Low": 537.8,
+      "Close": 540,
+      "Volume": 50554,
+      "PricePercentageChange": 0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T10:00:00+05:30",
+      "Open": 540,
+      "High": 540.45,
+      "Low": 539,
+      "Close": 539.2,
+      "Volume": 31209,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T10:05:00+05:30",
+      "Open": 539.3,
+      "High": 541.6,
+      "Low": 539.3,
+      "Close": 540,
+      "Volume": 45648,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T10:10:00+05:30",
+      "Open": 540,
+      "High": 540.95,
+      "Low": 539.4,
+      "Close": 540.1,
+      "Volume": 24357,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T10:15:00+05:30",
+      "Open": 540.1,
+      "High": 540.7,
+      "Low": 539.5,
+      "Close": 540.1,
+      "Volume": 16599,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T10:20:00+05:30",
+      "Open": 540.1,
+      "High": 540.5,
+      "Low": 539.45,
+      "Close": 540.35,
+      "Volume": 11204,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T10:25:00+05:30",
+      "Open": 540.35,
+      "High": 540.85,
+      "Low": 539.35,
+      "Close": 540,
+      "Volume": 10497,
+      "PricePercentageChange": -0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T10:30:00+05:30",
+      "Open": 540,
+      "High": 540.45,
+      "Low": 538.7,
+      "Close": 540,
+      "Volume": 22576,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T10:35:00+05:30",
+      "Open": 540,
+      "High": 540.25,
+      "Low": 539.85,
+      "Close": 540,
+      "Volume": 6305,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T10:40:00+05:30",
+      "Open": 540,
+      "High": 542.5,
+      "Low": 540,
+      "Close": 542.5,
+      "Volume": 19362,
+      "PricePercentageChange": 0.46
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T10:45:00+05:30",
+      "Open": 542.5,
+      "High": 544.4,
+      "Low": 540.9,
+      "Close": 541.55,
+      "Volume": 22860,
+      "PricePercentageChange": -0.18
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T10:50:00+05:30",
+      "Open": 541.45,
+      "High": 542.75,
+      "Low": 541.45,
+      "Close": 542.05,
+      "Volume": 13943,
+      "PricePercentageChange": 0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T10:55:00+05:30",
+      "Open": 542.1,
+      "High": 543.6,
+      "Low": 542,
+      "Close": 543.2,
+      "Volume": 13084,
+      "PricePercentageChange": 0.21
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T11:00:00+05:30",
+      "Open": 543.2,
+      "High": 549.45,
+      "Low": 543.2,
+      "Close": 549.45,
+      "Volume": 83866,
+      "PricePercentageChange": 1.14
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T11:05:00+05:30",
+      "Open": 549.45,
+      "High": 554,
+      "Low": 548.5,
+      "Close": 552.95,
+      "Volume": 128436,
+      "PricePercentageChange": 0.63
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T11:10:00+05:30",
+      "Open": 552.75,
+      "High": 557,
+      "Low": 551.25,
+      "Close": 554.35,
+      "Volume": 102379,
+      "PricePercentageChange": 0.25
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T11:15:00+05:30",
+      "Open": 554,
+      "High": 570,
+      "Low": 553.8,
+      "Close": 568.3,
+      "Volume": 192142,
+      "PricePercentageChange": 2.45
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T11:20:00+05:30",
+      "Open": 567.3,
+      "High": 572.9,
+      "Low": 564.3,
+      "Close": 566.5,
+      "Volume": 188236,
+      "PricePercentageChange": -0.32
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T11:25:00+05:30",
+      "Open": 566.8,
+      "High": 571.4,
+      "Low": 566,
+      "Close": 570,
+      "Volume": 108111,
+      "PricePercentageChange": 0.61
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T11:30:00+05:30",
+      "Open": 570,
+      "High": 572,
+      "Low": 568.5,
+      "Close": 570.1,
+      "Volume": 83169,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T11:35:00+05:30",
+      "Open": 570,
+      "High": 574,
+      "Low": 569.5,
+      "Close": 569.8,
+      "Volume": 87406,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T11:40:00+05:30",
+      "Open": 569.8,
+      "High": 572.65,
+      "Low": 569.4,
+      "Close": 571.15,
+      "Volume": 91385,
+      "PricePercentageChange": 0.24
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T11:45:00+05:30",
+      "Open": 570.75,
+      "High": 571.2,
+      "Low": 566.7,
+      "Close": 570,
+      "Volume": 57602,
+      "PricePercentageChange": -0.20
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T11:50:00+05:30",
+      "Open": 570,
+      "High": 572.95,
+      "Low": 569.45,
+      "Close": 572.05,
+      "Volume": 53069,
+      "PricePercentageChange": 0.36
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T11:55:00+05:30",
+      "Open": 572.05,
+      "High": 575.9,
+      "Low": 571.05,
+      "Close": 575,
+      "Volume": 144045,
+      "PricePercentageChange": 0.51
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T12:00:00+05:30",
+      "Open": 574.95,
+      "High": 578.5,
+      "Low": 574.1,
+      "Close": 578,
+      "Volume": 104639,
+      "PricePercentageChange": 0.52
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T12:05:00+05:30",
+      "Open": 578,
+      "High": 597.95,
+      "Low": 578,
+      "Close": 596,
+      "Volume": 450020,
+      "PricePercentageChange": 3.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T12:10:00+05:30",
+      "Open": 596.05,
+      "High": 611.7,
+      "Low": 596,
+      "Close": 605.2,
+      "Volume": 619910,
+      "PricePercentageChange": 1.52
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T12:15:00+05:30",
+      "Open": 605,
+      "High": 610,
+      "Low": 597.8,
+      "Close": 601.5,
+      "Volume": 428299,
+      "PricePercentageChange": -0.62
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T12:20:00+05:30",
+      "Open": 602.65,
+      "High": 602.65,
+      "Low": 584.15,
+      "Close": 591.7,
+      "Volume": 500751,
+      "PricePercentageChange": -1.66
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T12:25:00+05:30",
+      "Open": 591.7,
+      "High": 597.5,
+      "Low": 589,
+      "Close": 595,
+      "Volume": 227769,
+      "PricePercentageChange": 0.55
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T12:30:00+05:30",
+      "Open": 595.05,
+      "High": 600,
+      "Low": 580.65,
+      "Close": 586,
+      "Volume": 362799,
+      "PricePercentageChange": -1.54
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T12:35:00+05:30",
+      "Open": 585.5,
+      "High": 589.9,
+      "Low": 581.05,
+      "Close": 588,
+      "Volume": 118729,
+      "PricePercentageChange": 0.34
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T12:40:00+05:30",
+      "Open": 588,
+      "High": 591.85,
+      "Low": 588,
+      "Close": 591,
+      "Volume": 88399,
+      "PricePercentageChange": 0.51
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T12:45:00+05:30",
+      "Open": 591,
+      "High": 591,
+      "Low": 588.75,
+      "Close": 590.8,
+      "Volume": 54876,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T12:50:00+05:30",
+      "Open": 590.8,
+      "High": 597.6,
+      "Low": 590.3,
+      "Close": 592.1,
+      "Volume": 138886,
+      "PricePercentageChange": 0.22
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T12:55:00+05:30",
+      "Open": 592.1,
+      "High": 593,
+      "Low": 589.5,
+      "Close": 590.55,
+      "Volume": 62041,
+      "PricePercentageChange": -0.26
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T13:00:00+05:30",
+      "Open": 590.55,
+      "High": 592.35,
+      "Low": 590.5,
+      "Close": 591,
+      "Volume": 25313,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T13:05:00+05:30",
+      "Open": 590.6,
+      "High": 591,
+      "Low": 588.15,
+      "Close": 590.25,
+      "Volume": 64287,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T13:10:00+05:30",
+      "Open": 590.25,
+      "High": 597.5,
+      "Low": 589.05,
+      "Close": 596.4,
+      "Volume": 58953,
+      "PricePercentageChange": 1.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T13:15:00+05:30",
+      "Open": 596.4,
+      "High": 602,
+      "Low": 595,
+      "Close": 595.2,
+      "Volume": 236795,
+      "PricePercentageChange": -0.20
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T13:20:00+05:30",
+      "Open": 595,
+      "High": 595,
+      "Low": 590,
+      "Close": 590.05,
+      "Volume": 58714,
+      "PricePercentageChange": -0.87
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T13:25:00+05:30",
+      "Open": 590.05,
+      "High": 595.7,
+      "Low": 590.05,
+      "Close": 594.8,
+      "Volume": 48827,
+      "PricePercentageChange": 0.80
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T13:30:00+05:30",
+      "Open": 594.8,
+      "High": 596.8,
+      "Low": 593,
+      "Close": 595.6,
+      "Volume": 39970,
+      "PricePercentageChange": 0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T13:35:00+05:30",
+      "Open": 595.6,
+      "High": 596.05,
+      "Low": 594.25,
+      "Close": 595,
+      "Volume": 35034,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T13:40:00+05:30",
+      "Open": 595.1,
+      "High": 596.5,
+      "Low": 594.55,
+      "Close": 595.5,
+      "Volume": 28961,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T13:45:00+05:30",
+      "Open": 595.5,
+      "High": 599.65,
+      "Low": 594.75,
+      "Close": 597.65,
+      "Volume": 61371,
+      "PricePercentageChange": 0.36
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T13:50:00+05:30",
+      "Open": 597.65,
+      "High": 601.7,
+      "Low": 597.1,
+      "Close": 599.3,
+      "Volume": 109396,
+      "PricePercentageChange": 0.28
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T13:55:00+05:30",
+      "Open": 599.9,
+      "High": 606,
+      "Low": 598.15,
+      "Close": 605.85,
+      "Volume": 193899,
+      "PricePercentageChange": 1.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T14:00:00+05:30",
+      "Open": 605.85,
+      "High": 622.5,
+      "Low": 605.45,
+      "Close": 618.5,
+      "Volume": 524829,
+      "PricePercentageChange": 2.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T14:05:00+05:30",
+      "Open": 618.85,
+      "High": 625,
+      "Low": 613.7,
+      "Close": 615.45,
+      "Volume": 384513,
+      "PricePercentageChange": -0.50
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T14:10:00+05:30",
+      "Open": 616.2,
+      "High": 621.2,
+      "Low": 613,
+      "Close": 617.25,
+      "Volume": 196688,
+      "PricePercentageChange": 0.29
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T14:15:00+05:30",
+      "Open": 616.9,
+      "High": 620.5,
+      "Low": 604.15,
+      "Close": 608.1,
+      "Volume": 290828,
+      "PricePercentageChange": -1.50
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T14:20:00+05:30",
+      "Open": 608.4,
+      "High": 608.5,
+      "Low": 592.95,
+      "Close": 595.2,
+      "Volume": 454252,
+      "PricePercentageChange": -2.17
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T14:25:00+05:30",
+      "Open": 595.5,
+      "High": 597,
+      "Low": 588,
+      "Close": 591.05,
+      "Volume": 301528,
+      "PricePercentageChange": -0.70
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T14:30:00+05:30",
+      "Open": 591,
+      "High": 600.75,
+      "Low": 591,
+      "Close": 594.7,
+      "Volume": 214406,
+      "PricePercentageChange": 0.61
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T14:35:00+05:30",
+      "Open": 594.7,
+      "High": 596.95,
+      "Low": 583,
+      "Close": 583.8,
+      "Volume": 281164,
+      "PricePercentageChange": -1.87
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T14:40:00+05:30",
+      "Open": 583.3,
+      "High": 583.45,
+      "Low": 576.25,
+      "Close": 579.7,
+      "Volume": 422307,
+      "PricePercentageChange": -0.71
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T14:45:00+05:30",
+      "Open": 579.5,
+      "High": 581.65,
+      "Low": 577.4,
+      "Close": 579.8,
+      "Volume": 171691,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T14:50:00+05:30",
+      "Open": 579.8,
+      "High": 583,
+      "Low": 571.6,
+      "Close": 582.05,
+      "Volume": 317129,
+      "PricePercentageChange": 0.39
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T14:55:00+05:30",
+      "Open": 582.1,
+      "High": 582.8,
+      "Low": 577.4,
+      "Close": 579.35,
+      "Volume": 188181,
+      "PricePercentageChange": -0.47
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T15:00:00+05:30",
+      "Open": 579,
+      "High": 579.7,
+      "Low": 569.85,
+      "Close": 573.35,
+      "Volume": 274283,
+      "PricePercentageChange": -1.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T15:05:00+05:30",
+      "Open": 573.35,
+      "High": 577.85,
+      "Low": 569.1,
+      "Close": 575.85,
+      "Volume": 232758,
+      "PricePercentageChange": 0.43
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T15:10:00+05:30",
+      "Open": 575.3,
+      "High": 575.4,
+      "Low": 571.25,
+      "Close": 573.05,
+      "Volume": 126854,
+      "PricePercentageChange": -0.49
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T15:15:00+05:30",
+      "Open": 573.3,
+      "High": 575,
+      "Low": 570.7,
+      "Close": 572.3,
+      "Volume": 195696,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T15:20:00+05:30",
+      "Open": 571.65,
+      "High": 573.4,
+      "Low": 570.05,
+      "Close": 570.4,
+      "Volume": 166051,
+      "PricePercentageChange": -0.33
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-20T15:25:00+05:30",
+      "Open": 570.4,
+      "High": 571,
+      "Low": 566.1,
+      "Close": 566.35,
+      "Volume": 138872,
+      "PricePercentageChange": -0.72
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T09:15:00+05:30",
+      "Open": 569.3,
+      "High": 594.8,
+      "Low": 568,
+      "Close": 588,
+      "Volume": 366252,
+      "PricePercentageChange": 3.68
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T09:20:00+05:30",
+      "Open": 587.95,
+      "High": 588,
+      "Low": 577.4,
+      "Close": 579.5,
+      "Volume": 144840,
+      "PricePercentageChange": -1.47
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T09:25:00+05:30",
+      "Open": 579,
+      "High": 587.8,
+      "Low": 579,
+      "Close": 582.45,
+      "Volume": 94039,
+      "PricePercentageChange": 0.51
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T09:30:00+05:30",
+      "Open": 582.1,
+      "High": 583.25,
+      "Low": 578.6,
+      "Close": 579.65,
+      "Volume": 38798,
+      "PricePercentageChange": -0.48
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T09:35:00+05:30",
+      "Open": 579.1,
+      "High": 585.35,
+      "Low": 579.1,
+      "Close": 581.5,
+      "Volume": 33876,
+      "PricePercentageChange": 0.32
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T09:40:00+05:30",
+      "Open": 581.5,
+      "High": 582,
+      "Low": 581,
+      "Close": 582,
+      "Volume": 14725,
+      "PricePercentageChange": 0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T09:45:00+05:30",
+      "Open": 582,
+      "High": 583.45,
+      "Low": 579.3,
+      "Close": 580.55,
+      "Volume": 30058,
+      "PricePercentageChange": -0.25
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T09:50:00+05:30",
+      "Open": 580.05,
+      "High": 581.25,
+      "Low": 580,
+      "Close": 580.3,
+      "Volume": 6664,
+      "PricePercentageChange": -0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T09:55:00+05:30",
+      "Open": 580.75,
+      "High": 580.75,
+      "Low": 575.25,
+      "Close": 577,
+      "Volume": 41651,
+      "PricePercentageChange": -0.57
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T10:00:00+05:30",
+      "Open": 577.4,
+      "High": 578.55,
+      "Low": 576.4,
+      "Close": 578,
+      "Volume": 12705,
+      "PricePercentageChange": 0.17
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T10:05:00+05:30",
+      "Open": 578,
+      "High": 578.4,
+      "Low": 575.7,
+      "Close": 576.35,
+      "Volume": 13669,
+      "PricePercentageChange": -0.29
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T10:10:00+05:30",
+      "Open": 576.35,
+      "High": 578.15,
+      "Low": 576,
+      "Close": 577.75,
+      "Volume": 8850,
+      "PricePercentageChange": 0.24
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T10:15:00+05:30",
+      "Open": 578.1,
+      "High": 580.9,
+      "Low": 578.1,
+      "Close": 580.8,
+      "Volume": 17541,
+      "PricePercentageChange": 0.53
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T10:20:00+05:30",
+      "Open": 580.5,
+      "High": 580.85,
+      "Low": 578.1,
+      "Close": 578.3,
+      "Volume": 12729,
+      "PricePercentageChange": -0.43
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T10:25:00+05:30",
+      "Open": 578.1,
+      "High": 578.75,
+      "Low": 577,
+      "Close": 578.4,
+      "Volume": 10095,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T10:30:00+05:30",
+      "Open": 578.35,
+      "High": 579.5,
+      "Low": 578.15,
+      "Close": 578.8,
+      "Volume": 6898,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T10:35:00+05:30",
+      "Open": 578.8,
+      "High": 579.95,
+      "Low": 578,
+      "Close": 579.45,
+      "Volume": 7722,
+      "PricePercentageChange": 0.11
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T10:40:00+05:30",
+      "Open": 579.45,
+      "High": 580,
+      "Low": 577.7,
+      "Close": 578.2,
+      "Volume": 4843,
+      "PricePercentageChange": -0.22
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T10:45:00+05:30",
+      "Open": 578.8,
+      "High": 579,
+      "Low": 577.55,
+      "Close": 578.75,
+      "Volume": 8716,
+      "PricePercentageChange": 0.10
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T10:50:00+05:30",
+      "Open": 578.25,
+      "High": 579.1,
+      "Low": 577.7,
+      "Close": 578,
+      "Volume": 5422,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T10:55:00+05:30",
+      "Open": 577.95,
+      "High": 578,
+      "Low": 577.55,
+      "Close": 577.85,
+      "Volume": 3288,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T11:00:00+05:30",
+      "Open": 577.55,
+      "High": 577.9,
+      "Low": 575.5,
+      "Close": 575.7,
+      "Volume": 10085,
+      "PricePercentageChange": -0.37
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T11:05:00+05:30",
+      "Open": 575.7,
+      "High": 576.35,
+      "Low": 573.55,
+      "Close": 573.55,
+      "Volume": 14502,
+      "PricePercentageChange": -0.37
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T11:10:00+05:30",
+      "Open": 573.2,
+      "High": 574.3,
+      "Low": 572.7,
+      "Close": 572.7,
+      "Volume": 15689,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T11:15:00+05:30",
+      "Open": 573,
+      "High": 573,
+      "Low": 566.15,
+      "Close": 569.3,
+      "Volume": 39326,
+      "PricePercentageChange": -0.60
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T11:20:00+05:30",
+      "Open": 569,
+      "High": 571.35,
+      "Low": 568.7,
+      "Close": 570.95,
+      "Volume": 20205,
+      "PricePercentageChange": 0.29
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T11:25:00+05:30",
+      "Open": 570.95,
+      "High": 577.3,
+      "Low": 570,
+      "Close": 575.7,
+      "Volume": 23921,
+      "PricePercentageChange": 0.83
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T11:30:00+05:30",
+      "Open": 575.7,
+      "High": 579.35,
+      "Low": 573.7,
+      "Close": 578,
+      "Volume": 33950,
+      "PricePercentageChange": 0.40
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T11:35:00+05:30",
+      "Open": 578.2,
+      "High": 579,
+      "Low": 575.2,
+      "Close": 575.4,
+      "Volume": 7988,
+      "PricePercentageChange": -0.45
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T11:40:00+05:30",
+      "Open": 575.4,
+      "High": 577,
+      "Low": 575.4,
+      "Close": 576.95,
+      "Volume": 2286,
+      "PricePercentageChange": 0.27
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T11:45:00+05:30",
+      "Open": 576.95,
+      "High": 577,
+      "Low": 572,
+      "Close": 572.45,
+      "Volume": 11045,
+      "PricePercentageChange": -0.79
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T11:50:00+05:30",
+      "Open": 572.1,
+      "High": 573.5,
+      "Low": 572,
+      "Close": 573.35,
+      "Volume": 7867,
+      "PricePercentageChange": 0.16
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T11:55:00+05:30",
+      "Open": 573.35,
+      "High": 573.6,
+      "Low": 570.4,
+      "Close": 570.75,
+      "Volume": 8655,
+      "PricePercentageChange": -0.46
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T12:00:00+05:30",
+      "Open": 570.75,
+      "High": 571,
+      "Low": 568.2,
+      "Close": 568.25,
+      "Volume": 11831,
+      "PricePercentageChange": -0.44
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T12:05:00+05:30",
+      "Open": 568.45,
+      "High": 570,
+      "Low": 568.45,
+      "Close": 568.5,
+      "Volume": 11914,
+      "PricePercentageChange": 0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T12:10:00+05:30",
+      "Open": 568.5,
+      "High": 570,
+      "Low": 568.4,
+      "Close": 568.95,
+      "Volume": 7762,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T12:15:00+05:30",
+      "Open": 568.95,
+      "High": 568.95,
+      "Low": 568.05,
+      "Close": 568.1,
+      "Volume": 4970,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T12:20:00+05:30",
+      "Open": 568.3,
+      "High": 568.85,
+      "Low": 568,
+      "Close": 568.05,
+      "Volume": 4634,
+      "PricePercentageChange": -0.01
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T12:25:00+05:30",
+      "Open": 568.05,
+      "High": 568.5,
+      "Low": 563.6,
+      "Close": 563.6,
+      "Volume": 18050,
+      "PricePercentageChange": -0.79
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T12:30:00+05:30",
+      "Open": 563.6,
+      "High": 565.2,
+      "Low": 563,
+      "Close": 564,
+      "Volume": 24225,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T12:35:00+05:30",
+      "Open": 564.2,
+      "High": 565.7,
+      "Low": 563.75,
+      "Close": 565.25,
+      "Volume": 9045,
+      "PricePercentageChange": 0.22
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T12:40:00+05:30",
+      "Open": 565,
+      "High": 565.5,
+      "Low": 564.25,
+      "Close": 564.25,
+      "Volume": 5336,
+      "PricePercentageChange": -0.18
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T12:45:00+05:30",
+      "Open": 564.2,
+      "High": 565,
+      "Low": 563,
+      "Close": 564.3,
+      "Volume": 14808,
+      "PricePercentageChange": 0.01
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T12:50:00+05:30",
+      "Open": 564.2,
+      "High": 564.3,
+      "Low": 563.15,
+      "Close": 563.5,
+      "Volume": 2176,
+      "PricePercentageChange": -0.14
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T12:55:00+05:30",
+      "Open": 563.5,
+      "High": 565.05,
+      "Low": 563.15,
+      "Close": 564.85,
+      "Volume": 10241,
+      "PricePercentageChange": 0.24
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T13:00:00+05:30",
+      "Open": 564.85,
+      "High": 565,
+      "Low": 564.55,
+      "Close": 564.9,
+      "Volume": 5462,
+      "PricePercentageChange": 0.01
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T13:05:00+05:30",
+      "Open": 565,
+      "High": 565,
+      "Low": 562.5,
+      "Close": 562.6,
+      "Volume": 5041,
+      "PricePercentageChange": -0.41
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T13:10:00+05:30",
+      "Open": 563.15,
+      "High": 563.15,
+      "Low": 554.55,
+      "Close": 557.45,
+      "Volume": 37779,
+      "PricePercentageChange": -0.92
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T13:15:00+05:30",
+      "Open": 557.8,
+      "High": 558,
+      "Low": 545.6,
+      "Close": 550.8,
+      "Volume": 64014,
+      "PricePercentageChange": -1.21
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T13:20:00+05:30",
+      "Open": 551.45,
+      "High": 556.55,
+      "Low": 550,
+      "Close": 555.9,
+      "Volume": 37078,
+      "PricePercentageChange": 0.92
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T13:25:00+05:30",
+      "Open": 556.2,
+      "High": 557.6,
+      "Low": 552.45,
+      "Close": 553.5,
+      "Volume": 17177,
+      "PricePercentageChange": -0.43
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T13:30:00+05:30",
+      "Open": 553,
+      "High": 555.85,
+      "Low": 552.8,
+      "Close": 554.8,
+      "Volume": 13610,
+      "PricePercentageChange": 0.23
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T13:35:00+05:30",
+      "Open": 554.8,
+      "High": 555,
+      "Low": 552.6,
+      "Close": 552.6,
+      "Volume": 10647,
+      "PricePercentageChange": -0.40
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T13:40:00+05:30",
+      "Open": 551.75,
+      "High": 552.1,
+      "Low": 548,
+      "Close": 548.25,
+      "Volume": 22099,
+      "PricePercentageChange": -0.79
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T13:45:00+05:30",
+      "Open": 548.55,
+      "High": 548.55,
+      "Low": 546.1,
+      "Close": 547.4,
+      "Volume": 16118,
+      "PricePercentageChange": -0.16
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T13:50:00+05:30",
+      "Open": 547.4,
+      "High": 549,
+      "Low": 547.15,
+      "Close": 548,
+      "Volume": 10906,
+      "PricePercentageChange": 0.11
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T13:55:00+05:30",
+      "Open": 548.2,
+      "High": 548.85,
+      "Low": 547.85,
+      "Close": 548.05,
+      "Volume": 3747,
+      "PricePercentageChange": 0.01
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T14:00:00+05:30",
+      "Open": 548.35,
+      "High": 552,
+      "Low": 548.1,
+      "Close": 551.5,
+      "Volume": 11050,
+      "PricePercentageChange": 0.63
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T14:05:00+05:30",
+      "Open": 551.5,
+      "High": 551.5,
+      "Low": 548.9,
+      "Close": 549.25,
+      "Volume": 9318,
+      "PricePercentageChange": -0.41
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T14:10:00+05:30",
+      "Open": 549.25,
+      "High": 550.8,
+      "Low": 542.7,
+      "Close": 543.75,
+      "Volume": 21149,
+      "PricePercentageChange": -1.01
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T14:15:00+05:30",
+      "Open": 544.1,
+      "High": 547.95,
+      "Low": 543.75,
+      "Close": 547.2,
+      "Volume": 15055,
+      "PricePercentageChange": 0.63
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T14:20:00+05:30",
+      "Open": 547.2,
+      "High": 547.7,
+      "Low": 547,
+      "Close": 547,
+      "Volume": 8117,
+      "PricePercentageChange": -0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T14:25:00+05:30",
+      "Open": 546.4,
+      "High": 546.55,
+      "Low": 544,
+      "Close": 544.15,
+      "Volume": 9814,
+      "PricePercentageChange": -0.52
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T14:30:00+05:30",
+      "Open": 544.15,
+      "High": 552.75,
+      "Low": 544.15,
+      "Close": 550.95,
+      "Volume": 57837,
+      "PricePercentageChange": 1.23
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T14:35:00+05:30",
+      "Open": 550.8,
+      "High": 559.7,
+      "Low": 550.05,
+      "Close": 556.4,
+      "Volume": 78689,
+      "PricePercentageChange": 0.98
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T14:40:00+05:30",
+      "Open": 555.9,
+      "High": 561.15,
+      "Low": 555.9,
+      "Close": 560.9,
+      "Volume": 44889,
+      "PricePercentageChange": 0.80
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T14:45:00+05:30",
+      "Open": 560.9,
+      "High": 565,
+      "Low": 559.25,
+      "Close": 565,
+      "Volume": 45356,
+      "PricePercentageChange": 0.73
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T14:50:00+05:30",
+      "Open": 565,
+      "High": 565.05,
+      "Low": 553.85,
+      "Close": 560,
+      "Volume": 112461,
+      "PricePercentageChange": -0.89
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T14:55:00+05:30",
+      "Open": 560.5,
+      "High": 564,
+      "Low": 558.75,
+      "Close": 563.15,
+      "Volume": 43315,
+      "PricePercentageChange": 0.56
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T15:00:00+05:30",
+      "Open": 563.15,
+      "High": 565,
+      "Low": 563,
+      "Close": 564.05,
+      "Volume": 34860,
+      "PricePercentageChange": 0.16
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T15:05:00+05:30",
+      "Open": 564.8,
+      "High": 565,
+      "Low": 562.1,
+      "Close": 564.45,
+      "Volume": 35686,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T15:10:00+05:30",
+      "Open": 564.45,
+      "High": 565.15,
+      "Low": 562.45,
+      "Close": 562.65,
+      "Volume": 41904,
+      "PricePercentageChange": -0.32
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T15:15:00+05:30",
+      "Open": 563.9,
+      "High": 565.15,
+      "Low": 561.2,
+      "Close": 564.45,
+      "Volume": 74201,
+      "PricePercentageChange": 0.32
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T15:20:00+05:30",
+      "Open": 564.7,
+      "High": 565.1,
+      "Low": 563.1,
+      "Close": 564.05,
+      "Volume": 69192,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-21T15:25:00+05:30",
+      "Open": 564.05,
+      "High": 568.65,
+      "Low": 564.05,
+      "Close": 565.1,
+      "Volume": 46255,
+      "PricePercentageChange": 0.19
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T09:15:00+05:30",
+      "Open": 565.9,
+      "High": 577.7,
+      "Low": 564.95,
+      "Close": 567.7,
+      "Volume": 99956,
+      "PricePercentageChange": 0.46
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T09:20:00+05:30",
+      "Open": 568.8,
+      "High": 572.45,
+      "Low": 568,
+      "Close": 568.55,
+      "Volume": 36932,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T09:25:00+05:30",
+      "Open": 568.55,
+      "High": 568.55,
+      "Low": 559,
+      "Close": 559.9,
+      "Volume": 47590,
+      "PricePercentageChange": -1.54
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T09:30:00+05:30",
+      "Open": 559.7,
+      "High": 564.7,
+      "Low": 559,
+      "Close": 559.95,
+      "Volume": 40519,
+      "PricePercentageChange": 0.01
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T09:35:00+05:30",
+      "Open": 560,
+      "High": 563.85,
+      "Low": 560,
+      "Close": 563.15,
+      "Volume": 19823,
+      "PricePercentageChange": 0.57
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T09:40:00+05:30",
+      "Open": 563.15,
+      "High": 563.7,
+      "Low": 560.7,
+      "Close": 561,
+      "Volume": 10660,
+      "PricePercentageChange": -0.38
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T09:45:00+05:30",
+      "Open": 561.05,
+      "High": 563.4,
+      "Low": 561,
+      "Close": 562.25,
+      "Volume": 9017,
+      "PricePercentageChange": 0.22
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T09:50:00+05:30",
+      "Open": 562.25,
+      "High": 563.35,
+      "Low": 562,
+      "Close": 562.5,
+      "Volume": 3659,
+      "PricePercentageChange": 0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T09:55:00+05:30",
+      "Open": 562.5,
+      "High": 565.6,
+      "Low": 562.5,
+      "Close": 565.5,
+      "Volume": 9777,
+      "PricePercentageChange": 0.53
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T10:00:00+05:30",
+      "Open": 565.55,
+      "High": 565.9,
+      "Low": 562,
+      "Close": 562.25,
+      "Volume": 6439,
+      "PricePercentageChange": -0.58
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T10:05:00+05:30",
+      "Open": 562.25,
+      "High": 563,
+      "Low": 562,
+      "Close": 562.15,
+      "Volume": 2615,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T10:10:00+05:30",
+      "Open": 562.15,
+      "High": 563.65,
+      "Low": 562,
+      "Close": 563.05,
+      "Volume": 1427,
+      "PricePercentageChange": 0.16
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T10:15:00+05:30",
+      "Open": 563.05,
+      "High": 563.05,
+      "Low": 562,
+      "Close": 562.15,
+      "Volume": 3308,
+      "PricePercentageChange": -0.16
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T10:20:00+05:30",
+      "Open": 562.15,
+      "High": 565,
+      "Low": 562.1,
+      "Close": 565,
+      "Volume": 6625,
+      "PricePercentageChange": 0.50
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T10:25:00+05:30",
+      "Open": 565,
+      "High": 565.45,
+      "Low": 562.65,
+      "Close": 564.1,
+      "Volume": 7821,
+      "PricePercentageChange": -0.16
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T10:30:00+05:30",
+      "Open": 564.1,
+      "High": 565,
+      "Low": 560.6,
+      "Close": 562.25,
+      "Volume": 11222,
+      "PricePercentageChange": -0.33
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T10:35:00+05:30",
+      "Open": 562.25,
+      "High": 562.25,
+      "Low": 560.5,
+      "Close": 561.55,
+      "Volume": 7127,
+      "PricePercentageChange": -0.12
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T10:40:00+05:30",
+      "Open": 561.55,
+      "High": 564.25,
+      "Low": 560,
+      "Close": 564.25,
+      "Volume": 7191,
+      "PricePercentageChange": 0.48
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T10:45:00+05:30",
+      "Open": 564.4,
+      "High": 564.4,
+      "Low": 560.35,
+      "Close": 561.35,
+      "Volume": 6803,
+      "PricePercentageChange": -0.52
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T10:50:00+05:30",
+      "Open": 561.35,
+      "High": 562.5,
+      "Low": 561.35,
+      "Close": 562.05,
+      "Volume": 2469,
+      "PricePercentageChange": 0.12
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T10:55:00+05:30",
+      "Open": 562.05,
+      "High": 562.05,
+      "Low": 561.2,
+      "Close": 561.2,
+      "Volume": 4131,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T11:00:00+05:30",
+      "Open": 561.2,
+      "High": 561.5,
+      "Low": 561.2,
+      "Close": 561.3,
+      "Volume": 1109,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T11:05:00+05:30",
+      "Open": 561.3,
+      "High": 561.3,
+      "Low": 556.4,
+      "Close": 559,
+      "Volume": 23948,
+      "PricePercentageChange": -0.41
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T11:10:00+05:30",
+      "Open": 559,
+      "High": 559.15,
+      "Low": 557.05,
+      "Close": 558,
+      "Volume": 2730,
+      "PricePercentageChange": -0.18
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T11:15:00+05:30",
+      "Open": 558.05,
+      "High": 558.95,
+      "Low": 557.3,
+      "Close": 557.3,
+      "Volume": 4081,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T11:20:00+05:30",
+      "Open": 557.3,
+      "High": 558.25,
+      "Low": 557,
+      "Close": 558.15,
+      "Volume": 2308,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T11:25:00+05:30",
+      "Open": 558.15,
+      "High": 558.15,
+      "Low": 554,
+      "Close": 554.5,
+      "Volume": 10370,
+      "PricePercentageChange": -0.66
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T11:30:00+05:30",
+      "Open": 554.5,
+      "High": 554.75,
+      "Low": 552.15,
+      "Close": 553,
+      "Volume": 9237,
+      "PricePercentageChange": -0.27
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T11:35:00+05:30",
+      "Open": 553.25,
+      "High": 554.6,
+      "Low": 553,
+      "Close": 553.55,
+      "Volume": 2639,
+      "PricePercentageChange": 0.10
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T11:40:00+05:30",
+      "Open": 553.55,
+      "High": 555.95,
+      "Low": 553.3,
+      "Close": 554.65,
+      "Volume": 20356,
+      "PricePercentageChange": 0.20
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T11:45:00+05:30",
+      "Open": 555,
+      "High": 555.9,
+      "Low": 554.7,
+      "Close": 555,
+      "Volume": 6736,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T11:50:00+05:30",
+      "Open": 555,
+      "High": 555.45,
+      "Low": 554.35,
+      "Close": 554.35,
+      "Volume": 3695,
+      "PricePercentageChange": -0.12
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T11:55:00+05:30",
+      "Open": 554.3,
+      "High": 554.7,
+      "Low": 553,
+      "Close": 553.35,
+      "Volume": 1805,
+      "PricePercentageChange": -0.18
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T12:00:00+05:30",
+      "Open": 553.35,
+      "High": 555.25,
+      "Low": 553.35,
+      "Close": 554.25,
+      "Volume": 4383,
+      "PricePercentageChange": 0.16
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T12:05:00+05:30",
+      "Open": 554.25,
+      "High": 555.45,
+      "Low": 554,
+      "Close": 555.05,
+      "Volume": 1052,
+      "PricePercentageChange": 0.14
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T12:10:00+05:30",
+      "Open": 555.05,
+      "High": 555.3,
+      "Low": 553.9,
+      "Close": 553.9,
+      "Volume": 2940,
+      "PricePercentageChange": -0.21
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T12:15:00+05:30",
+      "Open": 553.9,
+      "High": 554.2,
+      "Low": 553.85,
+      "Close": 554.2,
+      "Volume": 642,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T12:20:00+05:30",
+      "Open": 554.2,
+      "High": 554.95,
+      "Low": 554.05,
+      "Close": 554.95,
+      "Volume": 760,
+      "PricePercentageChange": 0.14
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T12:25:00+05:30",
+      "Open": 554.5,
+      "High": 555,
+      "Low": 554.5,
+      "Close": 554.6,
+      "Volume": 916,
+      "PricePercentageChange": -0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T12:30:00+05:30",
+      "Open": 554.95,
+      "High": 555,
+      "Low": 554.5,
+      "Close": 554.9,
+      "Volume": 728,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T12:35:00+05:30",
+      "Open": 554.95,
+      "High": 555,
+      "Low": 554.5,
+      "Close": 554.55,
+      "Volume": 545,
+      "PricePercentageChange": -0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T12:40:00+05:30",
+      "Open": 554.55,
+      "High": 554.55,
+      "Low": 552.3,
+      "Close": 553,
+      "Volume": 6235,
+      "PricePercentageChange": -0.28
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T12:45:00+05:30",
+      "Open": 553,
+      "High": 553,
+      "Low": 552,
+      "Close": 552.2,
+      "Volume": 4704,
+      "PricePercentageChange": -0.14
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T12:50:00+05:30",
+      "Open": 552.2,
+      "High": 552.75,
+      "Low": 550,
+      "Close": 550,
+      "Volume": 10066,
+      "PricePercentageChange": -0.40
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T12:55:00+05:30",
+      "Open": 550,
+      "High": 551.75,
+      "Low": 549,
+      "Close": 551,
+      "Volume": 6705,
+      "PricePercentageChange": 0.18
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T13:00:00+05:30",
+      "Open": 550.9,
+      "High": 552,
+      "Low": 550.9,
+      "Close": 551.55,
+      "Volume": 1380,
+      "PricePercentageChange": 0.10
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T13:05:00+05:30",
+      "Open": 552,
+      "High": 553.45,
+      "Low": 551.25,
+      "Close": 552.25,
+      "Volume": 2508,
+      "PricePercentageChange": 0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T13:10:00+05:30",
+      "Open": 552.2,
+      "High": 553.85,
+      "Low": 552,
+      "Close": 553.5,
+      "Volume": 4008,
+      "PricePercentageChange": 0.23
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T13:15:00+05:30",
+      "Open": 553.5,
+      "High": 553.8,
+      "Low": 552.3,
+      "Close": 552.3,
+      "Volume": 1239,
+      "PricePercentageChange": -0.22
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T13:20:00+05:30",
+      "Open": 552.25,
+      "High": 552.7,
+      "Low": 552,
+      "Close": 552,
+      "Volume": 3789,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T13:25:00+05:30",
+      "Open": 552,
+      "High": 552.95,
+      "Low": 552,
+      "Close": 552.95,
+      "Volume": 4779,
+      "PricePercentageChange": 0.17
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T13:30:00+05:30",
+      "Open": 552.95,
+      "High": 553.75,
+      "Low": 552.5,
+      "Close": 553.15,
+      "Volume": 3943,
+      "PricePercentageChange": 0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T13:35:00+05:30",
+      "Open": 553.15,
+      "High": 554,
+      "Low": 553,
+      "Close": 554,
+      "Volume": 2482,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T13:40:00+05:30",
+      "Open": 553.35,
+      "High": 554.4,
+      "Low": 553,
+      "Close": 553,
+      "Volume": 1532,
+      "PricePercentageChange": -0.18
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T13:45:00+05:30",
+      "Open": 553,
+      "High": 553.45,
+      "Low": 552.55,
+      "Close": 553.4,
+      "Volume": 964,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T13:50:00+05:30",
+      "Open": 553.05,
+      "High": 553.7,
+      "Low": 552.4,
+      "Close": 552.85,
+      "Volume": 1252,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T13:55:00+05:30",
+      "Open": 552.85,
+      "High": 553.75,
+      "Low": 552.85,
+      "Close": 553.1,
+      "Volume": 2375,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T14:00:00+05:30",
+      "Open": 553.65,
+      "High": 555.5,
+      "Low": 553.65,
+      "Close": 555.5,
+      "Volume": 6341,
+      "PricePercentageChange": 0.43
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T14:05:00+05:30",
+      "Open": 555.5,
+      "High": 557.85,
+      "Low": 555,
+      "Close": 555.85,
+      "Volume": 16304,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T14:10:00+05:30",
+      "Open": 556.05,
+      "High": 556.95,
+      "Low": 555.7,
+      "Close": 556,
+      "Volume": 2994,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T14:15:00+05:30",
+      "Open": 555.7,
+      "High": 556,
+      "Low": 553.25,
+      "Close": 553.35,
+      "Volume": 3382,
+      "PricePercentageChange": -0.48
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T14:20:00+05:30",
+      "Open": 553.4,
+      "High": 553.95,
+      "Low": 552.35,
+      "Close": 552.35,
+      "Volume": 2989,
+      "PricePercentageChange": -0.18
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T14:25:00+05:30",
+      "Open": 552.9,
+      "High": 553,
+      "Low": 551.6,
+      "Close": 551.9,
+      "Volume": 4522,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T14:30:00+05:30",
+      "Open": 551.9,
+      "High": 552.5,
+      "Low": 551.55,
+      "Close": 551.95,
+      "Volume": 917,
+      "PricePercentageChange": 0.01
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T14:35:00+05:30",
+      "Open": 551.95,
+      "High": 552.2,
+      "Low": 550.95,
+      "Close": 551.5,
+      "Volume": 2604,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T14:40:00+05:30",
+      "Open": 551.5,
+      "High": 553.4,
+      "Low": 551.1,
+      "Close": 552.75,
+      "Volume": 3831,
+      "PricePercentageChange": 0.23
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T14:45:00+05:30",
+      "Open": 552.75,
+      "High": 553.45,
+      "Low": 551.6,
+      "Close": 552.45,
+      "Volume": 1875,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T14:50:00+05:30",
+      "Open": 552.45,
+      "High": 552.5,
+      "Low": 551.55,
+      "Close": 551.85,
+      "Volume": 2622,
+      "PricePercentageChange": -0.11
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T14:55:00+05:30",
+      "Open": 551.85,
+      "High": 551.85,
+      "Low": 548.05,
+      "Close": 548.05,
+      "Volume": 11244,
+      "PricePercentageChange": -0.69
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T15:00:00+05:30",
+      "Open": 548.05,
+      "High": 549,
+      "Low": 547.15,
+      "Close": 547.65,
+      "Volume": 8107,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T15:05:00+05:30",
+      "Open": 547.85,
+      "High": 553.65,
+      "Low": 547.05,
+      "Close": 553.1,
+      "Volume": 19720,
+      "PricePercentageChange": 0.99
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T15:10:00+05:30",
+      "Open": 553.1,
+      "High": 553.1,
+      "Low": 550.5,
+      "Close": 551,
+      "Volume": 6062,
+      "PricePercentageChange": -0.38
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T15:15:00+05:30",
+      "Open": 551,
+      "High": 551,
+      "Low": 545,
+      "Close": 545.7,
+      "Volume": 28828,
+      "PricePercentageChange": -0.97
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T15:20:00+05:30",
+      "Open": 545.7,
+      "High": 546.15,
+      "Low": 541.3,
+      "Close": 541.7,
+      "Volume": 27618,
+      "PricePercentageChange": -0.74
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-22T15:25:00+05:30",
+      "Open": 542.25,
+      "High": 544.7,
+      "Low": 541,
+      "Close": 544.7,
+      "Volume": 19517,
+      "PricePercentageChange": 0.55
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T09:15:00+05:30",
+      "Open": 549.7,
+      "High": 552,
+      "Low": 538.25,
+      "Close": 538.25,
+      "Volume": 51466,
+      "PricePercentageChange": -1.20
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T09:20:00+05:30",
+      "Open": 537.1,
+      "High": 539.05,
+      "Low": 533.6,
+      "Close": 536.9,
+      "Volume": 43680,
+      "PricePercentageChange": -0.25
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T09:25:00+05:30",
+      "Open": 536.4,
+      "High": 538.9,
+      "Low": 532.8,
+      "Close": 537,
+      "Volume": 30804,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T09:30:00+05:30",
+      "Open": 537,
+      "High": 537.65,
+      "Low": 534.65,
+      "Close": 535.7,
+      "Volume": 9776,
+      "PricePercentageChange": -0.24
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T09:35:00+05:30",
+      "Open": 535.7,
+      "High": 537.55,
+      "Low": 535.5,
+      "Close": 536.7,
+      "Volume": 10838,
+      "PricePercentageChange": 0.19
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T09:40:00+05:30",
+      "Open": 536.7,
+      "High": 541,
+      "Low": 536.7,
+      "Close": 540.1,
+      "Volume": 15859,
+      "PricePercentageChange": 0.63
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T09:45:00+05:30",
+      "Open": 540,
+      "High": 540,
+      "Low": 538.15,
+      "Close": 538.35,
+      "Volume": 6210,
+      "PricePercentageChange": -0.33
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T09:50:00+05:30",
+      "Open": 538.35,
+      "High": 543.15,
+      "Low": 538.3,
+      "Close": 542,
+      "Volume": 8709,
+      "PricePercentageChange": 0.67
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T09:55:00+05:30",
+      "Open": 542,
+      "High": 542,
+      "Low": 536.55,
+      "Close": 538,
+      "Volume": 12353,
+      "PricePercentageChange": -0.74
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T10:00:00+05:30",
+      "Open": 538,
+      "High": 541.4,
+      "Low": 538,
+      "Close": 540.05,
+      "Volume": 6031,
+      "PricePercentageChange": 0.38
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T10:05:00+05:30",
+      "Open": 540.05,
+      "High": 540.05,
+      "Low": 538,
+      "Close": 538.25,
+      "Volume": 5032,
+      "PricePercentageChange": -0.33
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T10:10:00+05:30",
+      "Open": 538.25,
+      "High": 542.2,
+      "Low": 538.25,
+      "Close": 539.4,
+      "Volume": 6851,
+      "PricePercentageChange": 0.21
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T10:15:00+05:30",
+      "Open": 539,
+      "High": 540.95,
+      "Low": 539,
+      "Close": 540.05,
+      "Volume": 1825,
+      "PricePercentageChange": 0.12
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T10:20:00+05:30",
+      "Open": 540.05,
+      "High": 542.4,
+      "Low": 540.05,
+      "Close": 540.15,
+      "Volume": 3523,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T10:25:00+05:30",
+      "Open": 540.15,
+      "High": 545.3,
+      "Low": 540,
+      "Close": 544.25,
+      "Volume": 11273,
+      "PricePercentageChange": 0.75
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T10:30:00+05:30",
+      "Open": 544.4,
+      "High": 545.2,
+      "Low": 544.2,
+      "Close": 544.5,
+      "Volume": 6202,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T10:35:00+05:30",
+      "Open": 544.5,
+      "High": 547.95,
+      "Low": 543.3,
+      "Close": 546.9,
+      "Volume": 13568,
+      "PricePercentageChange": 0.44
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T10:40:00+05:30",
+      "Open": 547.75,
+      "High": 553.25,
+      "Low": 547,
+      "Close": 549.2,
+      "Volume": 29159,
+      "PricePercentageChange": 0.42
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T10:45:00+05:30",
+      "Open": 549.65,
+      "High": 551.65,
+      "Low": 546.15,
+      "Close": 547.4,
+      "Volume": 25169,
+      "PricePercentageChange": -0.33
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T10:50:00+05:30",
+      "Open": 547.4,
+      "High": 548.45,
+      "Low": 547.4,
+      "Close": 548.45,
+      "Volume": 4188,
+      "PricePercentageChange": 0.19
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T10:55:00+05:30",
+      "Open": 548.45,
+      "High": 553.7,
+      "Low": 547.95,
+      "Close": 552,
+      "Volume": 14484,
+      "PricePercentageChange": 0.64
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T11:00:00+05:30",
+      "Open": 551.65,
+      "High": 552,
+      "Low": 549.05,
+      "Close": 551.2,
+      "Volume": 7583,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T11:05:00+05:30",
+      "Open": 551.2,
+      "High": 553.7,
+      "Low": 550,
+      "Close": 553.7,
+      "Volume": 14193,
+      "PricePercentageChange": 0.45
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T11:10:00+05:30",
+      "Open": 553.7,
+      "High": 553.7,
+      "Low": 550.8,
+      "Close": 550.8,
+      "Volume": 7090,
+      "PricePercentageChange": -0.53
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T11:15:00+05:30",
+      "Open": 550.8,
+      "High": 552.35,
+      "Low": 550.55,
+      "Close": 551.7,
+      "Volume": 3001,
+      "PricePercentageChange": 0.16
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T11:20:00+05:30",
+      "Open": 551.7,
+      "High": 551.7,
+      "Low": 550,
+      "Close": 550.05,
+      "Volume": 7854,
+      "PricePercentageChange": -0.30
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T11:25:00+05:30",
+      "Open": 550.05,
+      "High": 551.9,
+      "Low": 550,
+      "Close": 551.2,
+      "Volume": 1402,
+      "PricePercentageChange": 0.21
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T11:30:00+05:30",
+      "Open": 551.2,
+      "High": 551.6,
+      "Low": 550.55,
+      "Close": 551,
+      "Volume": 854,
+      "PricePercentageChange": -0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T11:35:00+05:30",
+      "Open": 550.7,
+      "High": 551.95,
+      "Low": 550.3,
+      "Close": 551,
+      "Volume": 2552,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T11:40:00+05:30",
+      "Open": 551,
+      "High": 551.5,
+      "Low": 550.3,
+      "Close": 550.4,
+      "Volume": 726,
+      "PricePercentageChange": -0.11
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T11:45:00+05:30",
+      "Open": 550.4,
+      "High": 551,
+      "Low": 550,
+      "Close": 550.2,
+      "Volume": 2434,
+      "PricePercentageChange": -0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T11:50:00+05:30",
+      "Open": 550.2,
+      "High": 550.95,
+      "Low": 550,
+      "Close": 550.05,
+      "Volume": 3180,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T11:55:00+05:30",
+      "Open": 550.05,
+      "High": 550.4,
+      "Low": 550,
+      "Close": 550.05,
+      "Volume": 1461,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T12:00:00+05:30",
+      "Open": 550.05,
+      "High": 551.45,
+      "Low": 549.6,
+      "Close": 551.45,
+      "Volume": 24360,
+      "PricePercentageChange": 0.25
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T12:05:00+05:30",
+      "Open": 551.45,
+      "High": 559.7,
+      "Low": 551.45,
+      "Close": 556,
+      "Volume": 42226,
+      "PricePercentageChange": 0.82
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T12:10:00+05:30",
+      "Open": 556,
+      "High": 557.25,
+      "Low": 554.6,
+      "Close": 556.75,
+      "Volume": 17318,
+      "PricePercentageChange": 0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T12:15:00+05:30",
+      "Open": 556.75,
+      "High": 558.45,
+      "Low": 556.25,
+      "Close": 557.2,
+      "Volume": 8121,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T12:20:00+05:30",
+      "Open": 557.2,
+      "High": 564.55,
+      "Low": 557.1,
+      "Close": 562.7,
+      "Volume": 52992,
+      "PricePercentageChange": 0.98
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T12:25:00+05:30",
+      "Open": 562.55,
+      "High": 563.5,
+      "Low": 561.25,
+      "Close": 561.3,
+      "Volume": 16908,
+      "PricePercentageChange": -0.25
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T12:30:00+05:30",
+      "Open": 561.3,
+      "High": 561.9,
+      "Low": 561.05,
+      "Close": 561.5,
+      "Volume": 8914,
+      "PricePercentageChange": 0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T12:35:00+05:30",
+      "Open": 561.5,
+      "High": 561.75,
+      "Low": 558.25,
+      "Close": 559,
+      "Volume": 8510,
+      "PricePercentageChange": -0.45
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T12:40:00+05:30",
+      "Open": 558.75,
+      "High": 558.95,
+      "Low": 555.05,
+      "Close": 555.8,
+      "Volume": 15216,
+      "PricePercentageChange": -0.58
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T12:45:00+05:30",
+      "Open": 555.8,
+      "High": 555.8,
+      "Low": 550.6,
+      "Close": 551,
+      "Volume": 19330,
+      "PricePercentageChange": -0.87
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T12:50:00+05:30",
+      "Open": 551,
+      "High": 553.5,
+      "Low": 549.6,
+      "Close": 552.45,
+      "Volume": 21183,
+      "PricePercentageChange": 0.26
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T12:55:00+05:30",
+      "Open": 552.2,
+      "High": 552.85,
+      "Low": 550.25,
+      "Close": 551.4,
+      "Volume": 6831,
+      "PricePercentageChange": -0.19
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T13:00:00+05:30",
+      "Open": 551.4,
+      "High": 551.6,
+      "Low": 550,
+      "Close": 550.35,
+      "Volume": 7537,
+      "PricePercentageChange": -0.19
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T13:05:00+05:30",
+      "Open": 550.35,
+      "High": 551.75,
+      "Low": 550,
+      "Close": 551.75,
+      "Volume": 2354,
+      "PricePercentageChange": 0.25
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T13:10:00+05:30",
+      "Open": 551.75,
+      "High": 552.65,
+      "Low": 551,
+      "Close": 552.15,
+      "Volume": 5807,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T13:15:00+05:30",
+      "Open": 552.15,
+      "High": 552.6,
+      "Low": 551.35,
+      "Close": 552.5,
+      "Volume": 802,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T13:20:00+05:30",
+      "Open": 552.5,
+      "High": 552.5,
+      "Low": 550.05,
+      "Close": 550.2,
+      "Volume": 4585,
+      "PricePercentageChange": -0.42
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T13:25:00+05:30",
+      "Open": 550.2,
+      "High": 552,
+      "Low": 550.2,
+      "Close": 551.85,
+      "Volume": 1773,
+      "PricePercentageChange": 0.30
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T13:30:00+05:30",
+      "Open": 552.6,
+      "High": 556.6,
+      "Low": 551.8,
+      "Close": 555.85,
+      "Volume": 20094,
+      "PricePercentageChange": 0.72
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T13:35:00+05:30",
+      "Open": 555.85,
+      "High": 555.85,
+      "Low": 551.85,
+      "Close": 552.3,
+      "Volume": 7330,
+      "PricePercentageChange": -0.64
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T13:40:00+05:30",
+      "Open": 551.6,
+      "High": 552.8,
+      "Low": 551.2,
+      "Close": 551.6,
+      "Volume": 5435,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T13:45:00+05:30",
+      "Open": 552,
+      "High": 555,
+      "Low": 551.8,
+      "Close": 554.45,
+      "Volume": 3299,
+      "PricePercentageChange": 0.51
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T13:50:00+05:30",
+      "Open": 554.05,
+      "High": 554.85,
+      "Low": 553.5,
+      "Close": 553.5,
+      "Volume": 3348,
+      "PricePercentageChange": -0.17
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T13:55:00+05:30",
+      "Open": 553.5,
+      "High": 554.5,
+      "Low": 553.35,
+      "Close": 554.5,
+      "Volume": 2492,
+      "PricePercentageChange": 0.18
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T14:00:00+05:30",
+      "Open": 554.5,
+      "High": 554.9,
+      "Low": 553.8,
+      "Close": 553.8,
+      "Volume": 1414,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T14:05:00+05:30",
+      "Open": 553.8,
+      "High": 554.2,
+      "Low": 552,
+      "Close": 553.1,
+      "Volume": 3835,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T14:10:00+05:30",
+      "Open": 553.25,
+      "High": 555.35,
+      "Low": 553,
+      "Close": 554.95,
+      "Volume": 5047,
+      "PricePercentageChange": 0.33
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T14:15:00+05:30",
+      "Open": 554.95,
+      "High": 558.95,
+      "Low": 554.75,
+      "Close": 555.8,
+      "Volume": 17751,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T14:20:00+05:30",
+      "Open": 556.15,
+      "High": 556.15,
+      "Low": 554.3,
+      "Close": 554.45,
+      "Volume": 3535,
+      "PricePercentageChange": -0.24
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T14:25:00+05:30",
+      "Open": 554.45,
+      "High": 555.3,
+      "Low": 554.4,
+      "Close": 554.6,
+      "Volume": 1871,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T14:30:00+05:30",
+      "Open": 554.6,
+      "High": 554.8,
+      "Low": 549.1,
+      "Close": 550.85,
+      "Volume": 34947,
+      "PricePercentageChange": -0.68
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T14:35:00+05:30",
+      "Open": 550.25,
+      "High": 551.3,
+      "Low": 549,
+      "Close": 551.2,
+      "Volume": 9284,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T14:40:00+05:30",
+      "Open": 551.7,
+      "High": 551.7,
+      "Low": 550.75,
+      "Close": 550.8,
+      "Volume": 836,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T14:45:00+05:30",
+      "Open": 550.8,
+      "High": 551.55,
+      "Low": 550.5,
+      "Close": 551.2,
+      "Volume": 6970,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T14:50:00+05:30",
+      "Open": 551,
+      "High": 553.45,
+      "Low": 550.05,
+      "Close": 550.05,
+      "Volume": 7757,
+      "PricePercentageChange": -0.21
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T14:55:00+05:30",
+      "Open": 550.05,
+      "High": 551.5,
+      "Low": 550.05,
+      "Close": 551.5,
+      "Volume": 2589,
+      "PricePercentageChange": 0.26
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T15:00:00+05:30",
+      "Open": 551.5,
+      "High": 551.5,
+      "Low": 549,
+      "Close": 549,
+      "Volume": 5794,
+      "PricePercentageChange": -0.46
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T15:05:00+05:30",
+      "Open": 549.2,
+      "High": 552,
+      "Low": 548.15,
+      "Close": 552,
+      "Volume": 24035,
+      "PricePercentageChange": 0.54
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T15:10:00+05:30",
+      "Open": 552,
+      "High": 553,
+      "Low": 550,
+      "Close": 550.1,
+      "Volume": 4976,
+      "PricePercentageChange": -0.35
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T15:15:00+05:30",
+      "Open": 550.15,
+      "High": 552.15,
+      "Low": 549.5,
+      "Close": 551.65,
+      "Volume": 20557,
+      "PricePercentageChange": 0.28
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T15:20:00+05:30",
+      "Open": 551.65,
+      "High": 551.65,
+      "Low": 549.55,
+      "Close": 550,
+      "Volume": 11930,
+      "PricePercentageChange": -0.30
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-25T15:25:00+05:30",
+      "Open": 549.65,
+      "High": 550.4,
+      "Low": 549.65,
+      "Close": 550.4,
+      "Volume": 18634,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T09:15:00+05:30",
+      "Open": 555.3,
+      "High": 555.3,
+      "Low": 544.5,
+      "Close": 547.35,
+      "Volume": 40902,
+      "PricePercentageChange": -0.56
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T09:20:00+05:30",
+      "Open": 547.35,
+      "High": 547.35,
+      "Low": 542.45,
+      "Close": 544.1,
+      "Volume": 14829,
+      "PricePercentageChange": -0.60
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T09:25:00+05:30",
+      "Open": 544,
+      "High": 544,
+      "Low": 540.6,
+      "Close": 541.4,
+      "Volume": 10452,
+      "PricePercentageChange": -0.50
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T09:30:00+05:30",
+      "Open": 541.95,
+      "High": 541.95,
+      "Low": 539.4,
+      "Close": 541.25,
+      "Volume": 14847,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T09:35:00+05:30",
+      "Open": 541.95,
+      "High": 544.25,
+      "Low": 541.3,
+      "Close": 542.25,
+      "Volume": 8972,
+      "PricePercentageChange": 0.18
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T09:40:00+05:30",
+      "Open": 542.25,
+      "High": 544.15,
+      "Low": 540.8,
+      "Close": 540.8,
+      "Volume": 8630,
+      "PricePercentageChange": -0.27
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T09:45:00+05:30",
+      "Open": 542,
+      "High": 544.45,
+      "Low": 540.8,
+      "Close": 544.45,
+      "Volume": 21233,
+      "PricePercentageChange": 0.67
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T09:50:00+05:30",
+      "Open": 544.45,
+      "High": 544.45,
+      "Low": 541.3,
+      "Close": 542.85,
+      "Volume": 8737,
+      "PricePercentageChange": -0.29
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T09:55:00+05:30",
+      "Open": 542.85,
+      "High": 544.85,
+      "Low": 542.45,
+      "Close": 543.65,
+      "Volume": 5666,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T10:00:00+05:30",
+      "Open": 543.65,
+      "High": 543.8,
+      "Low": 542.65,
+      "Close": 542.9,
+      "Volume": 3242,
+      "PricePercentageChange": -0.14
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T10:05:00+05:30",
+      "Open": 542.9,
+      "High": 543.9,
+      "Low": 542.2,
+      "Close": 543.5,
+      "Volume": 4258,
+      "PricePercentageChange": 0.11
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T10:10:00+05:30",
+      "Open": 543.5,
+      "High": 543.5,
+      "Low": 540.95,
+      "Close": 541.3,
+      "Volume": 6424,
+      "PricePercentageChange": -0.41
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T10:15:00+05:30",
+      "Open": 541.85,
+      "High": 542,
+      "Low": 541.1,
+      "Close": 541.25,
+      "Volume": 2061,
+      "PricePercentageChange": -0.01
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T10:20:00+05:30",
+      "Open": 541.25,
+      "High": 541.7,
+      "Low": 541,
+      "Close": 541.6,
+      "Volume": 2513,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T10:25:00+05:30",
+      "Open": 541.6,
+      "High": 541.6,
+      "Low": 541,
+      "Close": 541,
+      "Volume": 654,
+      "PricePercentageChange": -0.11
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T10:30:00+05:30",
+      "Open": 541,
+      "High": 541.1,
+      "Low": 539.4,
+      "Close": 540.5,
+      "Volume": 9666,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T10:35:00+05:30",
+      "Open": 540.9,
+      "High": 542.8,
+      "Low": 540.15,
+      "Close": 541.6,
+      "Volume": 4813,
+      "PricePercentageChange": 0.20
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T10:40:00+05:30",
+      "Open": 541.05,
+      "High": 541.4,
+      "Low": 540.4,
+      "Close": 541,
+      "Volume": 1107,
+      "PricePercentageChange": -0.11
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T10:45:00+05:30",
+      "Open": 540.4,
+      "High": 541.25,
+      "Low": 540.4,
+      "Close": 540.55,
+      "Volume": 1387,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T10:50:00+05:30",
+      "Open": 541.15,
+      "High": 541.25,
+      "Low": 540.55,
+      "Close": 540.8,
+      "Volume": 1307,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T10:55:00+05:30",
+      "Open": 540.8,
+      "High": 541.9,
+      "Low": 540.55,
+      "Close": 541.45,
+      "Volume": 1881,
+      "PricePercentageChange": 0.12
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T11:00:00+05:30",
+      "Open": 541.45,
+      "High": 542.05,
+      "Low": 540.55,
+      "Close": 541.8,
+      "Volume": 1384,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T11:05:00+05:30",
+      "Open": 541.3,
+      "High": 541.6,
+      "Low": 540.3,
+      "Close": 540.65,
+      "Volume": 1912,
+      "PricePercentageChange": -0.21
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T11:10:00+05:30",
+      "Open": 540.65,
+      "High": 540.95,
+      "Low": 540.05,
+      "Close": 540.25,
+      "Volume": 740,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T11:15:00+05:30",
+      "Open": 540.25,
+      "High": 540.95,
+      "Low": 540.05,
+      "Close": 540.95,
+      "Volume": 1622,
+      "PricePercentageChange": 0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T11:20:00+05:30",
+      "Open": 540.95,
+      "High": 541.25,
+      "Low": 540.3,
+      "Close": 540.5,
+      "Volume": 1233,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T11:25:00+05:30",
+      "Open": 540.5,
+      "High": 541.2,
+      "Low": 540,
+      "Close": 541.2,
+      "Volume": 490,
+      "PricePercentageChange": 0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T11:30:00+05:30",
+      "Open": 541.25,
+      "High": 541.25,
+      "Low": 540,
+      "Close": 540.4,
+      "Volume": 4118,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T11:35:00+05:30",
+      "Open": 540.1,
+      "High": 540.7,
+      "Low": 540.1,
+      "Close": 540.25,
+      "Volume": 855,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T11:40:00+05:30",
+      "Open": 540.25,
+      "High": 540.65,
+      "Low": 539.95,
+      "Close": 540,
+      "Volume": 1677,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T11:45:00+05:30",
+      "Open": 540,
+      "High": 541.8,
+      "Low": 540,
+      "Close": 541.55,
+      "Volume": 8654,
+      "PricePercentageChange": 0.29
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T11:50:00+05:30",
+      "Open": 541.55,
+      "High": 541.55,
+      "Low": 540.7,
+      "Close": 540.75,
+      "Volume": 974,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T11:55:00+05:30",
+      "Open": 541.1,
+      "High": 541.1,
+      "Low": 540,
+      "Close": 540.2,
+      "Volume": 1660,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T12:00:00+05:30",
+      "Open": 540.2,
+      "High": 540.6,
+      "Low": 540,
+      "Close": 540.1,
+      "Volume": 1041,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T12:05:00+05:30",
+      "Open": 540.1,
+      "High": 540.9,
+      "Low": 540,
+      "Close": 540.1,
+      "Volume": 1696,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T12:10:00+05:30",
+      "Open": 540.1,
+      "High": 540.75,
+      "Low": 540.05,
+      "Close": 540.1,
+      "Volume": 936,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T12:15:00+05:30",
+      "Open": 540.1,
+      "High": 540.55,
+      "Low": 540.1,
+      "Close": 540.1,
+      "Volume": 680,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T12:20:00+05:30",
+      "Open": 540.1,
+      "High": 540.35,
+      "Low": 540,
+      "Close": 540,
+      "Volume": 873,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T12:25:00+05:30",
+      "Open": 540,
+      "High": 540.25,
+      "Low": 540,
+      "Close": 540,
+      "Volume": 645,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T12:30:00+05:30",
+      "Open": 540,
+      "High": 540.5,
+      "Low": 540,
+      "Close": 540.5,
+      "Volume": 1980,
+      "PricePercentageChange": 0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T12:35:00+05:30",
+      "Open": 540.5,
+      "High": 540.5,
+      "Low": 540,
+      "Close": 540,
+      "Volume": 1074,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T12:40:00+05:30",
+      "Open": 540,
+      "High": 540.45,
+      "Low": 540,
+      "Close": 540,
+      "Volume": 818,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T12:45:00+05:30",
+      "Open": 540,
+      "High": 540.45,
+      "Low": 540,
+      "Close": 540,
+      "Volume": 332,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T12:50:00+05:30",
+      "Open": 541.2,
+      "High": 541.6,
+      "Low": 540,
+      "Close": 540,
+      "Volume": 4280,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T12:55:00+05:30",
+      "Open": 540,
+      "High": 540.75,
+      "Low": 540,
+      "Close": 540.65,
+      "Volume": 634,
+      "PricePercentageChange": 0.12
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T13:00:00+05:30",
+      "Open": 540.65,
+      "High": 540.75,
+      "Low": 540,
+      "Close": 540.3,
+      "Volume": 1092,
+      "PricePercentageChange": -0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T13:05:00+05:30",
+      "Open": 540.3,
+      "High": 540.7,
+      "Low": 540.2,
+      "Close": 540.65,
+      "Volume": 140,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T13:10:00+05:30",
+      "Open": 540.7,
+      "High": 543.2,
+      "Low": 540.7,
+      "Close": 541.55,
+      "Volume": 8130,
+      "PricePercentageChange": 0.17
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T13:15:00+05:30",
+      "Open": 541.55,
+      "High": 541.7,
+      "Low": 540.55,
+      "Close": 541.5,
+      "Volume": 826,
+      "PricePercentageChange": -0.01
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T13:20:00+05:30",
+      "Open": 541.3,
+      "High": 542.85,
+      "Low": 541.1,
+      "Close": 542.4,
+      "Volume": 2219,
+      "PricePercentageChange": 0.17
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T13:25:00+05:30",
+      "Open": 542.4,
+      "High": 543.2,
+      "Low": 542,
+      "Close": 542.65,
+      "Volume": 417,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T13:30:00+05:30",
+      "Open": 542.65,
+      "High": 543,
+      "Low": 541.6,
+      "Close": 543,
+      "Volume": 2919,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T13:35:00+05:30",
+      "Open": 543,
+      "High": 543,
+      "Low": 541.6,
+      "Close": 541.95,
+      "Volume": 380,
+      "PricePercentageChange": -0.19
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T13:40:00+05:30",
+      "Open": 541.85,
+      "High": 541.85,
+      "Low": 540.3,
+      "Close": 540.8,
+      "Volume": 6252,
+      "PricePercentageChange": -0.21
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T13:45:00+05:30",
+      "Open": 540.35,
+      "High": 541.6,
+      "Low": 540.35,
+      "Close": 540.4,
+      "Volume": 1690,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T13:50:00+05:30",
+      "Open": 540.4,
+      "High": 540.9,
+      "Low": 540.4,
+      "Close": 540.4,
+      "Volume": 654,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T13:55:00+05:30",
+      "Open": 540.4,
+      "High": 540.95,
+      "Low": 540.35,
+      "Close": 540.9,
+      "Volume": 640,
+      "PricePercentageChange": 0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T14:00:00+05:30",
+      "Open": 540.9,
+      "High": 541.2,
+      "Low": 540.15,
+      "Close": 540.15,
+      "Volume": 1635,
+      "PricePercentageChange": -0.14
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T14:05:00+05:30",
+      "Open": 540.15,
+      "High": 541.8,
+      "Low": 540.15,
+      "Close": 540.5,
+      "Volume": 1380,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T14:10:00+05:30",
+      "Open": 540.5,
+      "High": 540.55,
+      "Low": 540,
+      "Close": 540,
+      "Volume": 1482,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T14:15:00+05:30",
+      "Open": 540,
+      "High": 540.6,
+      "Low": 539.85,
+      "Close": 540.15,
+      "Volume": 7524,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T14:20:00+05:30",
+      "Open": 540.15,
+      "High": 540.6,
+      "Low": 540,
+      "Close": 540,
+      "Volume": 2214,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T14:25:00+05:30",
+      "Open": 540,
+      "High": 540.45,
+      "Low": 538.35,
+      "Close": 540.45,
+      "Volume": 16969,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T14:30:00+05:30",
+      "Open": 540.4,
+      "High": 540.5,
+      "Low": 540,
+      "Close": 540,
+      "Volume": 3133,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T14:35:00+05:30",
+      "Open": 540,
+      "High": 540.35,
+      "Low": 540,
+      "Close": 540,
+      "Volume": 578,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T14:40:00+05:30",
+      "Open": 540,
+      "High": 540,
+      "Low": 534.3,
+      "Close": 535.5,
+      "Volume": 14854,
+      "PricePercentageChange": -0.84
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T14:45:00+05:30",
+      "Open": 535.6,
+      "High": 536.9,
+      "Low": 535.15,
+      "Close": 536.8,
+      "Volume": 2410,
+      "PricePercentageChange": 0.24
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T14:50:00+05:30",
+      "Open": 536.8,
+      "High": 538.65,
+      "Low": 536.5,
+      "Close": 537.45,
+      "Volume": 4628,
+      "PricePercentageChange": 0.12
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T14:55:00+05:30",
+      "Open": 537.45,
+      "High": 539.65,
+      "Low": 537.45,
+      "Close": 538.5,
+      "Volume": 2876,
+      "PricePercentageChange": 0.19
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T15:00:00+05:30",
+      "Open": 538.2,
+      "High": 538.65,
+      "Low": 536.05,
+      "Close": 536.85,
+      "Volume": 7601,
+      "PricePercentageChange": -0.31
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T15:05:00+05:30",
+      "Open": 536.85,
+      "High": 539.85,
+      "Low": 535.7,
+      "Close": 539.85,
+      "Volume": 14401,
+      "PricePercentageChange": 0.56
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T15:10:00+05:30",
+      "Open": 539.5,
+      "High": 543.55,
+      "Low": 539.5,
+      "Close": 542.7,
+      "Volume": 25222,
+      "PricePercentageChange": 0.53
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T15:15:00+05:30",
+      "Open": 542.7,
+      "High": 544,
+      "Low": 541.35,
+      "Close": 542.25,
+      "Volume": 17833,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T15:20:00+05:30",
+      "Open": 542.5,
+      "High": 544,
+      "Low": 541,
+      "Close": 544,
+      "Volume": 18118,
+      "PricePercentageChange": 0.32
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-26T15:25:00+05:30",
+      "Open": 544,
+      "High": 548.5,
+      "Low": 543.15,
+      "Close": 543.3,
+      "Volume": 18294,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T09:15:00+05:30",
+      "Open": 535.1,
+      "High": 538.9,
+      "Low": 533.55,
+      "Close": 533.85,
+      "Volume": 15551,
+      "PricePercentageChange": -1.77
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T09:20:00+05:30",
+      "Open": 534.75,
+      "High": 536.1,
+      "Low": 532.5,
+      "Close": 533.95,
+      "Volume": 16275,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T09:25:00+05:30",
+      "Open": 533.95,
+      "High": 534.15,
+      "Low": 532.3,
+      "Close": 533.55,
+      "Volume": 5693,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T09:30:00+05:30",
+      "Open": 533.6,
+      "High": 535.35,
+      "Low": 531.35,
+      "Close": 531.65,
+      "Volume": 9334,
+      "PricePercentageChange": -0.36
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T09:35:00+05:30",
+      "Open": 532.05,
+      "High": 534,
+      "Low": 531.15,
+      "Close": 533.35,
+      "Volume": 7427,
+      "PricePercentageChange": 0.32
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T09:40:00+05:30",
+      "Open": 533.35,
+      "High": 539.8,
+      "Low": 533.25,
+      "Close": 537.45,
+      "Volume": 15658,
+      "PricePercentageChange": 0.76
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T09:45:00+05:30",
+      "Open": 538.35,
+      "High": 542.3,
+      "Low": 536.9,
+      "Close": 540.85,
+      "Volume": 26893,
+      "PricePercentageChange": 0.63
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T09:50:00+05:30",
+      "Open": 541.1,
+      "High": 541.6,
+      "Low": 540,
+      "Close": 540.45,
+      "Volume": 7500,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T09:55:00+05:30",
+      "Open": 540.45,
+      "High": 541.45,
+      "Low": 540.1,
+      "Close": 541.05,
+      "Volume": 2215,
+      "PricePercentageChange": 0.11
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T10:00:00+05:30",
+      "Open": 541.05,
+      "High": 541.9,
+      "Low": 540.8,
+      "Close": 541.05,
+      "Volume": 2595,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T10:05:00+05:30",
+      "Open": 541.05,
+      "High": 541.05,
+      "Low": 534.55,
+      "Close": 535.25,
+      "Volume": 26075,
+      "PricePercentageChange": -1.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T10:10:00+05:30",
+      "Open": 535,
+      "High": 535.7,
+      "Low": 534.2,
+      "Close": 535.1,
+      "Volume": 9978,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T10:15:00+05:30",
+      "Open": 535.1,
+      "High": 535.35,
+      "Low": 534,
+      "Close": 534.05,
+      "Volume": 1058,
+      "PricePercentageChange": -0.20
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T10:20:00+05:30",
+      "Open": 534.05,
+      "High": 535.75,
+      "Low": 534,
+      "Close": 534.75,
+      "Volume": 8893,
+      "PricePercentageChange": 0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T10:25:00+05:30",
+      "Open": 534.6,
+      "High": 535.5,
+      "Low": 533.3,
+      "Close": 533.85,
+      "Volume": 3277,
+      "PricePercentageChange": -0.17
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T10:30:00+05:30",
+      "Open": 533.95,
+      "High": 535.5,
+      "Low": 533.15,
+      "Close": 534.7,
+      "Volume": 8825,
+      "PricePercentageChange": 0.16
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T10:35:00+05:30",
+      "Open": 534.4,
+      "High": 534.9,
+      "Low": 534.1,
+      "Close": 534.85,
+      "Volume": 894,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T10:40:00+05:30",
+      "Open": 534.55,
+      "High": 535.1,
+      "Low": 533.75,
+      "Close": 535,
+      "Volume": 2715,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T10:45:00+05:30",
+      "Open": 535,
+      "High": 535.4,
+      "Low": 534.05,
+      "Close": 534.8,
+      "Volume": 2746,
+      "PricePercentageChange": -0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T10:50:00+05:30",
+      "Open": 534.8,
+      "High": 535.5,
+      "Low": 534.3,
+      "Close": 534.3,
+      "Volume": 1943,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T10:55:00+05:30",
+      "Open": 534.3,
+      "High": 536,
+      "Low": 534.3,
+      "Close": 535,
+      "Volume": 6127,
+      "PricePercentageChange": 0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T11:00:00+05:30",
+      "Open": 535,
+      "High": 535.35,
+      "Low": 534,
+      "Close": 534.8,
+      "Volume": 2313,
+      "PricePercentageChange": -0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T11:05:00+05:30",
+      "Open": 534.8,
+      "High": 535.25,
+      "Low": 534.35,
+      "Close": 534.65,
+      "Volume": 769,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T11:10:00+05:30",
+      "Open": 534.65,
+      "High": 535.2,
+      "Low": 534,
+      "Close": 534.75,
+      "Volume": 527,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T11:15:00+05:30",
+      "Open": 534.75,
+      "High": 535.45,
+      "Low": 534.5,
+      "Close": 534.5,
+      "Volume": 1520,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T11:20:00+05:30",
+      "Open": 534.5,
+      "High": 534.8,
+      "Low": 533.7,
+      "Close": 534.8,
+      "Volume": 1602,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T11:25:00+05:30",
+      "Open": 534.8,
+      "High": 535.2,
+      "Low": 533.55,
+      "Close": 534.15,
+      "Volume": 2208,
+      "PricePercentageChange": -0.12
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T11:30:00+05:30",
+      "Open": 534.15,
+      "High": 534.45,
+      "Low": 533.5,
+      "Close": 533.95,
+      "Volume": 604,
+      "PricePercentageChange": -0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T11:35:00+05:30",
+      "Open": 533.95,
+      "High": 535.7,
+      "Low": 533.05,
+      "Close": 534.2,
+      "Volume": 3183,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T11:40:00+05:30",
+      "Open": 534.2,
+      "High": 535.25,
+      "Low": 534.2,
+      "Close": 534.65,
+      "Volume": 613,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T11:45:00+05:30",
+      "Open": 534.75,
+      "High": 535.45,
+      "Low": 534.5,
+      "Close": 535.2,
+      "Volume": 1590,
+      "PricePercentageChange": 0.10
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T11:50:00+05:30",
+      "Open": 535.15,
+      "High": 535.15,
+      "Low": 534.1,
+      "Close": 534.95,
+      "Volume": 1112,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T11:55:00+05:30",
+      "Open": 534.7,
+      "High": 534.7,
+      "Low": 534.2,
+      "Close": 534.6,
+      "Volume": 377,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T12:00:00+05:30",
+      "Open": 534.6,
+      "High": 534.6,
+      "Low": 534.1,
+      "Close": 534.2,
+      "Volume": 357,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T12:05:00+05:30",
+      "Open": 534.2,
+      "High": 535,
+      "Low": 534.1,
+      "Close": 535,
+      "Volume": 491,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T12:10:00+05:30",
+      "Open": 535,
+      "High": 535,
+      "Low": 534.4,
+      "Close": 534.95,
+      "Volume": 262,
+      "PricePercentageChange": -0.01
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T12:15:00+05:30",
+      "Open": 534.95,
+      "High": 535,
+      "Low": 534,
+      "Close": 534,
+      "Volume": 1091,
+      "PricePercentageChange": -0.18
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T12:20:00+05:30",
+      "Open": 533.5,
+      "High": 534.85,
+      "Low": 533.5,
+      "Close": 533.55,
+      "Volume": 3850,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T12:25:00+05:30",
+      "Open": 533.55,
+      "High": 534.45,
+      "Low": 532.1,
+      "Close": 532.5,
+      "Volume": 3204,
+      "PricePercentageChange": -0.20
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T12:30:00+05:30",
+      "Open": 532.5,
+      "High": 534.6,
+      "Low": 532.15,
+      "Close": 532.75,
+      "Volume": 2220,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T12:35:00+05:30",
+      "Open": 532.75,
+      "High": 533.35,
+      "Low": 532.4,
+      "Close": 533.2,
+      "Volume": 646,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T12:40:00+05:30",
+      "Open": 533.1,
+      "High": 533.1,
+      "Low": 532.05,
+      "Close": 532.85,
+      "Volume": 467,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T12:45:00+05:30",
+      "Open": 532.45,
+      "High": 533.15,
+      "Low": 532.35,
+      "Close": 532.45,
+      "Volume": 682,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T12:50:00+05:30",
+      "Open": 532.45,
+      "High": 533.35,
+      "Low": 530.1,
+      "Close": 530.55,
+      "Volume": 13887,
+      "PricePercentageChange": -0.36
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T12:55:00+05:30",
+      "Open": 530.55,
+      "High": 532.6,
+      "Low": 530.1,
+      "Close": 532.15,
+      "Volume": 6684,
+      "PricePercentageChange": 0.30
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T13:00:00+05:30",
+      "Open": 532.15,
+      "High": 532.2,
+      "Low": 530.3,
+      "Close": 531.6,
+      "Volume": 1889,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T13:05:00+05:30",
+      "Open": 531.6,
+      "High": 531.7,
+      "Low": 530.6,
+      "Close": 531.1,
+      "Volume": 1150,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T13:10:00+05:30",
+      "Open": 531.35,
+      "High": 531.35,
+      "Low": 530.35,
+      "Close": 530.35,
+      "Volume": 761,
+      "PricePercentageChange": -0.14
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T13:15:00+05:30",
+      "Open": 530.35,
+      "High": 531.5,
+      "Low": 530.3,
+      "Close": 531.45,
+      "Volume": 685,
+      "PricePercentageChange": 0.21
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T13:20:00+05:30",
+      "Open": 531,
+      "High": 531.7,
+      "Low": 531,
+      "Close": 531.2,
+      "Volume": 681,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T13:25:00+05:30",
+      "Open": 531.2,
+      "High": 531.6,
+      "Low": 531.2,
+      "Close": 531.2,
+      "Volume": 317,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T13:30:00+05:30",
+      "Open": 531.2,
+      "High": 532,
+      "Low": 530.55,
+      "Close": 531.8,
+      "Volume": 2940,
+      "PricePercentageChange": 0.11
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T13:35:00+05:30",
+      "Open": 531.8,
+      "High": 531.8,
+      "Low": 530.4,
+      "Close": 530.6,
+      "Volume": 650,
+      "PricePercentageChange": -0.23
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T13:40:00+05:30",
+      "Open": 530.6,
+      "High": 533.6,
+      "Low": 530.55,
+      "Close": 533,
+      "Volume": 3532,
+      "PricePercentageChange": 0.45
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T13:45:00+05:30",
+      "Open": 532.6,
+      "High": 533,
+      "Low": 531.1,
+      "Close": 533,
+      "Volume": 1130,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T13:50:00+05:30",
+      "Open": 533,
+      "High": 533,
+      "Low": 530.75,
+      "Close": 532.05,
+      "Volume": 2003,
+      "PricePercentageChange": -0.18
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T13:55:00+05:30",
+      "Open": 532.05,
+      "High": 532.8,
+      "Low": 531.95,
+      "Close": 532.25,
+      "Volume": 997,
+      "PricePercentageChange": 0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T14:00:00+05:30",
+      "Open": 532.25,
+      "High": 533,
+      "Low": 531.2,
+      "Close": 533,
+      "Volume": 1586,
+      "PricePercentageChange": 0.14
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T14:05:00+05:30",
+      "Open": 533,
+      "High": 533,
+      "Low": 531.5,
+      "Close": 532.3,
+      "Volume": 1520,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T14:10:00+05:30",
+      "Open": 532.3,
+      "High": 532.7,
+      "Low": 531.6,
+      "Close": 532.7,
+      "Volume": 842,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T14:15:00+05:30",
+      "Open": 532.7,
+      "High": 532.7,
+      "Low": 531.8,
+      "Close": 531.9,
+      "Volume": 364,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T14:20:00+05:30",
+      "Open": 531.9,
+      "High": 533,
+      "Low": 531.6,
+      "Close": 532.9,
+      "Volume": 1187,
+      "PricePercentageChange": 0.19
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T14:25:00+05:30",
+      "Open": 532.9,
+      "High": 532.9,
+      "Low": 531.5,
+      "Close": 531.9,
+      "Volume": 4396,
+      "PricePercentageChange": -0.19
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T14:30:00+05:30",
+      "Open": 531.9,
+      "High": 531.9,
+      "Low": 530.4,
+      "Close": 531,
+      "Volume": 6026,
+      "PricePercentageChange": -0.17
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T14:35:00+05:30",
+      "Open": 531.45,
+      "High": 531.75,
+      "Low": 530.55,
+      "Close": 531.2,
+      "Volume": 1182,
+      "PricePercentageChange": 0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T14:40:00+05:30",
+      "Open": 531.2,
+      "High": 531.5,
+      "Low": 530.45,
+      "Close": 530.45,
+      "Volume": 963,
+      "PricePercentageChange": -0.14
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T14:45:00+05:30",
+      "Open": 530.45,
+      "High": 531.1,
+      "Low": 528,
+      "Close": 530.15,
+      "Volume": 8855,
+      "PricePercentageChange": -0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T14:50:00+05:30",
+      "Open": 530.15,
+      "High": 530.45,
+      "Low": 528.35,
+      "Close": 529,
+      "Volume": 2461,
+      "PricePercentageChange": -0.22
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T14:55:00+05:30",
+      "Open": 529.75,
+      "High": 529.95,
+      "Low": 526.8,
+      "Close": 529.25,
+      "Volume": 9934,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T15:00:00+05:30",
+      "Open": 528.75,
+      "High": 528.8,
+      "Low": 525.9,
+      "Close": 526.6,
+      "Volume": 7314,
+      "PricePercentageChange": -0.50
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T15:05:00+05:30",
+      "Open": 526.6,
+      "High": 526.9,
+      "Low": 522.25,
+      "Close": 525,
+      "Volume": 12794,
+      "PricePercentageChange": -0.30
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T15:10:00+05:30",
+      "Open": 524.8,
+      "High": 526.4,
+      "Low": 522.5,
+      "Close": 523.15,
+      "Volume": 12585,
+      "PricePercentageChange": -0.35
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T15:15:00+05:30",
+      "Open": 523.7,
+      "High": 524.45,
+      "Low": 517.55,
+      "Close": 522,
+      "Volume": 29963,
+      "PricePercentageChange": -0.22
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T15:20:00+05:30",
+      "Open": 522.5,
+      "High": 524.6,
+      "Low": 520,
+      "Close": 520,
+      "Volume": 17682,
+      "PricePercentageChange": -0.38
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-28T15:25:00+05:30",
+      "Open": 520.25,
+      "High": 522.95,
+      "Low": 520,
+      "Close": 520.9,
+      "Volume": 12250,
+      "PricePercentageChange": 0.17
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T09:15:00+05:30",
+      "Open": 523.95,
+      "High": 528.2,
+      "Low": 520.8,
+      "Close": 524.1,
+      "Volume": 19705,
+      "PricePercentageChange": 0.61
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T09:20:00+05:30",
+      "Open": 524.1,
+      "High": 524.1,
+      "Low": 518.4,
+      "Close": 519.4,
+      "Volume": 9354,
+      "PricePercentageChange": -0.90
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T09:25:00+05:30",
+      "Open": 519.35,
+      "High": 519.35,
+      "Low": 515.2,
+      "Close": 516.2,
+      "Volume": 10412,
+      "PricePercentageChange": -0.62
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T09:30:00+05:30",
+      "Open": 516.2,
+      "High": 519.6,
+      "Low": 516.15,
+      "Close": 518.95,
+      "Volume": 15740,
+      "PricePercentageChange": 0.53
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T09:35:00+05:30",
+      "Open": 518.95,
+      "High": 520,
+      "Low": 518.35,
+      "Close": 519.45,
+      "Volume": 11070,
+      "PricePercentageChange": 0.10
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T09:40:00+05:30",
+      "Open": 519.45,
+      "High": 524.9,
+      "Low": 519.15,
+      "Close": 524.05,
+      "Volume": 13542,
+      "PricePercentageChange": 0.88
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T09:45:00+05:30",
+      "Open": 524.05,
+      "High": 524.35,
+      "Low": 523,
+      "Close": 523.4,
+      "Volume": 2204,
+      "PricePercentageChange": -0.12
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T09:50:00+05:30",
+      "Open": 523.4,
+      "High": 536.5,
+      "Low": 523.05,
+      "Close": 535.65,
+      "Volume": 34734,
+      "PricePercentageChange": 2.29
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T09:55:00+05:30",
+      "Open": 535,
+      "High": 537.45,
+      "Low": 534.2,
+      "Close": 534.9,
+      "Volume": 20775,
+      "PricePercentageChange": -0.14
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T10:00:00+05:30",
+      "Open": 534.9,
+      "High": 535.15,
+      "Low": 533.4,
+      "Close": 534,
+      "Volume": 10525,
+      "PricePercentageChange": -0.17
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T10:05:00+05:30",
+      "Open": 533.45,
+      "High": 539.45,
+      "Low": 533.45,
+      "Close": 536.1,
+      "Volume": 18080,
+      "PricePercentageChange": 0.39
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T10:10:00+05:30",
+      "Open": 535.7,
+      "High": 536.6,
+      "Low": 533.5,
+      "Close": 536.6,
+      "Volume": 18605,
+      "PricePercentageChange": 0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T10:15:00+05:30",
+      "Open": 536.6,
+      "High": 536.75,
+      "Low": 534.55,
+      "Close": 536.05,
+      "Volume": 11303,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T10:20:00+05:30",
+      "Open": 536.05,
+      "High": 536.05,
+      "Low": 534.3,
+      "Close": 535.05,
+      "Volume": 2722,
+      "PricePercentageChange": -0.19
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T10:25:00+05:30",
+      "Open": 535.05,
+      "High": 535.4,
+      "Low": 534.65,
+      "Close": 535,
+      "Volume": 1445,
+      "PricePercentageChange": -0.01
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T10:30:00+05:30",
+      "Open": 535,
+      "High": 535,
+      "Low": 534.4,
+      "Close": 534.6,
+      "Volume": 711,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T10:35:00+05:30",
+      "Open": 534.6,
+      "High": 535.9,
+      "Low": 534.4,
+      "Close": 535.3,
+      "Volume": 4713,
+      "PricePercentageChange": 0.13
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T10:40:00+05:30",
+      "Open": 535.45,
+      "High": 535.95,
+      "Low": 535,
+      "Close": 535.6,
+      "Volume": 720,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T10:45:00+05:30",
+      "Open": 535.6,
+      "High": 536,
+      "Low": 534.7,
+      "Close": 535,
+      "Volume": 2022,
+      "PricePercentageChange": -0.11
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T10:50:00+05:30",
+      "Open": 535,
+      "High": 535,
+      "Low": 534.4,
+      "Close": 534.5,
+      "Volume": 1000,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T10:55:00+05:30",
+      "Open": 534.5,
+      "High": 535.5,
+      "Low": 534.4,
+      "Close": 535.5,
+      "Volume": 2088,
+      "PricePercentageChange": 0.19
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T11:00:00+05:30",
+      "Open": 535.5,
+      "High": 537.1,
+      "Low": 534.8,
+      "Close": 536.1,
+      "Volume": 5712,
+      "PricePercentageChange": 0.11
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T11:05:00+05:30",
+      "Open": 536.1,
+      "High": 542,
+      "Low": 535.25,
+      "Close": 539.6,
+      "Volume": 18393,
+      "PricePercentageChange": 0.65
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T11:10:00+05:30",
+      "Open": 539.6,
+      "High": 539.65,
+      "Low": 539.1,
+      "Close": 539.45,
+      "Volume": 785,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T11:15:00+05:30",
+      "Open": 539.45,
+      "High": 539.45,
+      "Low": 538,
+      "Close": 538.5,
+      "Volume": 3104,
+      "PricePercentageChange": -0.18
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T11:20:00+05:30",
+      "Open": 538.5,
+      "High": 538.65,
+      "Low": 537.9,
+      "Close": 538,
+      "Volume": 2965,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T11:25:00+05:30",
+      "Open": 537.65,
+      "High": 543.75,
+      "Low": 537,
+      "Close": 543.75,
+      "Volume": 16335,
+      "PricePercentageChange": 1.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T11:30:00+05:30",
+      "Open": 543.75,
+      "High": 544.1,
+      "Low": 540,
+      "Close": 540.35,
+      "Volume": 17691,
+      "PricePercentageChange": -0.63
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T11:35:00+05:30",
+      "Open": 540.35,
+      "High": 540.95,
+      "Low": 536.05,
+      "Close": 536.35,
+      "Volume": 23939,
+      "PricePercentageChange": -0.75
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T11:40:00+05:30",
+      "Open": 536.35,
+      "High": 536.35,
+      "Low": 533.5,
+      "Close": 534.9,
+      "Volume": 15970,
+      "PricePercentageChange": -0.27
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T11:45:00+05:30",
+      "Open": 534.9,
+      "High": 536.8,
+      "Low": 534.05,
+      "Close": 535.05,
+      "Volume": 7139,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T11:50:00+05:30",
+      "Open": 535.05,
+      "High": 535.75,
+      "Low": 533.05,
+      "Close": 534.8,
+      "Volume": 3230,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T11:55:00+05:30",
+      "Open": 534.75,
+      "High": 535.45,
+      "Low": 533,
+      "Close": 533.95,
+      "Volume": 5819,
+      "PricePercentageChange": -0.16
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T12:00:00+05:30",
+      "Open": 534.5,
+      "High": 534.9,
+      "Low": 533.2,
+      "Close": 534.1,
+      "Volume": 1135,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T12:05:00+05:30",
+      "Open": 534.1,
+      "High": 535.2,
+      "Low": 533.05,
+      "Close": 535.15,
+      "Volume": 3367,
+      "PricePercentageChange": 0.20
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T12:10:00+05:30",
+      "Open": 535.7,
+      "High": 535.7,
+      "Low": 534.15,
+      "Close": 534.35,
+      "Volume": 832,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T12:15:00+05:30",
+      "Open": 534.35,
+      "High": 535.1,
+      "Low": 533.5,
+      "Close": 534.95,
+      "Volume": 887,
+      "PricePercentageChange": 0.11
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T12:20:00+05:30",
+      "Open": 535.05,
+      "High": 535.75,
+      "Low": 534.55,
+      "Close": 535.4,
+      "Volume": 10804,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T12:25:00+05:30",
+      "Open": 535.4,
+      "High": 535.75,
+      "Low": 534.95,
+      "Close": 534.95,
+      "Volume": 3315,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T12:30:00+05:30",
+      "Open": 534.95,
+      "High": 535.45,
+      "Low": 534.4,
+      "Close": 535.2,
+      "Volume": 1707,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T12:35:00+05:30",
+      "Open": 535.2,
+      "High": 535.4,
+      "Low": 535,
+      "Close": 535,
+      "Volume": 431,
+      "PricePercentageChange": -0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T12:40:00+05:30",
+      "Open": 535.05,
+      "High": 535.5,
+      "Low": 535,
+      "Close": 535.2,
+      "Volume": 569,
+      "PricePercentageChange": 0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T12:45:00+05:30",
+      "Open": 535.2,
+      "High": 535.95,
+      "Low": 535.15,
+      "Close": 535.15,
+      "Volume": 427,
+      "PricePercentageChange": -0.01
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T12:50:00+05:30",
+      "Open": 535.15,
+      "High": 540.2,
+      "Low": 535,
+      "Close": 537.85,
+      "Volume": 6652,
+      "PricePercentageChange": 0.50
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T12:55:00+05:30",
+      "Open": 537.8,
+      "High": 537.8,
+      "Low": 536.15,
+      "Close": 537.05,
+      "Volume": 7731,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T13:00:00+05:30",
+      "Open": 537.05,
+      "High": 537.15,
+      "Low": 535.25,
+      "Close": 535.4,
+      "Volume": 996,
+      "PricePercentageChange": -0.31
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T13:05:00+05:30",
+      "Open": 535.4,
+      "High": 536.55,
+      "Low": 535.25,
+      "Close": 535.25,
+      "Volume": 624,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T13:10:00+05:30",
+      "Open": 535.25,
+      "High": 535.7,
+      "Low": 535,
+      "Close": 535.05,
+      "Volume": 1248,
+      "PricePercentageChange": -0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T13:15:00+05:30",
+      "Open": 535.05,
+      "High": 536,
+      "Low": 535,
+      "Close": 535.15,
+      "Volume": 1993,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T13:20:00+05:30",
+      "Open": 535.15,
+      "High": 536,
+      "Low": 535.15,
+      "Close": 535.45,
+      "Volume": 697,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T13:25:00+05:30",
+      "Open": 535.5,
+      "High": 536.25,
+      "Low": 535.1,
+      "Close": 535.7,
+      "Volume": 768,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T13:30:00+05:30",
+      "Open": 535.7,
+      "High": 535.7,
+      "Low": 535.2,
+      "Close": 535.2,
+      "Volume": 58,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T13:35:00+05:30",
+      "Open": 535.2,
+      "High": 535.25,
+      "Low": 535.2,
+      "Close": 535.2,
+      "Volume": 491,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T13:40:00+05:30",
+      "Open": 535.2,
+      "High": 535.85,
+      "Low": 534.95,
+      "Close": 535.6,
+      "Volume": 5202,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T13:45:00+05:30",
+      "Open": 535.6,
+      "High": 536.85,
+      "Low": 534.55,
+      "Close": 536.5,
+      "Volume": 1990,
+      "PricePercentageChange": 0.17
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T13:50:00+05:30",
+      "Open": 536.5,
+      "High": 536.9,
+      "Low": 536.1,
+      "Close": 536.15,
+      "Volume": 1882,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T13:55:00+05:30",
+      "Open": 536.15,
+      "High": 536.3,
+      "Low": 535.75,
+      "Close": 536.3,
+      "Volume": 2099,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T14:00:00+05:30",
+      "Open": 536.3,
+      "High": 536.3,
+      "Low": 535.75,
+      "Close": 535.75,
+      "Volume": 1139,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T14:05:00+05:30",
+      "Open": 535.75,
+      "High": 536,
+      "Low": 535.75,
+      "Close": 536,
+      "Volume": 653,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T14:10:00+05:30",
+      "Open": 536,
+      "High": 537.7,
+      "Low": 533.35,
+      "Close": 535.45,
+      "Volume": 29230,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T14:15:00+05:30",
+      "Open": 535.45,
+      "High": 535.5,
+      "Low": 533.75,
+      "Close": 533.75,
+      "Volume": 11460,
+      "PricePercentageChange": -0.32
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T14:20:00+05:30",
+      "Open": 533.75,
+      "High": 534.6,
+      "Low": 532,
+      "Close": 533.3,
+      "Volume": 8662,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T14:25:00+05:30",
+      "Open": 533.3,
+      "High": 533.3,
+      "Low": 530,
+      "Close": 531.8,
+      "Volume": 2674,
+      "PricePercentageChange": -0.28
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T14:30:00+05:30",
+      "Open": 531.8,
+      "High": 531.8,
+      "Low": 530,
+      "Close": 530.8,
+      "Volume": 4926,
+      "PricePercentageChange": -0.19
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T14:35:00+05:30",
+      "Open": 530.8,
+      "High": 530.8,
+      "Low": 528,
+      "Close": 528.65,
+      "Volume": 3402,
+      "PricePercentageChange": -0.41
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T14:40:00+05:30",
+      "Open": 528.65,
+      "High": 530.45,
+      "Low": 527.6,
+      "Close": 530.45,
+      "Volume": 17891,
+      "PricePercentageChange": 0.34
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T14:45:00+05:30",
+      "Open": 530.45,
+      "High": 530.45,
+      "Low": 528,
+      "Close": 528.4,
+      "Volume": 1655,
+      "PricePercentageChange": -0.39
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T14:50:00+05:30",
+      "Open": 528.4,
+      "High": 528.6,
+      "Low": 527.4,
+      "Close": 527.85,
+      "Volume": 1142,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T14:55:00+05:30",
+      "Open": 527.85,
+      "High": 532.85,
+      "Low": 527.85,
+      "Close": 532.1,
+      "Volume": 10409,
+      "PricePercentageChange": 0.80
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T15:00:00+05:30",
+      "Open": 532.5,
+      "High": 535.3,
+      "Low": 530.75,
+      "Close": 534.05,
+      "Volume": 17718,
+      "PricePercentageChange": 0.37
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T15:05:00+05:30",
+      "Open": 534.05,
+      "High": 536.25,
+      "Low": 533.25,
+      "Close": 535.25,
+      "Volume": 6392,
+      "PricePercentageChange": 0.22
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T15:10:00+05:30",
+      "Open": 535.25,
+      "High": 538.85,
+      "Low": 533.75,
+      "Close": 535.2,
+      "Volume": 10876,
+      "PricePercentageChange": -0.01
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T15:15:00+05:30",
+      "Open": 535.65,
+      "High": 535.7,
+      "Low": 533.5,
+      "Close": 535,
+      "Volume": 10013,
+      "PricePercentageChange": -0.04
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T15:20:00+05:30",
+      "Open": 535,
+      "High": 535.6,
+      "Low": 533.8,
+      "Close": 535.6,
+      "Volume": 8347,
+      "PricePercentageChange": 0.11
+    },
+    {
+      "stockName": "BLUESTONE JEWEL LFSTL",
+      "TimeStamp": "2025-08-29T15:25:00+05:30",
+      "Open": 535.05,
+      "High": 535.8,
+      "Low": 533,
+      "Close": 535.8,
+      "Volume": 3756,
+      "PricePercentageChange": 0.04
+    }
+  ]
+}

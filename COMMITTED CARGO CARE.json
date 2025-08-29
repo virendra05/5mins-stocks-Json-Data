@@ -1,0 +1,6765 @@
+{
+  "stockName": "COMMITTED CARGO CARE",
+  "candles": [
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-02T12:35:00+05:30",
+      "Open": 244.15,
+      "High": 244.15,
+      "Low": 244.15,
+      "Close": 244.15,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-02T13:05:00+05:30",
+      "Open": 244.15,
+      "High": 244.15,
+      "Low": 244.15,
+      "Close": 244.15,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-02T13:10:00+05:30",
+      "Open": 244.15,
+      "High": 244.15,
+      "Low": 244.15,
+      "Close": 244.15,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-02T13:25:00+05:30",
+      "Open": 244.15,
+      "High": 244.15,
+      "Low": 244.15,
+      "Close": 244.15,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-02T13:30:00+05:30",
+      "Open": 244.15,
+      "High": 244.15,
+      "Low": 244.15,
+      "Close": 244.15,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-02T13:35:00+05:30",
+      "Open": 244.15,
+      "High": 244.15,
+      "Low": 244.15,
+      "Close": 244.15,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-02T13:55:00+05:30",
+      "Open": 244.15,
+      "High": 244.15,
+      "Low": 244.15,
+      "Close": 244.15,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-02T14:10:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 1600,
+      "PricePercentageChange": 2.34
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-02T14:15:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-02T14:30:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-02T15:10:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 8800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-02T15:15:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T11:25:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T11:30:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T11:50:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 1600,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T12:00:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T12:20:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T12:30:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T12:35:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 1600,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T12:40:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 246,
+      "Close": 246,
+      "Volume": 800,
+      "PricePercentageChange": -1.63
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T13:10:00+05:30",
+      "Open": 246,
+      "High": 246,
+      "Low": 246,
+      "Close": 246,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T13:15:00+05:30",
+      "Open": 246,
+      "High": 246,
+      "Low": 246,
+      "Close": 246,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T13:20:00+05:30",
+      "Open": 246,
+      "High": 246,
+      "Low": 246,
+      "Close": 246,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T13:25:00+05:30",
+      "Open": 246,
+      "High": 246,
+      "Low": 246,
+      "Close": 246,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T13:40:00+05:30",
+      "Open": 246,
+      "High": 246,
+      "Low": 246,
+      "Close": 246,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T14:00:00+05:30",
+      "Open": 246,
+      "High": 246,
+      "Low": 246,
+      "Close": 246,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T14:05:00+05:30",
+      "Open": 246,
+      "High": 246,
+      "Low": 246,
+      "Close": 246,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T14:20:00+05:30",
+      "Open": 246,
+      "High": 246,
+      "Low": 246,
+      "Close": 246,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T14:25:00+05:30",
+      "Open": 246,
+      "High": 246,
+      "Low": 246,
+      "Close": 246,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T14:30:00+05:30",
+      "Open": 246,
+      "High": 246,
+      "Low": 246,
+      "Close": 246,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T14:35:00+05:30",
+      "Open": 246,
+      "High": 246,
+      "Low": 246,
+      "Close": 246,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-03T14:55:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 800,
+      "PricePercentageChange": 1.60
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-04T15:10:00+05:30",
+      "Open": 244,
+      "High": 249,
+      "Low": 244,
+      "Close": 249,
+      "Volume": 1600,
+      "PricePercentageChange": -0.40
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-04T15:15:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 2400,
+      "PricePercentageChange": 0.40
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-05T12:45:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": -2.04
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-05T12:55:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-05T13:00:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-05T13:05:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-05T13:10:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-05T13:25:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-05T14:20:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-05T14:30:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-05T14:55:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-05T15:00:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-05T15:05:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-05T15:15:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-06T09:55:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-06T10:00:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-06T10:10:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-06T10:15:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-06T10:25:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-06T11:00:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-06T11:10:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-06T11:15:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-06T11:45:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-06T12:20:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-06T12:40:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-06T13:25:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-06T14:25:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-06T14:50:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-06T15:15:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 800,
+      "PricePercentageChange": -2.08
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-06T15:25:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T09:55:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T10:00:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T10:05:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T10:10:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T10:35:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T10:40:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T10:45:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T11:15:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T11:35:00+05:30",
+      "Open": 237,
+      "High": 237,
+      "Low": 237,
+      "Close": 237,
+      "Volume": 1600,
+      "PricePercentageChange": -1.27
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T11:50:00+05:30",
+      "Open": 237,
+      "High": 237,
+      "Low": 237,
+      "Close": 237,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T12:00:00+05:30",
+      "Open": 237,
+      "High": 237,
+      "Low": 237,
+      "Close": 237,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T12:10:00+05:30",
+      "Open": 237,
+      "High": 237,
+      "Low": 237,
+      "Close": 237,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T12:15:00+05:30",
+      "Open": 237,
+      "High": 237,
+      "Low": 237,
+      "Close": 237,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T12:20:00+05:30",
+      "Open": 237,
+      "High": 237,
+      "Low": 237,
+      "Close": 237,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T12:35:00+05:30",
+      "Open": 237,
+      "High": 237,
+      "Low": 237,
+      "Close": 237,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T12:45:00+05:30",
+      "Open": 240,
+      "High": 244,
+      "Low": 240,
+      "Close": 244,
+      "Volume": 1600,
+      "PricePercentageChange": 2.87
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T13:00:00+05:30",
+      "Open": 244,
+      "High": 244,
+      "Low": 244,
+      "Close": 244,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T13:20:00+05:30",
+      "Open": 244,
+      "High": 244,
+      "Low": 244,
+      "Close": 244,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T14:25:00+05:30",
+      "Open": 244,
+      "High": 244,
+      "Low": 244,
+      "Close": 244,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T14:45:00+05:30",
+      "Open": 244,
+      "High": 244,
+      "Low": 244,
+      "Close": 244,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-09T15:25:00+05:30",
+      "Open": 244,
+      "High": 244,
+      "Low": 244,
+      "Close": 244,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T09:25:00+05:30",
+      "Open": 253,
+      "High": 253,
+      "Low": 240,
+      "Close": 250,
+      "Volume": 1600,
+      "PricePercentageChange": 2.40
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T09:30:00+05:30",
+      "Open": 235,
+      "High": 253,
+      "Low": 235,
+      "Close": 253,
+      "Volume": 1600,
+      "PricePercentageChange": 1.19
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T09:35:00+05:30",
+      "Open": 253,
+      "High": 253,
+      "Low": 253,
+      "Close": 253,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T09:50:00+05:30",
+      "Open": 253,
+      "High": 253,
+      "Low": 253,
+      "Close": 253,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T10:00:00+05:30",
+      "Open": 253,
+      "High": 253,
+      "Low": 253,
+      "Close": 253,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T10:10:00+05:30",
+      "Open": 253,
+      "High": 253,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 800,
+      "PricePercentageChange": -3.27
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T10:15:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T10:20:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T11:15:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T11:30:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T12:00:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T12:05:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T12:20:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T12:35:00+05:30",
+      "Open": 232,
+      "High": 232,
+      "Low": 232,
+      "Close": 232,
+      "Volume": 800,
+      "PricePercentageChange": -5.60
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T12:50:00+05:30",
+      "Open": 232,
+      "High": 232,
+      "Low": 232,
+      "Close": 232,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T13:10:00+05:30",
+      "Open": 232,
+      "High": 232,
+      "Low": 232,
+      "Close": 232,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T13:15:00+05:30",
+      "Open": 232,
+      "High": 232,
+      "Low": 232,
+      "Close": 232,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T13:20:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 800,
+      "PricePercentageChange": 7.20
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T13:25:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T13:40:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T13:50:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T14:00:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T14:25:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-10T14:40:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 1600,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-11T12:25:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": -2.04
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-11T12:35:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-11T12:45:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 4800,
+      "PricePercentageChange": 3.92
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-11T12:50:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-11T13:00:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-11T13:10:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-11T13:20:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-11T13:25:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-11T14:25:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-11T14:30:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-11T14:50:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-11T15:00:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-11T15:15:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-11T15:20:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-13T10:20:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": -4.08
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-13T10:45:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-13T11:15:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-13T11:20:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-13T11:55:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-13T12:15:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-13T12:45:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-13T13:20:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-13T14:25:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-13T14:45:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-16T11:55:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-16T12:20:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-16T13:05:00+05:30",
+      "Open": 245.1,
+      "High": 245.1,
+      "Low": 245.1,
+      "Close": 245.1,
+      "Volume": 800,
+      "PricePercentageChange": 0.04
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-16T13:25:00+05:30",
+      "Open": 245.1,
+      "High": 245.1,
+      "Low": 245.1,
+      "Close": 245.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-16T14:10:00+05:30",
+      "Open": 245.1,
+      "High": 245.1,
+      "Low": 245.1,
+      "Close": 245.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-16T14:25:00+05:30",
+      "Open": 245.1,
+      "High": 245.1,
+      "Low": 245.1,
+      "Close": 245.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T09:35:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": -3.86
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T09:40:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T09:50:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T09:55:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T10:10:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T10:15:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T10:25:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T10:35:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T11:15:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T11:45:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T12:20:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T13:00:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T13:15:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T13:20:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T13:45:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T13:50:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T13:55:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T14:25:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-19T15:15:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-20T12:20:00+05:30",
+      "Open": 225.5,
+      "High": 225.5,
+      "Low": 224.2,
+      "Close": 224.2,
+      "Volume": 1600,
+      "PricePercentageChange": -5.26
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-20T12:55:00+05:30",
+      "Open": 224.2,
+      "High": 224.2,
+      "Low": 224.2,
+      "Close": 224.2,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-20T13:10:00+05:30",
+      "Open": 224.2,
+      "High": 224.2,
+      "Low": 224.2,
+      "Close": 224.2,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-20T13:15:00+05:30",
+      "Open": 224.2,
+      "High": 224.2,
+      "Low": 224.2,
+      "Close": 224.2,
+      "Volume": 3200,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-20T13:25:00+05:30",
+      "Open": 224.2,
+      "High": 224.2,
+      "Low": 224.2,
+      "Close": 224.2,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-20T13:30:00+05:30",
+      "Open": 224.2,
+      "High": 224.2,
+      "Low": 224.2,
+      "Close": 224.2,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-20T14:05:00+05:30",
+      "Open": 224.2,
+      "High": 224.2,
+      "Low": 224.2,
+      "Close": 224.2,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-20T14:15:00+05:30",
+      "Open": 224.2,
+      "High": 224.2,
+      "Low": 224.2,
+      "Close": 224.2,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-20T14:30:00+05:30",
+      "Open": 224.2,
+      "High": 224.2,
+      "Low": 224.2,
+      "Close": 224.2,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-20T14:40:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 800,
+      "PricePercentageChange": 0.36
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-20T15:25:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T09:30:00+05:30",
+      "Open": 225.5,
+      "High": 225.5,
+      "Low": 225.5,
+      "Close": 225.5,
+      "Volume": 0,
+      "PricePercentageChange": 0.22
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T09:35:00+05:30",
+      "Open": 225.5,
+      "High": 225.5,
+      "Low": 225.5,
+      "Close": 225.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T09:45:00+05:30",
+      "Open": 225.5,
+      "High": 225.5,
+      "Low": 225.5,
+      "Close": 225.5,
+      "Volume": 3200,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T09:50:00+05:30",
+      "Open": 225.5,
+      "High": 225.5,
+      "Low": 225.5,
+      "Close": 225.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T10:00:00+05:30",
+      "Open": 225.5,
+      "High": 225.5,
+      "Low": 225.5,
+      "Close": 225.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T10:05:00+05:30",
+      "Open": 225.5,
+      "High": 225.5,
+      "Low": 225.5,
+      "Close": 225.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T10:10:00+05:30",
+      "Open": 225.5,
+      "High": 225.5,
+      "Low": 225.5,
+      "Close": 225.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T11:15:00+05:30",
+      "Open": 225.5,
+      "High": 225.5,
+      "Low": 225.5,
+      "Close": 225.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T12:20:00+05:30",
+      "Open": 225.5,
+      "High": 225.5,
+      "Low": 225.5,
+      "Close": 225.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T12:50:00+05:30",
+      "Open": 215,
+      "High": 215,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 1600,
+      "PricePercentageChange": -5.50
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T13:25:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T14:00:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T14:25:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T14:40:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T14:45:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T14:50:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T15:00:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T15:20:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-23T15:25:00+05:30",
+      "Open": 213.75,
+      "High": 215,
+      "Low": 213.75,
+      "Close": 215,
+      "Volume": 800,
+      "PricePercentageChange": 0.58
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T10:15:00+05:30",
+      "Open": 205,
+      "High": 205,
+      "Low": 205,
+      "Close": 205,
+      "Volume": 0,
+      "PricePercentageChange": -4.88
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T11:05:00+05:30",
+      "Open": 205,
+      "High": 205,
+      "Low": 205,
+      "Close": 205,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T11:15:00+05:30",
+      "Open": 205,
+      "High": 205,
+      "Low": 205,
+      "Close": 205,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T11:30:00+05:30",
+      "Open": 205,
+      "High": 205,
+      "Low": 205,
+      "Close": 205,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T11:55:00+05:30",
+      "Open": 205,
+      "High": 205,
+      "Low": 205,
+      "Close": 205,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T12:10:00+05:30",
+      "Open": 205,
+      "High": 205,
+      "Low": 205,
+      "Close": 205,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T12:20:00+05:30",
+      "Open": 205,
+      "High": 205,
+      "Low": 205,
+      "Close": 205,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T12:40:00+05:30",
+      "Open": 205,
+      "High": 205,
+      "Low": 205,
+      "Close": 205,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T12:45:00+05:30",
+      "Open": 208.25,
+      "High": 208.25,
+      "Low": 208.25,
+      "Close": 208.25,
+      "Volume": 800,
+      "PricePercentageChange": 1.56
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T12:55:00+05:30",
+      "Open": 208.25,
+      "High": 208.25,
+      "Low": 208.25,
+      "Close": 208.25,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T13:00:00+05:30",
+      "Open": 208.25,
+      "High": 208.25,
+      "Low": 208.25,
+      "Close": 208.25,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T13:15:00+05:30",
+      "Open": 208.25,
+      "High": 208.25,
+      "Low": 208.25,
+      "Close": 208.25,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T13:20:00+05:30",
+      "Open": 208.25,
+      "High": 208.25,
+      "Low": 208.25,
+      "Close": 208.25,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T13:35:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 800,
+      "PricePercentageChange": 6.82
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T13:40:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T13:50:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T13:55:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T14:00:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T14:10:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T14:25:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T14:35:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T14:40:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T14:55:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-24T15:20:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-25T09:25:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-25T09:30:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-25T09:35:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-25T10:15:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-25T10:20:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-25T10:25:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-25T11:15:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-25T12:20:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-25T12:35:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-25T12:40:00+05:30",
+      "Open": 223.5,
+      "High": 223.5,
+      "Low": 223.5,
+      "Close": 223.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-25T13:15:00+05:30",
+      "Open": 220,
+      "High": 220,
+      "Low": 220,
+      "Close": 220,
+      "Volume": 800,
+      "PricePercentageChange": -1.59
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-25T13:25:00+05:30",
+      "Open": 220,
+      "High": 220,
+      "Low": 220,
+      "Close": 220,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-25T14:30:00+05:30",
+      "Open": 220,
+      "High": 220,
+      "Low": 220,
+      "Close": 220,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-25T15:10:00+05:30",
+      "Open": 220,
+      "High": 229,
+      "Low": 220,
+      "Close": 229,
+      "Volume": 800,
+      "PricePercentageChange": 3.93
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-25T15:15:00+05:30",
+      "Open": 229,
+      "High": 229,
+      "Low": 229,
+      "Close": 229,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-25T15:25:00+05:30",
+      "Open": 229,
+      "High": 229,
+      "Low": 229,
+      "Close": 229,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T09:20:00+05:30",
+      "Open": 229,
+      "High": 229,
+      "Low": 229,
+      "Close": 229,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T09:25:00+05:30",
+      "Open": 229,
+      "High": 229,
+      "Low": 229,
+      "Close": 229,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T09:45:00+05:30",
+      "Open": 229,
+      "High": 229,
+      "Low": 229,
+      "Close": 229,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T10:10:00+05:30",
+      "Open": 229,
+      "High": 229,
+      "Low": 229,
+      "Close": 229,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T11:00:00+05:30",
+      "Open": 229,
+      "High": 229,
+      "Low": 229,
+      "Close": 229,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T11:10:00+05:30",
+      "Open": 229,
+      "High": 229,
+      "Low": 229,
+      "Close": 229,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T11:15:00+05:30",
+      "Open": 229,
+      "High": 229,
+      "Low": 229,
+      "Close": 229,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T12:05:00+05:30",
+      "Open": 229,
+      "High": 229,
+      "Low": 229,
+      "Close": 229,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T12:10:00+05:30",
+      "Open": 229,
+      "High": 229,
+      "Low": 229,
+      "Close": 229,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T12:15:00+05:30",
+      "Open": 229,
+      "High": 229,
+      "Low": 229,
+      "Close": 229,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T12:35:00+05:30",
+      "Open": 229,
+      "High": 229,
+      "Low": 229,
+      "Close": 229,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T12:55:00+05:30",
+      "Open": 228.5,
+      "High": 228.5,
+      "Low": 228.5,
+      "Close": 228.5,
+      "Volume": 800,
+      "PricePercentageChange": -0.22
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T13:15:00+05:30",
+      "Open": 233.55,
+      "High": 233.55,
+      "Low": 233.55,
+      "Close": 233.55,
+      "Volume": 800,
+      "PricePercentageChange": 2.16
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T13:20:00+05:30",
+      "Open": 233.55,
+      "High": 235,
+      "Low": 233.55,
+      "Close": 235,
+      "Volume": 800,
+      "PricePercentageChange": 0.62
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T13:25:00+05:30",
+      "Open": 235,
+      "High": 235,
+      "Low": 235,
+      "Close": 235,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T14:10:00+05:30",
+      "Open": 235,
+      "High": 235,
+      "Low": 235,
+      "Close": 235,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T14:25:00+05:30",
+      "Open": 235,
+      "High": 239,
+      "Low": 235,
+      "Close": 239,
+      "Volume": 1600,
+      "PricePercentageChange": 1.67
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-26T15:15:00+05:30",
+      "Open": 239,
+      "High": 239,
+      "Low": 239,
+      "Close": 239,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T09:15:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 800,
+      "PricePercentageChange": 0.42
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T09:25:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T09:40:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T09:50:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T10:00:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T10:15:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T10:25:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T10:30:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T11:00:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T11:15:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T12:20:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T13:25:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T13:50:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T14:00:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T14:30:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T14:45:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T14:50:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T15:15:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T15:20:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 800,
+      "PricePercentageChange": 2.04
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-27T15:25:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-30T11:50:00+05:30",
+      "Open": 235,
+      "High": 235,
+      "Low": 235,
+      "Close": 235,
+      "Volume": 0,
+      "PricePercentageChange": -4.26
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-30T11:55:00+05:30",
+      "Open": 235,
+      "High": 235,
+      "Low": 235,
+      "Close": 235,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-30T12:05:00+05:30",
+      "Open": 246,
+      "High": 246,
+      "Low": 246,
+      "Close": 246,
+      "Volume": 800,
+      "PricePercentageChange": 4.47
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-30T12:10:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 800,
+      "PricePercentageChange": -2.50
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-30T12:20:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-30T13:25:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-30T14:15:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-30T14:30:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-06-30T15:10:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-01T12:40:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-01T12:45:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-01T12:50:00+05:30",
+      "Open": 247,
+      "High": 247,
+      "Low": 247,
+      "Close": 247,
+      "Volume": 800,
+      "PricePercentageChange": 2.83
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-01T13:20:00+05:30",
+      "Open": 247,
+      "High": 247,
+      "Low": 247,
+      "Close": 247,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-01T13:25:00+05:30",
+      "Open": 247,
+      "High": 247,
+      "Low": 247,
+      "Close": 247,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-01T14:30:00+05:30",
+      "Open": 247,
+      "High": 247,
+      "Low": 247,
+      "Close": 247,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-01T14:45:00+05:30",
+      "Open": 247,
+      "High": 247,
+      "Low": 247,
+      "Close": 247,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-01T15:00:00+05:30",
+      "Open": 247,
+      "High": 247,
+      "Low": 247,
+      "Close": 247,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-01T15:10:00+05:30",
+      "Open": 243,
+      "High": 243,
+      "Low": 243,
+      "Close": 243,
+      "Volume": 800,
+      "PricePercentageChange": -1.65
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-01T15:15:00+05:30",
+      "Open": 243,
+      "High": 243,
+      "Low": 243,
+      "Close": 243,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-02T10:25:00+05:30",
+      "Open": 243,
+      "High": 243,
+      "Low": 243,
+      "Close": 243,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-02T11:15:00+05:30",
+      "Open": 243,
+      "High": 243,
+      "Low": 243,
+      "Close": 243,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-02T11:20:00+05:30",
+      "Open": 230.85,
+      "High": 230.85,
+      "Low": 230.85,
+      "Close": 230.85,
+      "Volume": 800,
+      "PricePercentageChange": -5.26
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-02T11:55:00+05:30",
+      "Open": 230.85,
+      "High": 230.85,
+      "Low": 230.85,
+      "Close": 230.85,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-02T12:20:00+05:30",
+      "Open": 230.85,
+      "High": 230.85,
+      "Low": 230.85,
+      "Close": 230.85,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-02T12:45:00+05:30",
+      "Open": 230.85,
+      "High": 230.85,
+      "Low": 230.85,
+      "Close": 230.85,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-02T13:25:00+05:30",
+      "Open": 230.85,
+      "High": 230.85,
+      "Low": 230.85,
+      "Close": 230.85,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-02T14:25:00+05:30",
+      "Open": 230.85,
+      "High": 230.85,
+      "Low": 230.85,
+      "Close": 230.85,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-02T15:15:00+05:30",
+      "Open": 247,
+      "High": 247,
+      "Low": 247,
+      "Close": 247,
+      "Volume": 800,
+      "PricePercentageChange": 6.54
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-02T15:20:00+05:30",
+      "Open": 247,
+      "High": 247,
+      "Low": 247,
+      "Close": 247,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-02T15:25:00+05:30",
+      "Open": 247,
+      "High": 247,
+      "Low": 247,
+      "Close": 247,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-04T12:00:00+05:30",
+      "Open": 234.65,
+      "High": 234.65,
+      "Low": 234.65,
+      "Close": 234.65,
+      "Volume": 0,
+      "PricePercentageChange": -5.26
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-04T12:20:00+05:30",
+      "Open": 234.65,
+      "High": 234.65,
+      "Low": 234.65,
+      "Close": 234.65,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-04T12:40:00+05:30",
+      "Open": 234.65,
+      "High": 234.65,
+      "Low": 234.65,
+      "Close": 234.65,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-04T13:25:00+05:30",
+      "Open": 234.65,
+      "High": 234.65,
+      "Low": 234.65,
+      "Close": 234.65,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-04T14:25:00+05:30",
+      "Open": 234.65,
+      "High": 234.65,
+      "Low": 234.65,
+      "Close": 234.65,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-04T15:25:00+05:30",
+      "Open": 246.9,
+      "High": 246.9,
+      "Low": 246.9,
+      "Close": 246.9,
+      "Volume": 800,
+      "PricePercentageChange": 4.96
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-07T10:05:00+05:30",
+      "Open": 234.55,
+      "High": 234.55,
+      "Low": 234.55,
+      "Close": 234.55,
+      "Volume": 0,
+      "PricePercentageChange": -5.27
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-07T10:15:00+05:30",
+      "Open": 234.55,
+      "High": 234.55,
+      "Low": 234.55,
+      "Close": 234.55,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-07T10:55:00+05:30",
+      "Open": 234.55,
+      "High": 234.55,
+      "Low": 234.55,
+      "Close": 234.55,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-07T11:05:00+05:30",
+      "Open": 234.55,
+      "High": 234.55,
+      "Low": 234.55,
+      "Close": 234.55,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-07T11:15:00+05:30",
+      "Open": 234.55,
+      "High": 234.55,
+      "Low": 234.55,
+      "Close": 234.55,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-07T12:20:00+05:30",
+      "Open": 234.55,
+      "High": 234.55,
+      "Low": 234.55,
+      "Close": 234.55,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-07T12:25:00+05:30",
+      "Open": 234.55,
+      "High": 234.55,
+      "Low": 234.55,
+      "Close": 234.55,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-07T13:25:00+05:30",
+      "Open": 234.55,
+      "High": 234.55,
+      "Low": 234.55,
+      "Close": 234.55,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-07T13:35:00+05:30",
+      "Open": 234.55,
+      "High": 234.55,
+      "Low": 234.55,
+      "Close": 234.55,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-07T14:25:00+05:30",
+      "Open": 234.55,
+      "High": 234.55,
+      "Low": 234.55,
+      "Close": 234.55,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-07T14:30:00+05:30",
+      "Open": 234.55,
+      "High": 234.55,
+      "Low": 234.55,
+      "Close": 234.55,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-07T14:50:00+05:30",
+      "Open": 234.55,
+      "High": 234.55,
+      "Low": 234.55,
+      "Close": 234.55,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-07T15:15:00+05:30",
+      "Open": 234.55,
+      "High": 234.55,
+      "Low": 234.55,
+      "Close": 234.55,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-07T15:25:00+05:30",
+      "Open": 234.55,
+      "High": 234.55,
+      "Low": 234.55,
+      "Close": 234.55,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T09:40:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": -4.24
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T09:45:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T09:55:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T10:00:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T10:10:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T10:25:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T10:35:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T10:55:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T11:15:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T11:40:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T11:50:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T12:20:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T12:25:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T13:25:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T13:35:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T13:55:00+05:30",
+      "Open": 222.85,
+      "High": 222.85,
+      "Low": 222.85,
+      "Close": 222.85,
+      "Volume": 800,
+      "PricePercentageChange": -0.96
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T14:30:00+05:30",
+      "Open": 222.85,
+      "High": 222.85,
+      "Low": 222.85,
+      "Close": 222.85,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T14:40:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 800,
+      "PricePercentageChange": 0.96
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T15:05:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T15:10:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-08T15:25:00+05:30",
+      "Open": 222.85,
+      "High": 222.85,
+      "Low": 222.85,
+      "Close": 222.85,
+      "Volume": 800,
+      "PricePercentageChange": -0.96
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T09:55:00+05:30",
+      "Open": 211.7,
+      "High": 211.7,
+      "Low": 211.7,
+      "Close": 211.7,
+      "Volume": 0,
+      "PricePercentageChange": -5.27
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T10:10:00+05:30",
+      "Open": 211.7,
+      "High": 211.7,
+      "Low": 211.7,
+      "Close": 211.7,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T11:15:00+05:30",
+      "Open": 211.7,
+      "High": 211.7,
+      "Low": 211.7,
+      "Close": 211.7,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T11:55:00+05:30",
+      "Open": 211.7,
+      "High": 211.7,
+      "Low": 211.7,
+      "Close": 211.7,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T12:15:00+05:30",
+      "Open": 211.7,
+      "High": 211.7,
+      "Low": 211.7,
+      "Close": 211.7,
+      "Volume": 1600,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T12:20:00+05:30",
+      "Open": 211.7,
+      "High": 211.7,
+      "Low": 211.7,
+      "Close": 211.7,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T12:25:00+05:30",
+      "Open": 211.7,
+      "High": 211.7,
+      "Low": 211.7,
+      "Close": 211.7,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T12:30:00+05:30",
+      "Open": 211.7,
+      "High": 211.7,
+      "Low": 211.7,
+      "Close": 211.7,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T12:35:00+05:30",
+      "Open": 211.7,
+      "High": 211.7,
+      "Low": 211.7,
+      "Close": 211.7,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T12:50:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 800,
+      "PricePercentageChange": 5.91
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T13:10:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T13:20:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T13:25:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T14:00:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 223,
+      "Close": 223,
+      "Volume": 800,
+      "PricePercentageChange": -0.90
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T14:05:00+05:30",
+      "Open": 223,
+      "High": 223,
+      "Low": 223,
+      "Close": 223,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T14:20:00+05:30",
+      "Open": 219,
+      "High": 219,
+      "Low": 219,
+      "Close": 219,
+      "Volume": 800,
+      "PricePercentageChange": -1.83
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T14:25:00+05:30",
+      "Open": 219,
+      "High": 219,
+      "Low": 219,
+      "Close": 219,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T15:05:00+05:30",
+      "Open": 219,
+      "High": 219,
+      "Low": 219,
+      "Close": 219,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-09T15:20:00+05:30",
+      "Open": 219,
+      "High": 219,
+      "Low": 219,
+      "Close": 219,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-10T15:15:00+05:30",
+      "Open": 228.95,
+      "High": 228.95,
+      "Low": 228.95,
+      "Close": 228.95,
+      "Volume": 800,
+      "PricePercentageChange": 4.35
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-11T14:05:00+05:30",
+      "Open": 234,
+      "High": 234,
+      "Low": 234,
+      "Close": 234,
+      "Volume": 0,
+      "PricePercentageChange": 2.16
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-11T14:10:00+05:30",
+      "Open": 234,
+      "High": 234,
+      "Low": 234,
+      "Close": 234,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-11T14:15:00+05:30",
+      "Open": 234,
+      "High": 234,
+      "Low": 234,
+      "Close": 234,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-11T14:25:00+05:30",
+      "Open": 234,
+      "High": 234,
+      "Low": 234,
+      "Close": 234,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-11T14:40:00+05:30",
+      "Open": 233.8,
+      "High": 233.8,
+      "Low": 233.8,
+      "Close": 233.8,
+      "Volume": 800,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-11T14:45:00+05:30",
+      "Open": 234.95,
+      "High": 234.95,
+      "Low": 234.95,
+      "Close": 234.95,
+      "Volume": 3200,
+      "PricePercentageChange": 0.49
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-11T14:55:00+05:30",
+      "Open": 234.95,
+      "High": 239,
+      "Low": 234.95,
+      "Close": 239,
+      "Volume": 7200,
+      "PricePercentageChange": 1.69
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-11T15:00:00+05:30",
+      "Open": 239,
+      "High": 239,
+      "Low": 239,
+      "Close": 239,
+      "Volume": 3200,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-11T15:05:00+05:30",
+      "Open": 240,
+      "High": 240,
+      "Low": 240,
+      "Close": 240,
+      "Volume": 1600,
+      "PricePercentageChange": 0.42
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-11T15:10:00+05:30",
+      "Open": 240.35,
+      "High": 240.35,
+      "Low": 240.35,
+      "Close": 240.35,
+      "Volume": 800,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-11T15:15:00+05:30",
+      "Open": 240.35,
+      "High": 240.35,
+      "Low": 240.35,
+      "Close": 240.35,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-11T15:20:00+05:30",
+      "Open": 240.35,
+      "High": 240.35,
+      "Low": 218,
+      "Close": 218,
+      "Volume": 800,
+      "PricePercentageChange": -10.25
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-11T15:25:00+05:30",
+      "Open": 217.5,
+      "High": 217.5,
+      "Low": 217.5,
+      "Close": 217.5,
+      "Volume": 800,
+      "PricePercentageChange": -0.23
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-15T10:35:00+05:30",
+      "Open": 224,
+      "High": 224,
+      "Low": 224,
+      "Close": 224,
+      "Volume": 0,
+      "PricePercentageChange": 2.90
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-15T10:40:00+05:30",
+      "Open": 224,
+      "High": 224,
+      "Low": 224,
+      "Close": 224,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-15T10:45:00+05:30",
+      "Open": 224,
+      "High": 224,
+      "Low": 224,
+      "Close": 224,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-15T11:15:00+05:30",
+      "Open": 224,
+      "High": 224,
+      "Low": 224,
+      "Close": 224,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-15T12:20:00+05:30",
+      "Open": 224,
+      "High": 224,
+      "Low": 224,
+      "Close": 224,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-15T13:00:00+05:30",
+      "Open": 224,
+      "High": 224,
+      "Low": 224,
+      "Close": 224,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-15T13:25:00+05:30",
+      "Open": 224,
+      "High": 224,
+      "Low": 224,
+      "Close": 224,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-15T13:30:00+05:30",
+      "Open": 224,
+      "High": 224,
+      "Low": 224,
+      "Close": 224,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-15T14:30:00+05:30",
+      "Open": 224,
+      "High": 224,
+      "Low": 224,
+      "Close": 224,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-15T14:35:00+05:30",
+      "Open": 224,
+      "High": 224,
+      "Low": 224,
+      "Close": 224,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-15T15:15:00+05:30",
+      "Open": 224,
+      "High": 224,
+      "Low": 224,
+      "Close": 224,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-16T12:05:00+05:30",
+      "Open": 212.8,
+      "High": 212.8,
+      "Low": 212.8,
+      "Close": 212.8,
+      "Volume": 0,
+      "PricePercentageChange": -5.26
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-16T12:20:00+05:30",
+      "Open": 212.8,
+      "High": 212.8,
+      "Low": 212.8,
+      "Close": 212.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-16T13:15:00+05:30",
+      "Open": 212.8,
+      "High": 212.8,
+      "Low": 212.8,
+      "Close": 212.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-16T13:20:00+05:30",
+      "Open": 212.8,
+      "High": 212.8,
+      "Low": 212.8,
+      "Close": 212.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-16T13:25:00+05:30",
+      "Open": 212.8,
+      "High": 212.8,
+      "Low": 212.8,
+      "Close": 212.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-16T14:20:00+05:30",
+      "Open": 212.8,
+      "High": 212.8,
+      "Low": 212.8,
+      "Close": 212.8,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-16T14:25:00+05:30",
+      "Open": 212.8,
+      "High": 212.8,
+      "Low": 212.8,
+      "Close": 212.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-16T14:30:00+05:30",
+      "Open": 212.8,
+      "High": 212.8,
+      "Low": 212.8,
+      "Close": 212.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-16T14:35:00+05:30",
+      "Open": 212.8,
+      "High": 212.8,
+      "Low": 212.8,
+      "Close": 212.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-16T15:00:00+05:30",
+      "Open": 224,
+      "High": 224,
+      "Low": 224,
+      "Close": 224,
+      "Volume": 800,
+      "PricePercentageChange": 5.00
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-16T15:10:00+05:30",
+      "Open": 224,
+      "High": 224,
+      "Low": 224,
+      "Close": 224,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-16T15:15:00+05:30",
+      "Open": 224,
+      "High": 224,
+      "Low": 224,
+      "Close": 224,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T09:50:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 800,
+      "PricePercentageChange": 0.44
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T10:10:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T10:15:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T11:10:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T11:15:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T11:20:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T11:25:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T12:20:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T12:35:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T13:25:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T13:45:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T13:50:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T14:05:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T14:25:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T14:30:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T14:40:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T14:50:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T15:05:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T15:15:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-17T15:25:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-18T11:05:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": -5.26
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-18T11:15:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-18T12:00:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-18T12:20:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-18T12:35:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-18T13:25:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-18T13:45:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-18T14:05:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-18T14:25:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-18T15:00:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-18T15:05:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-18T15:10:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-18T15:15:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-18T15:20:00+05:30",
+      "Open": 213.75,
+      "High": 213.75,
+      "Low": 213.75,
+      "Close": 213.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-18T15:25:00+05:30",
+      "Open": 213.75,
+      "High": 231,
+      "Low": 213.75,
+      "Close": 231,
+      "Volume": 800,
+      "PricePercentageChange": 7.47
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-21T12:15:00+05:30",
+      "Open": 219.45,
+      "High": 219.45,
+      "Low": 219.45,
+      "Close": 219.45,
+      "Volume": 0,
+      "PricePercentageChange": -5.26
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-21T12:20:00+05:30",
+      "Open": 219.45,
+      "High": 219.45,
+      "Low": 219.45,
+      "Close": 219.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-21T13:20:00+05:30",
+      "Open": 219.45,
+      "High": 219.45,
+      "Low": 219.45,
+      "Close": 219.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-21T13:25:00+05:30",
+      "Open": 219.45,
+      "High": 219.45,
+      "Low": 219.45,
+      "Close": 219.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-21T13:35:00+05:30",
+      "Open": 219.45,
+      "High": 219.45,
+      "Low": 219.45,
+      "Close": 219.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-21T13:40:00+05:30",
+      "Open": 219.45,
+      "High": 219.45,
+      "Low": 219.45,
+      "Close": 219.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-21T13:55:00+05:30",
+      "Open": 219.45,
+      "High": 219.45,
+      "Low": 219.45,
+      "Close": 219.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-21T14:05:00+05:30",
+      "Open": 219.45,
+      "High": 219.45,
+      "Low": 219.45,
+      "Close": 219.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-21T14:10:00+05:30",
+      "Open": 219.45,
+      "High": 219.45,
+      "Low": 219.45,
+      "Close": 219.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-21T14:20:00+05:30",
+      "Open": 219.45,
+      "High": 219.45,
+      "Low": 219.45,
+      "Close": 219.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-21T14:30:00+05:30",
+      "Open": 219.45,
+      "High": 219.45,
+      "Low": 219.45,
+      "Close": 219.45,
+      "Volume": 1600,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-21T14:35:00+05:30",
+      "Open": 219.45,
+      "High": 219.45,
+      "Low": 219.45,
+      "Close": 219.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-21T14:40:00+05:30",
+      "Open": 219.45,
+      "High": 219.45,
+      "Low": 219.45,
+      "Close": 219.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-21T14:45:00+05:30",
+      "Open": 219.45,
+      "High": 219.45,
+      "Low": 219.45,
+      "Close": 219.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-21T15:00:00+05:30",
+      "Open": 219.45,
+      "High": 219.45,
+      "Low": 219.45,
+      "Close": 219.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-21T15:20:00+05:30",
+      "Open": 219.45,
+      "High": 219.45,
+      "Low": 219.45,
+      "Close": 219.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T09:20:00+05:30",
+      "Open": 215,
+      "High": 215,
+      "Low": 215,
+      "Close": 215,
+      "Volume": 0,
+      "PricePercentageChange": -2.07
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T09:25:00+05:30",
+      "Open": 215,
+      "High": 215,
+      "Low": 215,
+      "Close": 215,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T09:35:00+05:30",
+      "Open": 215,
+      "High": 215,
+      "Low": 215,
+      "Close": 215,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T09:40:00+05:30",
+      "Open": 215,
+      "High": 215,
+      "Low": 215,
+      "Close": 215,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T09:50:00+05:30",
+      "Open": 215,
+      "High": 215,
+      "Low": 215,
+      "Close": 215,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T09:55:00+05:30",
+      "Open": 215,
+      "High": 215,
+      "Low": 215,
+      "Close": 215,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T10:10:00+05:30",
+      "Open": 215,
+      "High": 215,
+      "Low": 215,
+      "Close": 215,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T11:05:00+05:30",
+      "Open": 228,
+      "High": 228,
+      "Low": 228,
+      "Close": 228,
+      "Volume": 800,
+      "PricePercentageChange": 5.70
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T11:15:00+05:30",
+      "Open": 228,
+      "High": 228,
+      "Low": 228,
+      "Close": 228,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T11:25:00+05:30",
+      "Open": 228,
+      "High": 228,
+      "Low": 228,
+      "Close": 228,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T11:45:00+05:30",
+      "Open": 208.5,
+      "High": 208.5,
+      "Low": 208.5,
+      "Close": 208.5,
+      "Volume": 3200,
+      "PricePercentageChange": -9.35
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T11:50:00+05:30",
+      "Open": 208.5,
+      "High": 208.5,
+      "Low": 208.5,
+      "Close": 208.5,
+      "Volume": 1600,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T11:55:00+05:30",
+      "Open": 208.5,
+      "High": 208.5,
+      "Low": 208.5,
+      "Close": 208.5,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T12:20:00+05:30",
+      "Open": 208.5,
+      "High": 208.5,
+      "Low": 208.5,
+      "Close": 208.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T12:30:00+05:30",
+      "Open": 208.5,
+      "High": 208.5,
+      "Low": 208.5,
+      "Close": 208.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T13:05:00+05:30",
+      "Open": 208.5,
+      "High": 208.5,
+      "Low": 208.5,
+      "Close": 208.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T13:20:00+05:30",
+      "Open": 208.5,
+      "High": 208.5,
+      "Low": 208.5,
+      "Close": 208.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T13:25:00+05:30",
+      "Open": 208.5,
+      "High": 208.5,
+      "Low": 208.5,
+      "Close": 208.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T13:35:00+05:30",
+      "Open": 208.5,
+      "High": 208.5,
+      "Low": 208.5,
+      "Close": 208.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T14:20:00+05:30",
+      "Open": 230,
+      "High": 230.4,
+      "Low": 230,
+      "Close": 230.4,
+      "Volume": 4800,
+      "PricePercentageChange": 9.51
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T14:25:00+05:30",
+      "Open": 230.4,
+      "High": 230.4,
+      "Low": 230.4,
+      "Close": 230.4,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T14:35:00+05:30",
+      "Open": 230.4,
+      "High": 230.4,
+      "Low": 230.4,
+      "Close": 230.4,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T14:40:00+05:30",
+      "Open": 208.5,
+      "High": 208.5,
+      "Low": 208.5,
+      "Close": 208.5,
+      "Volume": 1600,
+      "PricePercentageChange": -10.50
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T14:45:00+05:30",
+      "Open": 208.5,
+      "High": 208.5,
+      "Low": 208.5,
+      "Close": 208.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T14:50:00+05:30",
+      "Open": 208.5,
+      "High": 230,
+      "Low": 208.5,
+      "Close": 230,
+      "Volume": 800,
+      "PricePercentageChange": 9.35
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T14:55:00+05:30",
+      "Open": 230,
+      "High": 230,
+      "Low": 230,
+      "Close": 230,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-22T15:15:00+05:30",
+      "Open": 230,
+      "High": 230,
+      "Low": 230,
+      "Close": 230,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-25T15:25:00+05:30",
+      "Open": 218.5,
+      "High": 218.5,
+      "Low": 218.5,
+      "Close": 218.5,
+      "Volume": 0,
+      "PricePercentageChange": -5.26
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-28T09:25:00+05:30",
+      "Open": 216.95,
+      "High": 216.95,
+      "Low": 216.95,
+      "Close": 216.95,
+      "Volume": 800,
+      "PricePercentageChange": -0.71
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-28T09:40:00+05:30",
+      "Open": 216.95,
+      "High": 216.95,
+      "Low": 216.95,
+      "Close": 216.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-28T10:10:00+05:30",
+      "Open": 216.95,
+      "High": 216.95,
+      "Low": 216.95,
+      "Close": 216.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-28T11:15:00+05:30",
+      "Open": 216.95,
+      "High": 216.95,
+      "Low": 216.95,
+      "Close": 216.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-28T11:40:00+05:30",
+      "Open": 216.95,
+      "High": 216.95,
+      "Low": 216.95,
+      "Close": 216.95,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-28T12:20:00+05:30",
+      "Open": 216.95,
+      "High": 216.95,
+      "Low": 216.95,
+      "Close": 216.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-28T12:30:00+05:30",
+      "Open": 216.95,
+      "High": 216.95,
+      "Low": 216.95,
+      "Close": 216.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-28T12:35:00+05:30",
+      "Open": 216.95,
+      "High": 216.95,
+      "Low": 216.95,
+      "Close": 216.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-28T13:25:00+05:30",
+      "Open": 216.95,
+      "High": 216.95,
+      "Low": 216.95,
+      "Close": 216.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-28T14:00:00+05:30",
+      "Open": 216.95,
+      "High": 216.95,
+      "Low": 216.95,
+      "Close": 216.95,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-28T14:25:00+05:30",
+      "Open": 216.95,
+      "High": 216.95,
+      "Low": 216.95,
+      "Close": 216.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-28T14:45:00+05:30",
+      "Open": 216.95,
+      "High": 216.95,
+      "Low": 216.95,
+      "Close": 216.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-28T15:25:00+05:30",
+      "Open": 216.95,
+      "High": 216.95,
+      "Low": 216.95,
+      "Close": 216.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-30T12:00:00+05:30",
+      "Open": 208.1,
+      "High": 208.1,
+      "Low": 208.1,
+      "Close": 208.1,
+      "Volume": 0,
+      "PricePercentageChange": -4.25
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-30T12:10:00+05:30",
+      "Open": 208.1,
+      "High": 208.1,
+      "Low": 208.1,
+      "Close": 208.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-30T12:15:00+05:30",
+      "Open": 208.1,
+      "High": 208.1,
+      "Low": 208.1,
+      "Close": 208.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-30T12:20:00+05:30",
+      "Open": 208.1,
+      "High": 208.1,
+      "Low": 208.1,
+      "Close": 208.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-30T12:30:00+05:30",
+      "Open": 208.1,
+      "High": 208.1,
+      "Low": 208.1,
+      "Close": 208.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-30T12:45:00+05:30",
+      "Open": 208.1,
+      "High": 208.1,
+      "Low": 208.1,
+      "Close": 208.1,
+      "Volume": 1600,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-30T12:55:00+05:30",
+      "Open": 208.1,
+      "High": 208.1,
+      "Low": 208.1,
+      "Close": 208.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-30T13:20:00+05:30",
+      "Open": 208.1,
+      "High": 208.1,
+      "Low": 208.1,
+      "Close": 208.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-30T13:55:00+05:30",
+      "Open": 208.1,
+      "High": 208.1,
+      "Low": 208.1,
+      "Close": 208.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-30T14:05:00+05:30",
+      "Open": 208.1,
+      "High": 208.1,
+      "Low": 206.1,
+      "Close": 206.1,
+      "Volume": 1600,
+      "PricePercentageChange": -0.97
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-30T14:10:00+05:30",
+      "Open": 206.1,
+      "High": 206.1,
+      "Low": 206.1,
+      "Close": 206.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-30T14:25:00+05:30",
+      "Open": 206.1,
+      "High": 206.1,
+      "Low": 206.1,
+      "Close": 206.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-30T14:30:00+05:30",
+      "Open": 225.8,
+      "High": 225.8,
+      "Low": 225.8,
+      "Close": 225.8,
+      "Volume": 800,
+      "PricePercentageChange": 8.72
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-30T14:45:00+05:30",
+      "Open": 225.8,
+      "High": 225.8,
+      "Low": 225.8,
+      "Close": 225.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-30T14:55:00+05:30",
+      "Open": 225.8,
+      "High": 225.8,
+      "Low": 225.8,
+      "Close": 225.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-30T15:05:00+05:30",
+      "Open": 225.8,
+      "High": 225.8,
+      "Low": 225.8,
+      "Close": 225.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-31T10:50:00+05:30",
+      "Open": 224.95,
+      "High": 224.95,
+      "Low": 224.95,
+      "Close": 224.95,
+      "Volume": 0,
+      "PricePercentageChange": -0.38
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-31T11:05:00+05:30",
+      "Open": 224.95,
+      "High": 224.95,
+      "Low": 224.95,
+      "Close": 224.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-31T11:15:00+05:30",
+      "Open": 224.95,
+      "High": 224.95,
+      "Low": 224.95,
+      "Close": 224.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-31T11:40:00+05:30",
+      "Open": 224.95,
+      "High": 224.95,
+      "Low": 224.95,
+      "Close": 224.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-31T11:50:00+05:30",
+      "Open": 224.95,
+      "High": 224.95,
+      "Low": 224.95,
+      "Close": 224.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-31T12:20:00+05:30",
+      "Open": 224.95,
+      "High": 224.95,
+      "Low": 224.95,
+      "Close": 224.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-31T12:45:00+05:30",
+      "Open": 224.95,
+      "High": 224.95,
+      "Low": 224.95,
+      "Close": 224.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-31T12:50:00+05:30",
+      "Open": 224.95,
+      "High": 224.95,
+      "Low": 224.95,
+      "Close": 224.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-31T13:20:00+05:30",
+      "Open": 224.95,
+      "High": 224.95,
+      "Low": 224.95,
+      "Close": 224.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-31T14:20:00+05:30",
+      "Open": 224.95,
+      "High": 224.95,
+      "Low": 224.95,
+      "Close": 224.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-31T14:25:00+05:30",
+      "Open": 224.95,
+      "High": 224.95,
+      "Low": 224.95,
+      "Close": 224.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-31T14:40:00+05:30",
+      "Open": 224.95,
+      "High": 224.95,
+      "Low": 224.85,
+      "Close": 224.85,
+      "Volume": 800,
+      "PricePercentageChange": -0.04
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-31T14:45:00+05:30",
+      "Open": 224.85,
+      "High": 224.85,
+      "Low": 224.85,
+      "Close": 224.85,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-07-31T15:00:00+05:30",
+      "Open": 224.85,
+      "High": 224.85,
+      "Low": 224.85,
+      "Close": 224.85,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-01T15:20:00+05:30",
+      "Open": 214,
+      "High": 214,
+      "Low": 214,
+      "Close": 214,
+      "Volume": 0,
+      "PricePercentageChange": -5.07
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-01T15:25:00+05:30",
+      "Open": 214,
+      "High": 214,
+      "Low": 214,
+      "Close": 214,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-04T13:55:00+05:30",
+      "Open": 204,
+      "High": 204,
+      "Low": 204,
+      "Close": 204,
+      "Volume": 800,
+      "PricePercentageChange": -4.90
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-04T14:30:00+05:30",
+      "Open": 204,
+      "High": 204,
+      "Low": 204,
+      "Close": 204,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-04T14:35:00+05:30",
+      "Open": 204,
+      "High": 204,
+      "Low": 204,
+      "Close": 204,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-04T14:40:00+05:30",
+      "Open": 204,
+      "High": 204,
+      "Low": 204,
+      "Close": 204,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-04T14:45:00+05:30",
+      "Open": 213,
+      "High": 213,
+      "Low": 213,
+      "Close": 213,
+      "Volume": 4000,
+      "PricePercentageChange": 4.23
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-04T14:50:00+05:30",
+      "Open": 213,
+      "High": 214,
+      "Low": 213,
+      "Close": 214,
+      "Volume": 5600,
+      "PricePercentageChange": 0.47
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-04T14:55:00+05:30",
+      "Open": 224.7,
+      "High": 224.7,
+      "Low": 224.7,
+      "Close": 224.7,
+      "Volume": 800,
+      "PricePercentageChange": 4.76
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-04T15:00:00+05:30",
+      "Open": 224.7,
+      "High": 224.7,
+      "Low": 224.7,
+      "Close": 224.7,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-04T15:05:00+05:30",
+      "Open": 224.7,
+      "High": 224.7,
+      "Low": 224.7,
+      "Close": 224.7,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-04T15:10:00+05:30",
+      "Open": 224.7,
+      "High": 224.7,
+      "Low": 224.7,
+      "Close": 224.7,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-04T15:25:00+05:30",
+      "Open": 224.65,
+      "High": 224.65,
+      "Low": 224.65,
+      "Close": 224.65,
+      "Volume": 4000,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-05T09:15:00+05:30",
+      "Open": 223.95,
+      "High": 223.95,
+      "Low": 223.95,
+      "Close": 223.95,
+      "Volume": 1600,
+      "PricePercentageChange": -0.31
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-05T09:20:00+05:30",
+      "Open": 223.95,
+      "High": 223.95,
+      "Low": 223.95,
+      "Close": 223.95,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-05T09:35:00+05:30",
+      "Open": 223.95,
+      "High": 223.95,
+      "Low": 223.95,
+      "Close": 223.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-05T09:40:00+05:30",
+      "Open": 223.95,
+      "High": 223.95,
+      "Low": 223.95,
+      "Close": 223.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-05T09:55:00+05:30",
+      "Open": 223.95,
+      "High": 223.95,
+      "Low": 223.95,
+      "Close": 223.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-05T10:10:00+05:30",
+      "Open": 223.95,
+      "High": 223.95,
+      "Low": 223.95,
+      "Close": 223.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-05T11:15:00+05:30",
+      "Open": 223.95,
+      "High": 223.95,
+      "Low": 223.95,
+      "Close": 223.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-05T11:20:00+05:30",
+      "Open": 223.95,
+      "High": 223.95,
+      "Low": 223.95,
+      "Close": 223.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-05T12:20:00+05:30",
+      "Open": 223.95,
+      "High": 223.95,
+      "Low": 223.95,
+      "Close": 223.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-05T13:15:00+05:30",
+      "Open": 223.95,
+      "High": 223.95,
+      "Low": 223.95,
+      "Close": 223.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-05T13:25:00+05:30",
+      "Open": 223.95,
+      "High": 223.95,
+      "Low": 223.95,
+      "Close": 223.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-05T14:25:00+05:30",
+      "Open": 223.95,
+      "High": 223.95,
+      "Low": 223.95,
+      "Close": 223.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-05T15:15:00+05:30",
+      "Open": 223.95,
+      "High": 223.95,
+      "Low": 223.95,
+      "Close": 223.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-06T09:15:00+05:30",
+      "Open": 223.9,
+      "High": 223.9,
+      "Low": 223.9,
+      "Close": 223.9,
+      "Volume": 1600,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-06T09:20:00+05:30",
+      "Open": 223.9,
+      "High": 223.9,
+      "Low": 223.9,
+      "Close": 223.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-06T09:55:00+05:30",
+      "Open": 223.9,
+      "High": 223.9,
+      "Low": 223.9,
+      "Close": 223.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-06T10:10:00+05:30",
+      "Open": 223.9,
+      "High": 223.9,
+      "Low": 223.9,
+      "Close": 223.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-06T10:15:00+05:30",
+      "Open": 223.9,
+      "High": 223.9,
+      "Low": 223.9,
+      "Close": 223.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-06T10:40:00+05:30",
+      "Open": 223.9,
+      "High": 223.9,
+      "Low": 223.9,
+      "Close": 223.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-06T11:15:00+05:30",
+      "Open": 223.9,
+      "High": 223.9,
+      "Low": 223.9,
+      "Close": 223.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-06T12:20:00+05:30",
+      "Open": 223.9,
+      "High": 223.9,
+      "Low": 223.9,
+      "Close": 223.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-06T12:55:00+05:30",
+      "Open": 212.75,
+      "High": 212.75,
+      "Low": 212.75,
+      "Close": 212.75,
+      "Volume": 800,
+      "PricePercentageChange": -5.24
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-06T13:00:00+05:30",
+      "Open": 212.75,
+      "High": 212.75,
+      "Low": 212.75,
+      "Close": 212.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-06T13:15:00+05:30",
+      "Open": 222,
+      "High": 222,
+      "Low": 222,
+      "Close": 222,
+      "Volume": 800,
+      "PricePercentageChange": 4.17
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-06T13:20:00+05:30",
+      "Open": 223.9,
+      "High": 223.9,
+      "Low": 223.9,
+      "Close": 223.9,
+      "Volume": 800,
+      "PricePercentageChange": 0.85
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-06T13:25:00+05:30",
+      "Open": 223.9,
+      "High": 223.9,
+      "Low": 223.9,
+      "Close": 223.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-06T14:30:00+05:30",
+      "Open": 223.9,
+      "High": 223.9,
+      "Low": 223.9,
+      "Close": 223.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-07T11:45:00+05:30",
+      "Open": 214,
+      "High": 214,
+      "Low": 214,
+      "Close": 214,
+      "Volume": 0,
+      "PricePercentageChange": -4.63
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-07T12:20:00+05:30",
+      "Open": 214,
+      "High": 214,
+      "Low": 214,
+      "Close": 214,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-07T13:10:00+05:30",
+      "Open": 214,
+      "High": 214,
+      "Low": 214,
+      "Close": 214,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-07T13:25:00+05:30",
+      "Open": 214,
+      "High": 214,
+      "Low": 214,
+      "Close": 214,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-07T14:30:00+05:30",
+      "Open": 214,
+      "High": 214,
+      "Low": 214,
+      "Close": 214,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-07T15:00:00+05:30",
+      "Open": 223.65,
+      "High": 223.65,
+      "Low": 223.65,
+      "Close": 223.65,
+      "Volume": 800,
+      "PricePercentageChange": 4.31
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-07T15:25:00+05:30",
+      "Open": 223.7,
+      "High": 223.7,
+      "Low": 223.7,
+      "Close": 223.7,
+      "Volume": 800,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-11T11:15:00+05:30",
+      "Open": 222,
+      "High": 222,
+      "Low": 222,
+      "Close": 222,
+      "Volume": 0,
+      "PricePercentageChange": -0.77
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-11T11:30:00+05:30",
+      "Open": 222,
+      "High": 222,
+      "Low": 222,
+      "Close": 222,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-11T12:20:00+05:30",
+      "Open": 222,
+      "High": 222,
+      "Low": 222,
+      "Close": 222,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-11T12:30:00+05:30",
+      "Open": 222,
+      "High": 222,
+      "Low": 222,
+      "Close": 222,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-11T12:35:00+05:30",
+      "Open": 222,
+      "High": 222,
+      "Low": 222,
+      "Close": 222,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-11T13:25:00+05:30",
+      "Open": 222,
+      "High": 222,
+      "Low": 222,
+      "Close": 222,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-11T14:20:00+05:30",
+      "Open": 221,
+      "High": 221,
+      "Low": 220.9,
+      "Close": 220.9,
+      "Volume": 1600,
+      "PricePercentageChange": -0.50
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-11T14:30:00+05:30",
+      "Open": 221,
+      "High": 221,
+      "Low": 221,
+      "Close": 221,
+      "Volume": 0,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T09:20:00+05:30",
+      "Open": 221,
+      "High": 221,
+      "Low": 221,
+      "Close": 221,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T09:45:00+05:30",
+      "Open": 221,
+      "High": 221,
+      "Low": 221,
+      "Close": 221,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T10:15:00+05:30",
+      "Open": 221,
+      "High": 221,
+      "Low": 221,
+      "Close": 221,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T10:40:00+05:30",
+      "Open": 221,
+      "High": 221,
+      "Low": 221,
+      "Close": 221,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T10:45:00+05:30",
+      "Open": 210,
+      "High": 210,
+      "Low": 209.95,
+      "Close": 209.95,
+      "Volume": 1600,
+      "PricePercentageChange": -5.26
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T11:00:00+05:30",
+      "Open": 209.95,
+      "High": 209.95,
+      "Low": 209.95,
+      "Close": 209.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T11:10:00+05:30",
+      "Open": 209.95,
+      "High": 209.95,
+      "Low": 209.95,
+      "Close": 209.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T11:15:00+05:30",
+      "Open": 209.95,
+      "High": 209.95,
+      "Low": 209.95,
+      "Close": 209.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T11:20:00+05:30",
+      "Open": 209.95,
+      "High": 209.95,
+      "Low": 209.95,
+      "Close": 209.95,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T11:35:00+05:30",
+      "Open": 209.95,
+      "High": 209.95,
+      "Low": 209.95,
+      "Close": 209.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T12:20:00+05:30",
+      "Open": 209.95,
+      "High": 209.95,
+      "Low": 209.95,
+      "Close": 209.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T12:40:00+05:30",
+      "Open": 209.95,
+      "High": 209.95,
+      "Low": 209.95,
+      "Close": 209.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T12:50:00+05:30",
+      "Open": 223,
+      "High": 232,
+      "Low": 223,
+      "Close": 232,
+      "Volume": 4000,
+      "PricePercentageChange": 9.50
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T13:00:00+05:30",
+      "Open": 232,
+      "High": 232,
+      "Low": 232,
+      "Close": 232,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T13:15:00+05:30",
+      "Open": 232,
+      "High": 232,
+      "Low": 232,
+      "Close": 232,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T13:25:00+05:30",
+      "Open": 232,
+      "High": 232,
+      "Low": 232,
+      "Close": 232,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T13:35:00+05:30",
+      "Open": 232,
+      "High": 232,
+      "Low": 232,
+      "Close": 232,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T13:45:00+05:30",
+      "Open": 232,
+      "High": 232,
+      "Low": 232,
+      "Close": 232,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T14:30:00+05:30",
+      "Open": 232,
+      "High": 232,
+      "Low": 232,
+      "Close": 232,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T15:05:00+05:30",
+      "Open": 232,
+      "High": 232,
+      "Low": 232,
+      "Close": 232,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T15:10:00+05:30",
+      "Open": 231.95,
+      "High": 231.95,
+      "Low": 231.95,
+      "Close": 231.95,
+      "Volume": 800,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T15:15:00+05:30",
+      "Open": 231.95,
+      "High": 231.95,
+      "Low": 231.95,
+      "Close": 231.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-18T15:25:00+05:30",
+      "Open": 231.95,
+      "High": 231.95,
+      "Low": 231.95,
+      "Close": 231.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-19T15:15:00+05:30",
+      "Open": 241.95,
+      "High": 241.95,
+      "Low": 231.9,
+      "Close": 241.95,
+      "Volume": 0,
+      "PricePercentageChange": 4.13
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-19T15:20:00+05:30",
+      "Open": 241.95,
+      "High": 243,
+      "Low": 241.95,
+      "Close": 243,
+      "Volume": 1600,
+      "PricePercentageChange": 0.43
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-19T15:25:00+05:30",
+      "Open": 243,
+      "High": 243,
+      "Low": 243,
+      "Close": 243,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-20T13:20:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 2.80
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-20T13:25:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-20T13:55:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-20T14:25:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-20T14:55:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-20T15:15:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-21T12:15:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-21T12:20:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-21T12:35:00+05:30",
+      "Open": 252,
+      "High": 252,
+      "Low": 252,
+      "Close": 252,
+      "Volume": 800,
+      "PricePercentageChange": 0.79
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-21T12:55:00+05:30",
+      "Open": 252,
+      "High": 252,
+      "Low": 252,
+      "Close": 252,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-21T13:25:00+05:30",
+      "Open": 252,
+      "High": 252,
+      "Low": 252,
+      "Close": 252,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-21T14:30:00+05:30",
+      "Open": 252,
+      "High": 252,
+      "Low": 252,
+      "Close": 252,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-21T14:35:00+05:30",
+      "Open": 252,
+      "High": 252,
+      "Low": 252,
+      "Close": 252,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-21T14:50:00+05:30",
+      "Open": 254,
+      "High": 255,
+      "Low": 254,
+      "Close": 255,
+      "Volume": 1600,
+      "PricePercentageChange": 1.18
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-21T15:00:00+05:30",
+      "Open": 260.6,
+      "High": 260.6,
+      "Low": 260.6,
+      "Close": 260.6,
+      "Volume": 800,
+      "PricePercentageChange": 2.15
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-21T15:05:00+05:30",
+      "Open": 260.6,
+      "High": 260.6,
+      "Low": 260.6,
+      "Close": 260.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-21T15:10:00+05:30",
+      "Open": 261.5,
+      "High": 261.5,
+      "Low": 261.5,
+      "Close": 261.5,
+      "Volume": 800,
+      "PricePercentageChange": 0.34
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-21T15:15:00+05:30",
+      "Open": 261.5,
+      "High": 261.5,
+      "Low": 261.5,
+      "Close": 261.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-21T15:25:00+05:30",
+      "Open": 261.5,
+      "High": 261.5,
+      "Low": 261.5,
+      "Close": 261.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T09:15:00+05:30",
+      "Open": 274.05,
+      "High": 274.05,
+      "Low": 274.05,
+      "Close": 274.05,
+      "Volume": 0,
+      "PricePercentageChange": 4.58
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T09:20:00+05:30",
+      "Open": 274.05,
+      "High": 274.05,
+      "Low": 274.05,
+      "Close": 274.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T09:25:00+05:30",
+      "Open": 264,
+      "High": 264,
+      "Low": 264,
+      "Close": 264,
+      "Volume": 800,
+      "PricePercentageChange": -3.81
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T09:30:00+05:30",
+      "Open": 264,
+      "High": 264,
+      "Low": 264,
+      "Close": 264,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T09:35:00+05:30",
+      "Open": 264,
+      "High": 264,
+      "Low": 264,
+      "Close": 264,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T09:40:00+05:30",
+      "Open": 264,
+      "High": 264,
+      "Low": 264,
+      "Close": 264,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T09:45:00+05:30",
+      "Open": 264,
+      "High": 264,
+      "Low": 264,
+      "Close": 264,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T09:55:00+05:30",
+      "Open": 264,
+      "High": 264,
+      "Low": 264,
+      "Close": 264,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T10:05:00+05:30",
+      "Open": 264,
+      "High": 264,
+      "Low": 264,
+      "Close": 264,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T10:10:00+05:30",
+      "Open": 265,
+      "High": 265,
+      "Low": 265,
+      "Close": 265,
+      "Volume": 800,
+      "PricePercentageChange": 0.38
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T10:40:00+05:30",
+      "Open": 265,
+      "High": 265,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 1600,
+      "PricePercentageChange": -1.92
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T10:45:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T11:00:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T11:15:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T11:20:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T11:25:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T11:40:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T12:00:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 1600,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T12:05:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T12:20:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T12:30:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T13:25:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T13:50:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T14:00:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T14:20:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T14:30:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T14:45:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T14:50:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T14:55:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T15:10:00+05:30",
+      "Open": 264,
+      "High": 264,
+      "Low": 264,
+      "Close": 264,
+      "Volume": 800,
+      "PricePercentageChange": 1.52
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T15:20:00+05:30",
+      "Open": 264,
+      "High": 264,
+      "Low": 264,
+      "Close": 264,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-22T15:25:00+05:30",
+      "Open": 265,
+      "High": 265,
+      "Low": 265,
+      "Close": 265,
+      "Volume": 800,
+      "PricePercentageChange": 0.38
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-25T14:40:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": -3.92
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-25T14:45:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-25T14:50:00+05:30",
+      "Open": 251.3,
+      "High": 251.3,
+      "Low": 251.3,
+      "Close": 251.3,
+      "Volume": 1600,
+      "PricePercentageChange": -1.47
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-25T14:55:00+05:30",
+      "Open": 251.3,
+      "High": 251.3,
+      "Low": 251.3,
+      "Close": 251.3,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-25T15:00:00+05:30",
+      "Open": 251.5,
+      "High": 260,
+      "Low": 251.5,
+      "Close": 260,
+      "Volume": 4000,
+      "PricePercentageChange": 3.35
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-25T15:05:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-25T15:15:00+05:30",
+      "Open": 260,
+      "High": 260,
+      "Low": 260,
+      "Close": 260,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T09:20:00+05:30",
+      "Open": 253.2,
+      "High": 253.2,
+      "Low": 253.2,
+      "Close": 253.2,
+      "Volume": 1600,
+      "PricePercentageChange": -2.69
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T09:45:00+05:30",
+      "Open": 253.2,
+      "High": 253.2,
+      "Low": 253.2,
+      "Close": 253.2,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T09:50:00+05:30",
+      "Open": 240.55,
+      "High": 240.55,
+      "Low": 240.55,
+      "Close": 240.55,
+      "Volume": 2400,
+      "PricePercentageChange": -5.26
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T09:55:00+05:30",
+      "Open": 240.55,
+      "High": 240.55,
+      "Low": 240.55,
+      "Close": 240.55,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T10:05:00+05:30",
+      "Open": 240.55,
+      "High": 240.55,
+      "Low": 240.55,
+      "Close": 240.55,
+      "Volume": 800,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T10:10:00+05:30",
+      "Open": 240.55,
+      "High": 240.55,
+      "Low": 240.55,
+      "Close": 240.55,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T10:25:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 800,
+      "PricePercentageChange": 5.67
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T10:35:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T10:45:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T10:50:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T11:10:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T11:15:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T11:25:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T12:00:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T12:20:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T12:25:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T12:50:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T13:00:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T13:25:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T13:40:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T14:15:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T14:30:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T14:45:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "COMMITTED CARGO CARE",
+      "TimeStamp": "2025-08-26T15:15:00+05:30",
+      "Open": 255,
+      "High": 255,
+      "Low": 255,
+      "Close": 255,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    }
+  ]
+}

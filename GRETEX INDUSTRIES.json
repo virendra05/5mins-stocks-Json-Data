@@ -1,0 +1,565 @@
+{
+  "stockName": "GRETEX INDUSTRIES",
+  "candles": [
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-06-03T12:00:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-06-03T12:20:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-06-03T12:30:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 750,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-06-03T13:20:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-06-03T13:40:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 25500,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-06-03T14:25:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-06-03T15:20:00+05:30",
+      "Open": 250,
+      "High": 250,
+      "Low": 250,
+      "Close": 250,
+      "Volume": 3000,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-06-16T14:25:00+05:30",
+      "Open": 238,
+      "High": 238,
+      "Low": 238,
+      "Close": 238,
+      "Volume": 0,
+      "PricePercentageChange": -5.04
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-06-16T14:30:00+05:30",
+      "Open": 238,
+      "High": 238,
+      "Low": 238,
+      "Close": 238,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-06-16T14:45:00+05:30",
+      "Open": 238,
+      "High": 238,
+      "Low": 238,
+      "Close": 238,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-06-16T14:50:00+05:30",
+      "Open": 238,
+      "High": 238,
+      "Low": 238,
+      "Close": 238,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-06-18T13:25:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 2.86
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-06-18T13:45:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-06-18T14:20:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-06-18T14:25:00+05:30",
+      "Open": 245,
+      "High": 245,
+      "Low": 245,
+      "Close": 245,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-06-30T14:45:00+05:30",
+      "Open": 233,
+      "High": 233,
+      "Low": 233,
+      "Close": 233,
+      "Volume": 0,
+      "PricePercentageChange": -5.15
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-22T13:50:00+05:30",
+      "Open": 222,
+      "High": 222,
+      "Low": 222,
+      "Close": 222,
+      "Volume": 0,
+      "PricePercentageChange": -4.95
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-22T14:25:00+05:30",
+      "Open": 222,
+      "High": 222,
+      "Low": 222,
+      "Close": 222,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-24T13:10:00+05:30",
+      "Open": 220,
+      "High": 220,
+      "Low": 220,
+      "Close": 220,
+      "Volume": 0,
+      "PricePercentageChange": -0.91
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-24T13:20:00+05:30",
+      "Open": 220,
+      "High": 220,
+      "Low": 220,
+      "Close": 220,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-24T14:20:00+05:30",
+      "Open": 220,
+      "High": 220,
+      "Low": 220,
+      "Close": 220,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-24T14:25:00+05:30",
+      "Open": 220,
+      "High": 220,
+      "Low": 220,
+      "Close": 220,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-24T14:35:00+05:30",
+      "Open": 220,
+      "High": 220,
+      "Low": 220,
+      "Close": 220,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-24T14:45:00+05:30",
+      "Open": 220,
+      "High": 220,
+      "Low": 220,
+      "Close": 220,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-24T15:05:00+05:30",
+      "Open": 220,
+      "High": 220,
+      "Low": 220,
+      "Close": 220,
+      "Volume": 2250,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-24T15:10:00+05:30",
+      "Open": 220,
+      "High": 220,
+      "Low": 220,
+      "Close": 220,
+      "Volume": 6000,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-24T15:15:00+05:30",
+      "Open": 220,
+      "High": 220,
+      "Low": 220,
+      "Close": 220,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-30T14:25:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 2.22
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-30T14:30:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-30T15:00:00+05:30",
+      "Open": 226,
+      "High": 226,
+      "Low": 226,
+      "Close": 226,
+      "Volume": 3750,
+      "PricePercentageChange": 0.44
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-30T15:05:00+05:30",
+      "Open": 226,
+      "High": 226,
+      "Low": 226,
+      "Close": 226,
+      "Volume": 750,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-30T15:10:00+05:30",
+      "Open": 226,
+      "High": 227,
+      "Low": 226,
+      "Close": 227,
+      "Volume": 4500,
+      "PricePercentageChange": 0.44
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-31T12:00:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 3.81
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-31T12:20:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-31T13:25:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-07-31T14:25:00+05:30",
+      "Open": 236,
+      "High": 236,
+      "Low": 236,
+      "Close": 236,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-25T15:00:00+05:30",
+      "Open": 224.2,
+      "High": 224.2,
+      "Low": 224.2,
+      "Close": 224.2,
+      "Volume": 0,
+      "PricePercentageChange": -5.26
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-25T15:05:00+05:30",
+      "Open": 228,
+      "High": 229,
+      "Low": 225,
+      "Close": 228,
+      "Volume": 27750,
+      "PricePercentageChange": 1.67
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-25T15:10:00+05:30",
+      "Open": 228,
+      "High": 228,
+      "Low": 228,
+      "Close": 228,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-25T15:20:00+05:30",
+      "Open": 228,
+      "High": 228,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 4500,
+      "PricePercentageChange": -1.33
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-25T15:25:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-26T14:55:00+05:30",
+      "Open": 215.55,
+      "High": 215.55,
+      "Low": 215.55,
+      "Close": 215.55,
+      "Volume": 0,
+      "PricePercentageChange": -4.38
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-26T15:10:00+05:30",
+      "Open": 215.55,
+      "High": 215.55,
+      "Low": 215.55,
+      "Close": 215.55,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-26T15:15:00+05:30",
+      "Open": 215.55,
+      "High": 215.55,
+      "Low": 215.55,
+      "Close": 215.55,
+      "Volume": 42000,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-26T15:20:00+05:30",
+      "Open": 215.55,
+      "High": 215.55,
+      "Low": 215.55,
+      "Close": 215.55,
+      "Volume": 51000,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-29T13:00:00+05:30",
+      "Open": 218,
+      "High": 218,
+      "Low": 218,
+      "Close": 218,
+      "Volume": 7500,
+      "PricePercentageChange": 1.12
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-29T13:05:00+05:30",
+      "Open": 218,
+      "High": 218,
+      "Low": 216,
+      "Close": 216,
+      "Volume": 69000,
+      "PricePercentageChange": -0.93
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-29T13:10:00+05:30",
+      "Open": 216,
+      "High": 219.5,
+      "Low": 216,
+      "Close": 219.5,
+      "Volume": 36000,
+      "PricePercentageChange": 1.59
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-29T13:15:00+05:30",
+      "Open": 219.5,
+      "High": 226.3,
+      "Low": 219.5,
+      "Close": 226.3,
+      "Volume": 3000,
+      "PricePercentageChange": 3.00
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-29T13:20:00+05:30",
+      "Open": 226.3,
+      "High": 226.3,
+      "Low": 226.3,
+      "Close": 226.3,
+      "Volume": 750,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-29T13:25:00+05:30",
+      "Open": 226.3,
+      "High": 226.3,
+      "Low": 226.3,
+      "Close": 226.3,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-29T13:35:00+05:30",
+      "Open": 226.3,
+      "High": 226.3,
+      "Low": 226.3,
+      "Close": 226.3,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-29T14:30:00+05:30",
+      "Open": 226.3,
+      "High": 226.3,
+      "Low": 226.3,
+      "Close": 226.3,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-29T14:50:00+05:30",
+      "Open": 216,
+      "High": 216,
+      "Low": 216,
+      "Close": 216,
+      "Volume": 750,
+      "PricePercentageChange": -4.77
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-29T14:55:00+05:30",
+      "Open": 216,
+      "High": 216,
+      "Low": 216,
+      "Close": 216,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GRETEX INDUSTRIES",
+      "TimeStamp": "2025-08-29T15:10:00+05:30",
+      "Open": 216,
+      "High": 216,
+      "Low": 216,
+      "Close": 216,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    }
+  ]
+}

@@ -1,0 +1,7435 @@
+{
+  "stockName": "ALL TIME PLASTICS",
+  "candles": [
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T09:35:00+05:30",
+      "Open": 311.3,
+      "High": 311.3,
+      "Low": 311.3,
+      "Close": 311.3,
+      "Volume": 549443,
+      "PricePercentageChange": 5.88
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T09:55:00+05:30",
+      "Open": 311.3,
+      "High": 311.3,
+      "Low": 311.3,
+      "Close": 311.3,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T10:00:00+05:30",
+      "Open": 313.25,
+      "High": 325,
+      "Low": 305,
+      "Close": 311.2,
+      "Volume": 3840521,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T10:05:00+05:30",
+      "Open": 311.15,
+      "High": 313.8,
+      "Low": 310,
+      "Close": 310.1,
+      "Volume": 688843,
+      "PricePercentageChange": -0.35
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T10:10:00+05:30",
+      "Open": 310.05,
+      "High": 311.9,
+      "Low": 310,
+      "Close": 310.75,
+      "Volume": 549512,
+      "PricePercentageChange": 0.21
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T10:15:00+05:30",
+      "Open": 310.65,
+      "High": 310.85,
+      "Low": 288.25,
+      "Close": 305.3,
+      "Volume": 2212978,
+      "PricePercentageChange": -1.79
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T10:20:00+05:30",
+      "Open": 305.35,
+      "High": 306.8,
+      "Low": 302.5,
+      "Close": 303,
+      "Volume": 512797,
+      "PricePercentageChange": -0.76
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T10:25:00+05:30",
+      "Open": 302.9,
+      "High": 306.3,
+      "Low": 299.4,
+      "Close": 299.65,
+      "Volume": 321895,
+      "PricePercentageChange": -1.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T10:30:00+05:30",
+      "Open": 299.6,
+      "High": 302.25,
+      "Low": 299.4,
+      "Close": 300.55,
+      "Volume": 196062,
+      "PricePercentageChange": 0.30
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T10:35:00+05:30",
+      "Open": 300.5,
+      "High": 300.75,
+      "Low": 295.8,
+      "Close": 297.6,
+      "Volume": 242953,
+      "PricePercentageChange": -0.99
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T10:40:00+05:30",
+      "Open": 297.45,
+      "High": 298,
+      "Low": 296.5,
+      "Close": 296.7,
+      "Volume": 142195,
+      "PricePercentageChange": -0.30
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T10:45:00+05:30",
+      "Open": 296.65,
+      "High": 297,
+      "Low": 295.1,
+      "Close": 295.1,
+      "Volume": 194733,
+      "PricePercentageChange": -0.54
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T10:50:00+05:30",
+      "Open": 295.1,
+      "High": 298.55,
+      "Low": 295,
+      "Close": 298,
+      "Volume": 167260,
+      "PricePercentageChange": 0.97
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T10:55:00+05:30",
+      "Open": 298,
+      "High": 300,
+      "Low": 296.1,
+      "Close": 296.3,
+      "Volume": 143915,
+      "PricePercentageChange": -0.57
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T11:00:00+05:30",
+      "Open": 296.3,
+      "High": 296.8,
+      "Low": 295.1,
+      "Close": 295.3,
+      "Volume": 84111,
+      "PricePercentageChange": -0.34
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T11:05:00+05:30",
+      "Open": 295.4,
+      "High": 297.9,
+      "Low": 295.1,
+      "Close": 295.6,
+      "Volume": 63993,
+      "PricePercentageChange": 0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T11:10:00+05:30",
+      "Open": 295.6,
+      "High": 296.5,
+      "Low": 295.1,
+      "Close": 295.65,
+      "Volume": 69750,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T11:15:00+05:30",
+      "Open": 295.65,
+      "High": 296.5,
+      "Low": 295.1,
+      "Close": 296.35,
+      "Volume": 52294,
+      "PricePercentageChange": 0.24
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T11:20:00+05:30",
+      "Open": 296.3,
+      "High": 296.3,
+      "Low": 295.5,
+      "Close": 295.55,
+      "Volume": 31567,
+      "PricePercentageChange": -0.27
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T11:25:00+05:30",
+      "Open": 295.55,
+      "High": 299.05,
+      "Low": 295.1,
+      "Close": 297.2,
+      "Volume": 88800,
+      "PricePercentageChange": 0.56
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T11:30:00+05:30",
+      "Open": 297.1,
+      "High": 297.1,
+      "Low": 295.5,
+      "Close": 295.6,
+      "Volume": 35156,
+      "PricePercentageChange": -0.54
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T11:35:00+05:30",
+      "Open": 295.8,
+      "High": 296.3,
+      "Low": 295.15,
+      "Close": 295.2,
+      "Volume": 48811,
+      "PricePercentageChange": -0.14
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T11:40:00+05:30",
+      "Open": 295.15,
+      "High": 296.75,
+      "Low": 295.1,
+      "Close": 296.75,
+      "Volume": 39722,
+      "PricePercentageChange": 0.52
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T11:45:00+05:30",
+      "Open": 296.75,
+      "High": 296.95,
+      "Low": 296,
+      "Close": 296,
+      "Volume": 29386,
+      "PricePercentageChange": -0.25
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T11:50:00+05:30",
+      "Open": 296,
+      "High": 296.5,
+      "Low": 296,
+      "Close": 296.15,
+      "Volume": 27608,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T11:55:00+05:30",
+      "Open": 296.25,
+      "High": 296.8,
+      "Low": 296.1,
+      "Close": 296.15,
+      "Volume": 28436,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T12:00:00+05:30",
+      "Open": 296.1,
+      "High": 297.55,
+      "Low": 296.1,
+      "Close": 296.9,
+      "Volume": 31105,
+      "PricePercentageChange": 0.25
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T12:05:00+05:30",
+      "Open": 296.65,
+      "High": 297.35,
+      "Low": 296.1,
+      "Close": 297.35,
+      "Volume": 44529,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T12:10:00+05:30",
+      "Open": 297.35,
+      "High": 297.45,
+      "Low": 295.7,
+      "Close": 295.7,
+      "Volume": 33944,
+      "PricePercentageChange": -0.56
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T12:15:00+05:30",
+      "Open": 295.7,
+      "High": 295.7,
+      "Low": 291.25,
+      "Close": 292.55,
+      "Volume": 269768,
+      "PricePercentageChange": -1.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T12:20:00+05:30",
+      "Open": 292.5,
+      "High": 292.7,
+      "Low": 290.1,
+      "Close": 290.1,
+      "Volume": 254961,
+      "PricePercentageChange": -0.84
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T12:25:00+05:30",
+      "Open": 290.1,
+      "High": 291.7,
+      "Low": 290.1,
+      "Close": 290.65,
+      "Volume": 131134,
+      "PricePercentageChange": 0.19
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T12:30:00+05:30",
+      "Open": 290.65,
+      "High": 295.25,
+      "Low": 290.15,
+      "Close": 295.2,
+      "Volume": 138738,
+      "PricePercentageChange": 1.54
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T12:35:00+05:30",
+      "Open": 295.2,
+      "High": 295.3,
+      "Low": 292.15,
+      "Close": 292.45,
+      "Volume": 68036,
+      "PricePercentageChange": -0.94
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T12:40:00+05:30",
+      "Open": 292.45,
+      "High": 292.8,
+      "Low": 291.5,
+      "Close": 291.6,
+      "Volume": 70219,
+      "PricePercentageChange": -0.29
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T12:45:00+05:30",
+      "Open": 291.55,
+      "High": 292.2,
+      "Low": 289.7,
+      "Close": 291.2,
+      "Volume": 336085,
+      "PricePercentageChange": -0.14
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T12:50:00+05:30",
+      "Open": 291.2,
+      "High": 291.8,
+      "Low": 290.05,
+      "Close": 290.35,
+      "Volume": 57448,
+      "PricePercentageChange": -0.29
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T12:55:00+05:30",
+      "Open": 290.3,
+      "High": 291.65,
+      "Low": 290.05,
+      "Close": 290.15,
+      "Volume": 36940,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T13:00:00+05:30",
+      "Open": 290.1,
+      "High": 290.55,
+      "Low": 290.05,
+      "Close": 290.1,
+      "Volume": 46893,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T13:05:00+05:30",
+      "Open": 290.1,
+      "High": 290.85,
+      "Low": 286.55,
+      "Close": 286.95,
+      "Volume": 254245,
+      "PricePercentageChange": -1.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T13:10:00+05:30",
+      "Open": 287.5,
+      "High": 289,
+      "Low": 285.5,
+      "Close": 286.25,
+      "Volume": 192459,
+      "PricePercentageChange": -0.24
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T13:15:00+05:30",
+      "Open": 286.45,
+      "High": 286.9,
+      "Low": 285.1,
+      "Close": 286,
+      "Volume": 269115,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T13:20:00+05:30",
+      "Open": 285.65,
+      "High": 286,
+      "Low": 283,
+      "Close": 284.9,
+      "Volume": 272134,
+      "PricePercentageChange": -0.39
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T13:25:00+05:30",
+      "Open": 284.95,
+      "High": 284.95,
+      "Low": 280.7,
+      "Close": 282.3,
+      "Volume": 303506,
+      "PricePercentageChange": -0.92
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T13:30:00+05:30",
+      "Open": 282.3,
+      "High": 284.9,
+      "Low": 282.3,
+      "Close": 283.5,
+      "Volume": 126379,
+      "PricePercentageChange": 0.42
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T13:35:00+05:30",
+      "Open": 283.5,
+      "High": 284,
+      "Low": 283.15,
+      "Close": 283.4,
+      "Volume": 49732,
+      "PricePercentageChange": -0.04
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T13:40:00+05:30",
+      "Open": 283.5,
+      "High": 286.6,
+      "Low": 283,
+      "Close": 285.3,
+      "Volume": 112671,
+      "PricePercentageChange": 0.67
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T13:45:00+05:30",
+      "Open": 285.55,
+      "High": 287.9,
+      "Low": 285.2,
+      "Close": 287.6,
+      "Volume": 73504,
+      "PricePercentageChange": 0.80
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T13:50:00+05:30",
+      "Open": 287.85,
+      "High": 287.9,
+      "Low": 285.15,
+      "Close": 285.25,
+      "Volume": 46048,
+      "PricePercentageChange": -0.82
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T13:55:00+05:30",
+      "Open": 285.6,
+      "High": 286.95,
+      "Low": 285.15,
+      "Close": 286.75,
+      "Volume": 21932,
+      "PricePercentageChange": 0.52
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T14:00:00+05:30",
+      "Open": 286.75,
+      "High": 287.5,
+      "Low": 286.1,
+      "Close": 287.05,
+      "Volume": 42103,
+      "PricePercentageChange": 0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T14:05:00+05:30",
+      "Open": 287.1,
+      "High": 287.55,
+      "Low": 287,
+      "Close": 287.05,
+      "Volume": 32786,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T14:10:00+05:30",
+      "Open": 287.05,
+      "High": 287.1,
+      "Low": 284,
+      "Close": 285.9,
+      "Volume": 73586,
+      "PricePercentageChange": -0.40
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T14:15:00+05:30",
+      "Open": 285.65,
+      "High": 286.5,
+      "Low": 285.6,
+      "Close": 285.65,
+      "Volume": 18412,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T14:20:00+05:30",
+      "Open": 285.65,
+      "High": 285.85,
+      "Low": 284,
+      "Close": 284,
+      "Volume": 40515,
+      "PricePercentageChange": -0.58
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T14:25:00+05:30",
+      "Open": 284.2,
+      "High": 284.3,
+      "Low": 282.2,
+      "Close": 282.95,
+      "Volume": 85776,
+      "PricePercentageChange": -0.37
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T14:30:00+05:30",
+      "Open": 282.9,
+      "High": 283,
+      "Low": 282.05,
+      "Close": 282.05,
+      "Volume": 55657,
+      "PricePercentageChange": -0.32
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T14:35:00+05:30",
+      "Open": 282.2,
+      "High": 285.9,
+      "Low": 281.45,
+      "Close": 285,
+      "Volume": 338306,
+      "PricePercentageChange": 1.04
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T14:40:00+05:30",
+      "Open": 284.85,
+      "High": 285,
+      "Low": 283.5,
+      "Close": 283.7,
+      "Volume": 36974,
+      "PricePercentageChange": -0.46
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T14:45:00+05:30",
+      "Open": 283.9,
+      "High": 285.65,
+      "Low": 283.7,
+      "Close": 284.3,
+      "Volume": 57942,
+      "PricePercentageChange": 0.21
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T14:50:00+05:30",
+      "Open": 284.3,
+      "High": 284.35,
+      "Low": 282.4,
+      "Close": 283.25,
+      "Volume": 68287,
+      "PricePercentageChange": -0.37
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T14:55:00+05:30",
+      "Open": 283.45,
+      "High": 283.6,
+      "Low": 282,
+      "Close": 282,
+      "Volume": 49836,
+      "PricePercentageChange": -0.44
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T15:00:00+05:30",
+      "Open": 282,
+      "High": 284.25,
+      "Low": 281.1,
+      "Close": 283.85,
+      "Volume": 80422,
+      "PricePercentageChange": 0.65
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T15:05:00+05:30",
+      "Open": 283.85,
+      "High": 284.85,
+      "Low": 283,
+      "Close": 284.5,
+      "Volume": 56555,
+      "PricePercentageChange": 0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T15:10:00+05:30",
+      "Open": 284.6,
+      "High": 285,
+      "Low": 284,
+      "Close": 284.4,
+      "Volume": 103079,
+      "PricePercentageChange": -0.04
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T15:15:00+05:30",
+      "Open": 284.4,
+      "High": 284.75,
+      "Low": 280.65,
+      "Close": 282.9,
+      "Volume": 304028,
+      "PricePercentageChange": -0.53
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T15:20:00+05:30",
+      "Open": 282.6,
+      "High": 284.9,
+      "Low": 282.2,
+      "Close": 284.6,
+      "Volume": 177446,
+      "PricePercentageChange": 0.60
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-14T15:25:00+05:30",
+      "Open": 284.3,
+      "High": 284.6,
+      "Low": 282.1,
+      "Close": 282.85,
+      "Volume": 224167,
+      "PricePercentageChange": -0.62
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T09:15:00+05:30",
+      "Open": 285.25,
+      "High": 289.35,
+      "Low": 285.25,
+      "Close": 287.35,
+      "Volume": 147509,
+      "PricePercentageChange": 1.57
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T09:20:00+05:30",
+      "Open": 287.2,
+      "High": 287.65,
+      "Low": 285,
+      "Close": 285.3,
+      "Volume": 83392,
+      "PricePercentageChange": -0.72
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T09:25:00+05:30",
+      "Open": 285.4,
+      "High": 285.4,
+      "Low": 281.05,
+      "Close": 281.05,
+      "Volume": 63936,
+      "PricePercentageChange": -1.51
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T09:30:00+05:30",
+      "Open": 281,
+      "High": 282.5,
+      "Low": 276.15,
+      "Close": 282.45,
+      "Volume": 207963,
+      "PricePercentageChange": 0.50
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T09:35:00+05:30",
+      "Open": 282.55,
+      "High": 288.25,
+      "Low": 282.05,
+      "Close": 287.4,
+      "Volume": 136249,
+      "PricePercentageChange": 1.72
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T09:40:00+05:30",
+      "Open": 287.6,
+      "High": 291.35,
+      "Low": 286,
+      "Close": 290.2,
+      "Volume": 196331,
+      "PricePercentageChange": 0.96
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T09:45:00+05:30",
+      "Open": 290.05,
+      "High": 292,
+      "Low": 287.65,
+      "Close": 290.75,
+      "Volume": 143555,
+      "PricePercentageChange": 0.19
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T09:50:00+05:30",
+      "Open": 290.75,
+      "High": 291.3,
+      "Low": 290,
+      "Close": 290.9,
+      "Volume": 53555,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T09:55:00+05:30",
+      "Open": 290.7,
+      "High": 292.75,
+      "Low": 289,
+      "Close": 289.2,
+      "Volume": 107204,
+      "PricePercentageChange": -0.59
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T10:00:00+05:30",
+      "Open": 289.3,
+      "High": 291.8,
+      "Low": 288.4,
+      "Close": 291.05,
+      "Volume": 50048,
+      "PricePercentageChange": 0.64
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T10:05:00+05:30",
+      "Open": 291.05,
+      "High": 292.5,
+      "Low": 289.6,
+      "Close": 289.8,
+      "Volume": 65223,
+      "PricePercentageChange": -0.43
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T10:10:00+05:30",
+      "Open": 289.8,
+      "High": 290.95,
+      "Low": 288.4,
+      "Close": 290.5,
+      "Volume": 23857,
+      "PricePercentageChange": 0.24
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T10:15:00+05:30",
+      "Open": 290.3,
+      "High": 292.5,
+      "Low": 290,
+      "Close": 292.2,
+      "Volume": 42732,
+      "PricePercentageChange": 0.58
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T10:20:00+05:30",
+      "Open": 292.25,
+      "High": 292.85,
+      "Low": 290.45,
+      "Close": 290.45,
+      "Volume": 55100,
+      "PricePercentageChange": -0.60
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T10:25:00+05:30",
+      "Open": 290.45,
+      "High": 292.6,
+      "Low": 290.45,
+      "Close": 291.2,
+      "Volume": 31551,
+      "PricePercentageChange": 0.26
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T10:30:00+05:30",
+      "Open": 291.2,
+      "High": 293,
+      "Low": 290.3,
+      "Close": 292.05,
+      "Volume": 58008,
+      "PricePercentageChange": 0.29
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T10:35:00+05:30",
+      "Open": 292.05,
+      "High": 292.95,
+      "Low": 292.05,
+      "Close": 292.4,
+      "Volume": 28347,
+      "PricePercentageChange": 0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T10:40:00+05:30",
+      "Open": 292.4,
+      "High": 294.9,
+      "Low": 292.15,
+      "Close": 294,
+      "Volume": 72671,
+      "PricePercentageChange": 0.54
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T10:45:00+05:30",
+      "Open": 294.1,
+      "High": 296,
+      "Low": 294.1,
+      "Close": 295.5,
+      "Volume": 122169,
+      "PricePercentageChange": 0.51
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T10:50:00+05:30",
+      "Open": 295.55,
+      "High": 296,
+      "Low": 293.35,
+      "Close": 296,
+      "Volume": 102257,
+      "PricePercentageChange": 0.17
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T10:55:00+05:30",
+      "Open": 296.05,
+      "High": 296.8,
+      "Low": 295.55,
+      "Close": 296.15,
+      "Volume": 96400,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T11:00:00+05:30",
+      "Open": 296,
+      "High": 297,
+      "Low": 296,
+      "Close": 296.25,
+      "Volume": 86613,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T11:05:00+05:30",
+      "Open": 296.5,
+      "High": 299,
+      "Low": 295.5,
+      "Close": 298.15,
+      "Volume": 135628,
+      "PricePercentageChange": 0.64
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T11:10:00+05:30",
+      "Open": 298.05,
+      "High": 299,
+      "Low": 297,
+      "Close": 297.75,
+      "Volume": 55410,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T11:15:00+05:30",
+      "Open": 297.9,
+      "High": 299.9,
+      "Low": 297,
+      "Close": 299.5,
+      "Volume": 122606,
+      "PricePercentageChange": 0.58
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T11:20:00+05:30",
+      "Open": 299.5,
+      "High": 299.5,
+      "Low": 297.2,
+      "Close": 297.2,
+      "Volume": 158196,
+      "PricePercentageChange": -0.77
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T11:25:00+05:30",
+      "Open": 297.2,
+      "High": 298.1,
+      "Low": 297.2,
+      "Close": 297.35,
+      "Volume": 29419,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T11:30:00+05:30",
+      "Open": 297.45,
+      "High": 300,
+      "Low": 295.45,
+      "Close": 296.85,
+      "Volume": 110411,
+      "PricePercentageChange": -0.17
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T11:35:00+05:30",
+      "Open": 296.75,
+      "High": 298.75,
+      "Low": 295.8,
+      "Close": 297.6,
+      "Volume": 83753,
+      "PricePercentageChange": 0.25
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T11:40:00+05:30",
+      "Open": 297.6,
+      "High": 298.4,
+      "Low": 297.15,
+      "Close": 298,
+      "Volume": 19469,
+      "PricePercentageChange": 0.13
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T11:45:00+05:30",
+      "Open": 298,
+      "High": 298.85,
+      "Low": 298,
+      "Close": 298.8,
+      "Volume": 23407,
+      "PricePercentageChange": 0.27
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T11:50:00+05:30",
+      "Open": 298.8,
+      "High": 299.4,
+      "Low": 298.5,
+      "Close": 299,
+      "Volume": 42255,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T11:55:00+05:30",
+      "Open": 299,
+      "High": 301.5,
+      "Low": 299,
+      "Close": 301,
+      "Volume": 192157,
+      "PricePercentageChange": 0.66
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T12:00:00+05:30",
+      "Open": 301.35,
+      "High": 302,
+      "Low": 300,
+      "Close": 300.4,
+      "Volume": 94349,
+      "PricePercentageChange": -0.20
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T12:05:00+05:30",
+      "Open": 300.5,
+      "High": 300.5,
+      "Low": 297.2,
+      "Close": 297.5,
+      "Volume": 71917,
+      "PricePercentageChange": -0.97
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T12:10:00+05:30",
+      "Open": 297.5,
+      "High": 299.1,
+      "Low": 297.5,
+      "Close": 298.2,
+      "Volume": 24346,
+      "PricePercentageChange": 0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T12:15:00+05:30",
+      "Open": 298.2,
+      "High": 298.8,
+      "Low": 294.5,
+      "Close": 295,
+      "Volume": 95715,
+      "PricePercentageChange": -1.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T12:20:00+05:30",
+      "Open": 295.4,
+      "High": 295.4,
+      "Low": 294.35,
+      "Close": 295.05,
+      "Volume": 65341,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T12:25:00+05:30",
+      "Open": 295.15,
+      "High": 295.5,
+      "Low": 294.35,
+      "Close": 294.5,
+      "Volume": 23173,
+      "PricePercentageChange": -0.19
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T12:30:00+05:30",
+      "Open": 294.7,
+      "High": 295.45,
+      "Low": 294.5,
+      "Close": 295.1,
+      "Volume": 19898,
+      "PricePercentageChange": 0.20
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T12:35:00+05:30",
+      "Open": 295.1,
+      "High": 296.45,
+      "Low": 294.8,
+      "Close": 296.05,
+      "Volume": 15472,
+      "PricePercentageChange": 0.32
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T12:40:00+05:30",
+      "Open": 296.05,
+      "High": 296.5,
+      "Low": 295.2,
+      "Close": 295.9,
+      "Volume": 9047,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T12:45:00+05:30",
+      "Open": 295.6,
+      "High": 296.05,
+      "Low": 295.1,
+      "Close": 295.2,
+      "Volume": 10069,
+      "PricePercentageChange": -0.24
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T12:50:00+05:30",
+      "Open": 295.1,
+      "High": 295.15,
+      "Low": 294.35,
+      "Close": 294.5,
+      "Volume": 23694,
+      "PricePercentageChange": -0.24
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T12:55:00+05:30",
+      "Open": 294.5,
+      "High": 295.4,
+      "Low": 294.35,
+      "Close": 295.35,
+      "Volume": 22643,
+      "PricePercentageChange": 0.29
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T13:00:00+05:30",
+      "Open": 295.35,
+      "High": 295.4,
+      "Low": 294.7,
+      "Close": 294.75,
+      "Volume": 7967,
+      "PricePercentageChange": -0.20
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T13:05:00+05:30",
+      "Open": 294.75,
+      "High": 295,
+      "Low": 294.55,
+      "Close": 294.65,
+      "Volume": 13139,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T13:10:00+05:30",
+      "Open": 294.65,
+      "High": 295.15,
+      "Low": 294.65,
+      "Close": 294.8,
+      "Volume": 6831,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T13:15:00+05:30",
+      "Open": 294.8,
+      "High": 294.8,
+      "Low": 294.35,
+      "Close": 294.35,
+      "Volume": 9526,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T13:20:00+05:30",
+      "Open": 294.35,
+      "High": 294.7,
+      "Low": 294.35,
+      "Close": 294.35,
+      "Volume": 10570,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T13:25:00+05:30",
+      "Open": 294.35,
+      "High": 294.5,
+      "Low": 292.1,
+      "Close": 292.65,
+      "Volume": 43651,
+      "PricePercentageChange": -0.58
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T13:30:00+05:30",
+      "Open": 292.65,
+      "High": 293.1,
+      "Low": 291.1,
+      "Close": 292.3,
+      "Volume": 36124,
+      "PricePercentageChange": -0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T13:35:00+05:30",
+      "Open": 292,
+      "High": 292.85,
+      "Low": 291.4,
+      "Close": 292.85,
+      "Volume": 14765,
+      "PricePercentageChange": 0.19
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T13:40:00+05:30",
+      "Open": 292.9,
+      "High": 292.9,
+      "Low": 292,
+      "Close": 292,
+      "Volume": 7213,
+      "PricePercentageChange": -0.29
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T13:45:00+05:30",
+      "Open": 292,
+      "High": 292.3,
+      "Low": 291.5,
+      "Close": 292.05,
+      "Volume": 6212,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T13:50:00+05:30",
+      "Open": 292.3,
+      "High": 292.4,
+      "Low": 291.9,
+      "Close": 292,
+      "Volume": 5302,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T13:55:00+05:30",
+      "Open": 292,
+      "High": 292.55,
+      "Low": 292,
+      "Close": 292.25,
+      "Volume": 2847,
+      "PricePercentageChange": 0.09
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T14:00:00+05:30",
+      "Open": 292.25,
+      "High": 292.4,
+      "Low": 292,
+      "Close": 292.05,
+      "Volume": 5650,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T14:05:00+05:30",
+      "Open": 292,
+      "High": 292.2,
+      "Low": 291.35,
+      "Close": 291.75,
+      "Volume": 9115,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T14:10:00+05:30",
+      "Open": 291.55,
+      "High": 291.8,
+      "Low": 291,
+      "Close": 291.7,
+      "Volume": 7359,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T14:15:00+05:30",
+      "Open": 291.7,
+      "High": 291.8,
+      "Low": 291,
+      "Close": 291.1,
+      "Volume": 7265,
+      "PricePercentageChange": -0.21
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T14:20:00+05:30",
+      "Open": 291.1,
+      "High": 292.8,
+      "Low": 291.1,
+      "Close": 292.3,
+      "Volume": 8485,
+      "PricePercentageChange": 0.41
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T14:25:00+05:30",
+      "Open": 292.3,
+      "High": 294.8,
+      "Low": 291.6,
+      "Close": 294.2,
+      "Volume": 24756,
+      "PricePercentageChange": 0.65
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T14:30:00+05:30",
+      "Open": 294.35,
+      "High": 294.75,
+      "Low": 292.6,
+      "Close": 292.75,
+      "Volume": 15177,
+      "PricePercentageChange": -0.50
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T14:35:00+05:30",
+      "Open": 292.75,
+      "High": 292.75,
+      "Low": 292.25,
+      "Close": 292.5,
+      "Volume": 7221,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T14:40:00+05:30",
+      "Open": 292.5,
+      "High": 292.85,
+      "Low": 292.05,
+      "Close": 292.2,
+      "Volume": 5151,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T14:45:00+05:30",
+      "Open": 292.05,
+      "High": 294.05,
+      "Low": 291.75,
+      "Close": 293,
+      "Volume": 20395,
+      "PricePercentageChange": 0.27
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T14:50:00+05:30",
+      "Open": 293.1,
+      "High": 293.1,
+      "Low": 292.55,
+      "Close": 292.55,
+      "Volume": 12552,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T14:55:00+05:30",
+      "Open": 292.55,
+      "High": 292.95,
+      "Low": 292.55,
+      "Close": 292.85,
+      "Volume": 8872,
+      "PricePercentageChange": 0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T15:00:00+05:30",
+      "Open": 292.85,
+      "High": 293,
+      "Low": 292.55,
+      "Close": 292.6,
+      "Volume": 10664,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T15:05:00+05:30",
+      "Open": 292.55,
+      "High": 292.6,
+      "Low": 291.55,
+      "Close": 291.65,
+      "Volume": 14190,
+      "PricePercentageChange": -0.33
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T15:10:00+05:30",
+      "Open": 291.6,
+      "High": 291.65,
+      "Low": 290.6,
+      "Close": 290.6,
+      "Volume": 37129,
+      "PricePercentageChange": -0.36
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T15:15:00+05:30",
+      "Open": 290.55,
+      "High": 292,
+      "Low": 289.7,
+      "Close": 291.65,
+      "Volume": 98333,
+      "PricePercentageChange": 0.36
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T15:20:00+05:30",
+      "Open": 291.65,
+      "High": 292,
+      "Low": 291,
+      "Close": 291.5,
+      "Volume": 34661,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-18T15:25:00+05:30",
+      "Open": 291.7,
+      "High": 292.6,
+      "Low": 291.65,
+      "Close": 292.35,
+      "Volume": 75491,
+      "PricePercentageChange": 0.29
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T09:15:00+05:30",
+      "Open": 304,
+      "High": 308.3,
+      "Low": 301.7,
+      "Close": 307.35,
+      "Volume": 680151,
+      "PricePercentageChange": 4.88
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T09:20:00+05:30",
+      "Open": 307.55,
+      "High": 307.7,
+      "Low": 305.15,
+      "Close": 305.2,
+      "Volume": 192666,
+      "PricePercentageChange": -0.70
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T09:25:00+05:30",
+      "Open": 305.1,
+      "High": 305.2,
+      "Low": 302.2,
+      "Close": 303.9,
+      "Volume": 238160,
+      "PricePercentageChange": -0.43
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T09:30:00+05:30",
+      "Open": 303.8,
+      "High": 307.6,
+      "Low": 303.15,
+      "Close": 307.6,
+      "Volume": 175155,
+      "PricePercentageChange": 1.20
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T09:35:00+05:30",
+      "Open": 307.6,
+      "High": 312.2,
+      "Low": 307.4,
+      "Close": 312,
+      "Volume": 513779,
+      "PricePercentageChange": 1.41
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T09:40:00+05:30",
+      "Open": 312,
+      "High": 316.3,
+      "Low": 311.2,
+      "Close": 315.5,
+      "Volume": 604063,
+      "PricePercentageChange": 1.11
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T09:45:00+05:30",
+      "Open": 315.4,
+      "High": 316.25,
+      "Low": 311.1,
+      "Close": 311.6,
+      "Volume": 313246,
+      "PricePercentageChange": -1.25
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T09:50:00+05:30",
+      "Open": 311.6,
+      "High": 312.4,
+      "Low": 309,
+      "Close": 311.5,
+      "Volume": 175586,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T09:55:00+05:30",
+      "Open": 311.5,
+      "High": 315.9,
+      "Low": 311.15,
+      "Close": 315.2,
+      "Volume": 235947,
+      "PricePercentageChange": 1.17
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T10:00:00+05:30",
+      "Open": 315.15,
+      "High": 315.2,
+      "Low": 310.25,
+      "Close": 310.25,
+      "Volume": 182719,
+      "PricePercentageChange": -1.60
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T10:05:00+05:30",
+      "Open": 310.25,
+      "High": 312,
+      "Low": 309.4,
+      "Close": 309.55,
+      "Volume": 143999,
+      "PricePercentageChange": -0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T10:10:00+05:30",
+      "Open": 309.5,
+      "High": 312.15,
+      "Low": 309.1,
+      "Close": 311.3,
+      "Volume": 128354,
+      "PricePercentageChange": 0.56
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T10:15:00+05:30",
+      "Open": 311.5,
+      "High": 311.8,
+      "Low": 309.6,
+      "Close": 309.6,
+      "Volume": 117516,
+      "PricePercentageChange": -0.55
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T10:20:00+05:30",
+      "Open": 309.6,
+      "High": 310.15,
+      "Low": 309.6,
+      "Close": 309.6,
+      "Volume": 36181,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T10:25:00+05:30",
+      "Open": 309.6,
+      "High": 311.3,
+      "Low": 309.2,
+      "Close": 309.75,
+      "Volume": 74305,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T10:30:00+05:30",
+      "Open": 309.55,
+      "High": 309.9,
+      "Low": 303.8,
+      "Close": 307,
+      "Volume": 296107,
+      "PricePercentageChange": -0.90
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T10:35:00+05:30",
+      "Open": 306.6,
+      "High": 307.5,
+      "Low": 306.1,
+      "Close": 306.75,
+      "Volume": 62532,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T10:40:00+05:30",
+      "Open": 306.75,
+      "High": 306.95,
+      "Low": 306,
+      "Close": 306.5,
+      "Volume": 53951,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T10:45:00+05:30",
+      "Open": 306.5,
+      "High": 307,
+      "Low": 305.4,
+      "Close": 307,
+      "Volume": 51757,
+      "PricePercentageChange": 0.16
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T10:50:00+05:30",
+      "Open": 307.1,
+      "High": 308.55,
+      "Low": 306.65,
+      "Close": 308.45,
+      "Volume": 22714,
+      "PricePercentageChange": 0.47
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T10:55:00+05:30",
+      "Open": 308.45,
+      "High": 309.5,
+      "Low": 307.6,
+      "Close": 308.4,
+      "Volume": 51835,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T11:00:00+05:30",
+      "Open": 308.7,
+      "High": 309.5,
+      "Low": 307.7,
+      "Close": 308.55,
+      "Volume": 44724,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T11:05:00+05:30",
+      "Open": 308.55,
+      "High": 308.8,
+      "Low": 307.6,
+      "Close": 308.55,
+      "Volume": 12442,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T11:10:00+05:30",
+      "Open": 308.55,
+      "High": 308.95,
+      "Low": 307.6,
+      "Close": 307.6,
+      "Volume": 21825,
+      "PricePercentageChange": -0.31
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T11:15:00+05:30",
+      "Open": 307.6,
+      "High": 308,
+      "Low": 307.25,
+      "Close": 307.6,
+      "Volume": 16323,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T11:20:00+05:30",
+      "Open": 307.6,
+      "High": 308.8,
+      "Low": 307.6,
+      "Close": 308.25,
+      "Volume": 10762,
+      "PricePercentageChange": 0.21
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T11:25:00+05:30",
+      "Open": 308.55,
+      "High": 308.9,
+      "Low": 308,
+      "Close": 308.5,
+      "Volume": 22925,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T11:30:00+05:30",
+      "Open": 308.5,
+      "High": 309.5,
+      "Low": 308.5,
+      "Close": 309.35,
+      "Volume": 20415,
+      "PricePercentageChange": 0.27
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T11:35:00+05:30",
+      "Open": 309,
+      "High": 309,
+      "Low": 308.4,
+      "Close": 308.5,
+      "Volume": 8925,
+      "PricePercentageChange": -0.28
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T11:40:00+05:30",
+      "Open": 308.5,
+      "High": 308.8,
+      "Low": 308.2,
+      "Close": 308.2,
+      "Volume": 9828,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T11:45:00+05:30",
+      "Open": 308.65,
+      "High": 308.9,
+      "Low": 307.55,
+      "Close": 307.85,
+      "Volume": 20877,
+      "PricePercentageChange": -0.11
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T11:50:00+05:30",
+      "Open": 307.85,
+      "High": 307.85,
+      "Low": 307.1,
+      "Close": 307.45,
+      "Volume": 12534,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T11:55:00+05:30",
+      "Open": 307.45,
+      "High": 307.45,
+      "Low": 306,
+      "Close": 306.5,
+      "Volume": 27378,
+      "PricePercentageChange": -0.31
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T12:00:00+05:30",
+      "Open": 306.5,
+      "High": 307,
+      "Low": 306.1,
+      "Close": 306.15,
+      "Volume": 8812,
+      "PricePercentageChange": -0.11
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T12:05:00+05:30",
+      "Open": 306.1,
+      "High": 306.4,
+      "Low": 306,
+      "Close": 306.1,
+      "Volume": 9876,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T12:10:00+05:30",
+      "Open": 306.1,
+      "High": 306.75,
+      "Low": 306,
+      "Close": 306.05,
+      "Volume": 14523,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T12:15:00+05:30",
+      "Open": 306.05,
+      "High": 306.4,
+      "Low": 306,
+      "Close": 306,
+      "Volume": 8511,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T12:20:00+05:30",
+      "Open": 306.05,
+      "High": 306.25,
+      "Low": 306,
+      "Close": 306,
+      "Volume": 11820,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T12:25:00+05:30",
+      "Open": 306.05,
+      "High": 306.65,
+      "Low": 306,
+      "Close": 306.4,
+      "Volume": 12078,
+      "PricePercentageChange": 0.13
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T12:30:00+05:30",
+      "Open": 306.4,
+      "High": 306.6,
+      "Low": 306.05,
+      "Close": 306.1,
+      "Volume": 6817,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T12:35:00+05:30",
+      "Open": 306.1,
+      "High": 306.5,
+      "Low": 306,
+      "Close": 306,
+      "Volume": 8241,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T12:40:00+05:30",
+      "Open": 306,
+      "High": 307,
+      "Low": 306,
+      "Close": 306.8,
+      "Volume": 5895,
+      "PricePercentageChange": 0.26
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T12:45:00+05:30",
+      "Open": 306.8,
+      "High": 307,
+      "Low": 306.35,
+      "Close": 306.5,
+      "Volume": 12380,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T12:50:00+05:30",
+      "Open": 306.5,
+      "High": 306.8,
+      "Low": 306.25,
+      "Close": 306.35,
+      "Volume": 6466,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T12:55:00+05:30",
+      "Open": 306.35,
+      "High": 306.75,
+      "Low": 306,
+      "Close": 306,
+      "Volume": 11123,
+      "PricePercentageChange": -0.11
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T13:00:00+05:30",
+      "Open": 306,
+      "High": 306.3,
+      "Low": 306,
+      "Close": 306.15,
+      "Volume": 8703,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T13:05:00+05:30",
+      "Open": 306.15,
+      "High": 306.5,
+      "Low": 306,
+      "Close": 306.05,
+      "Volume": 12834,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T13:10:00+05:30",
+      "Open": 306,
+      "High": 306.05,
+      "Low": 303.8,
+      "Close": 303.95,
+      "Volume": 59699,
+      "PricePercentageChange": -0.69
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T13:15:00+05:30",
+      "Open": 303.8,
+      "High": 304.5,
+      "Low": 303.05,
+      "Close": 304.5,
+      "Volume": 41863,
+      "PricePercentageChange": 0.18
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T13:20:00+05:30",
+      "Open": 304.55,
+      "High": 305.95,
+      "Low": 304.15,
+      "Close": 304.55,
+      "Volume": 25543,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T13:25:00+05:30",
+      "Open": 304.5,
+      "High": 304.65,
+      "Low": 304.1,
+      "Close": 304.4,
+      "Volume": 10721,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T13:30:00+05:30",
+      "Open": 304.65,
+      "High": 305,
+      "Low": 304.45,
+      "Close": 304.5,
+      "Volume": 6831,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T13:35:00+05:30",
+      "Open": 304.5,
+      "High": 305.1,
+      "Low": 303.7,
+      "Close": 304.1,
+      "Volume": 16829,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T13:40:00+05:30",
+      "Open": 304.05,
+      "High": 304.5,
+      "Low": 303.55,
+      "Close": 303.95,
+      "Volume": 11206,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T13:45:00+05:30",
+      "Open": 303.95,
+      "High": 304.7,
+      "Low": 303.6,
+      "Close": 304,
+      "Volume": 9878,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T13:50:00+05:30",
+      "Open": 303.75,
+      "High": 303.95,
+      "Low": 303.5,
+      "Close": 303.5,
+      "Volume": 12333,
+      "PricePercentageChange": -0.16
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T13:55:00+05:30",
+      "Open": 303.8,
+      "High": 303.85,
+      "Low": 303.45,
+      "Close": 303.45,
+      "Volume": 9269,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T14:00:00+05:30",
+      "Open": 303.45,
+      "High": 304.75,
+      "Low": 303.3,
+      "Close": 304.4,
+      "Volume": 26130,
+      "PricePercentageChange": 0.31
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T14:05:00+05:30",
+      "Open": 304.4,
+      "High": 304.6,
+      "Low": 304,
+      "Close": 304.5,
+      "Volume": 4747,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T14:10:00+05:30",
+      "Open": 304.7,
+      "High": 305,
+      "Low": 304.4,
+      "Close": 304.4,
+      "Volume": 8048,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T14:15:00+05:30",
+      "Open": 304.4,
+      "High": 304.85,
+      "Low": 304.2,
+      "Close": 304.85,
+      "Volume": 7131,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T14:20:00+05:30",
+      "Open": 304.85,
+      "High": 306,
+      "Low": 304.2,
+      "Close": 305.9,
+      "Volume": 30216,
+      "PricePercentageChange": 0.34
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T14:25:00+05:30",
+      "Open": 306,
+      "High": 307,
+      "Low": 305.85,
+      "Close": 306.65,
+      "Volume": 35642,
+      "PricePercentageChange": 0.24
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T14:30:00+05:30",
+      "Open": 306.65,
+      "High": 307,
+      "Low": 306,
+      "Close": 306.5,
+      "Volume": 29001,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T14:35:00+05:30",
+      "Open": 306.5,
+      "High": 307.7,
+      "Low": 306.5,
+      "Close": 307.3,
+      "Volume": 83580,
+      "PricePercentageChange": 0.26
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T14:40:00+05:30",
+      "Open": 307.3,
+      "High": 307.45,
+      "Low": 306,
+      "Close": 306.05,
+      "Volume": 21860,
+      "PricePercentageChange": -0.41
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T14:45:00+05:30",
+      "Open": 306.05,
+      "High": 306.3,
+      "Low": 305.4,
+      "Close": 306.3,
+      "Volume": 12836,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T14:50:00+05:30",
+      "Open": 306.2,
+      "High": 306.7,
+      "Low": 305.6,
+      "Close": 305.7,
+      "Volume": 8455,
+      "PricePercentageChange": -0.20
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T14:55:00+05:30",
+      "Open": 305.7,
+      "High": 305.75,
+      "Low": 305.5,
+      "Close": 305.7,
+      "Volume": 11694,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T15:00:00+05:30",
+      "Open": 305.7,
+      "High": 305.7,
+      "Low": 304.6,
+      "Close": 304.6,
+      "Volume": 20765,
+      "PricePercentageChange": -0.36
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T15:05:00+05:30",
+      "Open": 305.05,
+      "High": 306,
+      "Low": 305,
+      "Close": 305.05,
+      "Volume": 23138,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T15:10:00+05:30",
+      "Open": 305.05,
+      "High": 306.4,
+      "Low": 304.6,
+      "Close": 305.65,
+      "Volume": 69468,
+      "PricePercentageChange": 0.20
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T15:15:00+05:30",
+      "Open": 305.65,
+      "High": 306.9,
+      "Low": 305.65,
+      "Close": 306.1,
+      "Volume": 60238,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T15:20:00+05:30",
+      "Open": 306.25,
+      "High": 307.8,
+      "Low": 305.3,
+      "Close": 307.35,
+      "Volume": 95262,
+      "PricePercentageChange": 0.41
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-19T15:25:00+05:30",
+      "Open": 307.4,
+      "High": 308.95,
+      "Low": 307.1,
+      "Close": 307.2,
+      "Volume": 113275,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T09:15:00+05:30",
+      "Open": 305.85,
+      "High": 306,
+      "Low": 303.6,
+      "Close": 303.6,
+      "Volume": 78726,
+      "PricePercentageChange": -1.19
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T09:20:00+05:30",
+      "Open": 303.4,
+      "High": 303.4,
+      "Low": 301.05,
+      "Close": 301.6,
+      "Volume": 77384,
+      "PricePercentageChange": -0.66
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T09:25:00+05:30",
+      "Open": 301.85,
+      "High": 303,
+      "Low": 301.65,
+      "Close": 301.65,
+      "Volume": 49062,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T09:30:00+05:30",
+      "Open": 301.65,
+      "High": 301.85,
+      "Low": 298.7,
+      "Close": 299.15,
+      "Volume": 104430,
+      "PricePercentageChange": -0.84
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T09:35:00+05:30",
+      "Open": 299.4,
+      "High": 301.95,
+      "Low": 299,
+      "Close": 301.5,
+      "Volume": 38009,
+      "PricePercentageChange": 0.78
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T09:40:00+05:30",
+      "Open": 301.5,
+      "High": 301.75,
+      "Low": 299.35,
+      "Close": 301.65,
+      "Volume": 23977,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T09:45:00+05:30",
+      "Open": 301.65,
+      "High": 301.65,
+      "Low": 300.55,
+      "Close": 301.4,
+      "Volume": 11335,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T09:50:00+05:30",
+      "Open": 301.25,
+      "High": 301.95,
+      "Low": 300.55,
+      "Close": 301.1,
+      "Volume": 22407,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T09:55:00+05:30",
+      "Open": 300.8,
+      "High": 300.9,
+      "Low": 298,
+      "Close": 299.5,
+      "Volume": 84943,
+      "PricePercentageChange": -0.53
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T10:00:00+05:30",
+      "Open": 299.3,
+      "High": 300.15,
+      "Low": 299.05,
+      "Close": 299.4,
+      "Volume": 15011,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T10:05:00+05:30",
+      "Open": 299.4,
+      "High": 299.75,
+      "Low": 299.05,
+      "Close": 299.5,
+      "Volume": 9402,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T10:10:00+05:30",
+      "Open": 299.65,
+      "High": 300.45,
+      "Low": 299.2,
+      "Close": 299.95,
+      "Volume": 15752,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T10:15:00+05:30",
+      "Open": 299.95,
+      "High": 300.7,
+      "Low": 299.95,
+      "Close": 300.45,
+      "Volume": 8461,
+      "PricePercentageChange": 0.17
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T10:20:00+05:30",
+      "Open": 300.45,
+      "High": 300.7,
+      "Low": 299.6,
+      "Close": 299.6,
+      "Volume": 18135,
+      "PricePercentageChange": -0.28
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T10:25:00+05:30",
+      "Open": 299.6,
+      "High": 299.9,
+      "Low": 299.5,
+      "Close": 299.85,
+      "Volume": 9219,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T10:30:00+05:30",
+      "Open": 299.85,
+      "High": 299.85,
+      "Low": 299,
+      "Close": 299,
+      "Volume": 5083,
+      "PricePercentageChange": -0.28
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T10:35:00+05:30",
+      "Open": 299,
+      "High": 299.85,
+      "Low": 299,
+      "Close": 299.3,
+      "Volume": 4895,
+      "PricePercentageChange": 0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T10:40:00+05:30",
+      "Open": 299.3,
+      "High": 299.6,
+      "Low": 299.3,
+      "Close": 299.45,
+      "Volume": 2132,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T10:45:00+05:30",
+      "Open": 299.45,
+      "High": 299.75,
+      "Low": 299.1,
+      "Close": 299.1,
+      "Volume": 5185,
+      "PricePercentageChange": -0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T10:50:00+05:30",
+      "Open": 299.1,
+      "High": 300.95,
+      "Low": 299.1,
+      "Close": 300.95,
+      "Volume": 19618,
+      "PricePercentageChange": 0.61
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T10:55:00+05:30",
+      "Open": 300.85,
+      "High": 301.1,
+      "Low": 299.7,
+      "Close": 300.2,
+      "Volume": 18882,
+      "PricePercentageChange": -0.25
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T11:00:00+05:30",
+      "Open": 300.15,
+      "High": 300.75,
+      "Low": 300,
+      "Close": 300.75,
+      "Volume": 7741,
+      "PricePercentageChange": 0.18
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T11:05:00+05:30",
+      "Open": 300.75,
+      "High": 300.9,
+      "Low": 299.75,
+      "Close": 299.75,
+      "Volume": 8231,
+      "PricePercentageChange": -0.33
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T11:10:00+05:30",
+      "Open": 299.55,
+      "High": 300,
+      "Low": 299.5,
+      "Close": 299.5,
+      "Volume": 5000,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T11:15:00+05:30",
+      "Open": 299.5,
+      "High": 299.75,
+      "Low": 297.1,
+      "Close": 298.3,
+      "Volume": 40613,
+      "PricePercentageChange": -0.40
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T11:20:00+05:30",
+      "Open": 298.1,
+      "High": 299.4,
+      "Low": 297.75,
+      "Close": 298.5,
+      "Volume": 15518,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T11:25:00+05:30",
+      "Open": 298.5,
+      "High": 298.95,
+      "Low": 298.35,
+      "Close": 298.55,
+      "Volume": 4776,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T11:30:00+05:30",
+      "Open": 298.55,
+      "High": 298.85,
+      "Low": 298.3,
+      "Close": 298.5,
+      "Volume": 2394,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T11:35:00+05:30",
+      "Open": 298.45,
+      "High": 298.45,
+      "Low": 296,
+      "Close": 296.9,
+      "Volume": 38076,
+      "PricePercentageChange": -0.54
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T11:40:00+05:30",
+      "Open": 296.95,
+      "High": 297.7,
+      "Low": 296.6,
+      "Close": 297.1,
+      "Volume": 9215,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T11:45:00+05:30",
+      "Open": 297.1,
+      "High": 298.2,
+      "Low": 296.8,
+      "Close": 298.1,
+      "Volume": 34955,
+      "PricePercentageChange": 0.34
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T11:50:00+05:30",
+      "Open": 298.1,
+      "High": 298.85,
+      "Low": 297.55,
+      "Close": 298.8,
+      "Volume": 18310,
+      "PricePercentageChange": 0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T11:55:00+05:30",
+      "Open": 298.85,
+      "High": 299.9,
+      "Low": 298.85,
+      "Close": 299.5,
+      "Volume": 16589,
+      "PricePercentageChange": 0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T12:00:00+05:30",
+      "Open": 299.6,
+      "High": 299.65,
+      "Low": 298.65,
+      "Close": 298.75,
+      "Volume": 8435,
+      "PricePercentageChange": -0.25
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T12:05:00+05:30",
+      "Open": 298.7,
+      "High": 299.65,
+      "Low": 298.7,
+      "Close": 299.4,
+      "Volume": 12410,
+      "PricePercentageChange": 0.22
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T12:10:00+05:30",
+      "Open": 299.4,
+      "High": 299.45,
+      "Low": 298.7,
+      "Close": 299,
+      "Volume": 2059,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T12:15:00+05:30",
+      "Open": 298.9,
+      "High": 299,
+      "Low": 298.5,
+      "Close": 298.8,
+      "Volume": 12093,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T12:20:00+05:30",
+      "Open": 298.8,
+      "High": 298.9,
+      "Low": 298.7,
+      "Close": 298.7,
+      "Volume": 2203,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T12:25:00+05:30",
+      "Open": 298.7,
+      "High": 299.15,
+      "Low": 298.7,
+      "Close": 298.7,
+      "Volume": 4910,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T12:30:00+05:30",
+      "Open": 298.7,
+      "High": 298.85,
+      "Low": 298.05,
+      "Close": 298.4,
+      "Volume": 3766,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T12:35:00+05:30",
+      "Open": 298.4,
+      "High": 298.75,
+      "Low": 298.05,
+      "Close": 298.65,
+      "Volume": 2833,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T12:40:00+05:30",
+      "Open": 298.65,
+      "High": 298.95,
+      "Low": 298.3,
+      "Close": 298.5,
+      "Volume": 1887,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T12:45:00+05:30",
+      "Open": 298.5,
+      "High": 298.95,
+      "Low": 298.5,
+      "Close": 298.75,
+      "Volume": 2512,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T12:50:00+05:30",
+      "Open": 298.75,
+      "High": 299,
+      "Low": 298.5,
+      "Close": 298.75,
+      "Volume": 1894,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T12:55:00+05:30",
+      "Open": 298.75,
+      "High": 298.75,
+      "Low": 298.5,
+      "Close": 298.5,
+      "Volume": 1985,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T13:00:00+05:30",
+      "Open": 298.5,
+      "High": 298.7,
+      "Low": 298.2,
+      "Close": 298.7,
+      "Volume": 3384,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T13:05:00+05:30",
+      "Open": 298.7,
+      "High": 298.85,
+      "Low": 298.5,
+      "Close": 298.5,
+      "Volume": 1248,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T13:10:00+05:30",
+      "Open": 298.5,
+      "High": 298.5,
+      "Low": 298.05,
+      "Close": 298.15,
+      "Volume": 2265,
+      "PricePercentageChange": -0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T13:15:00+05:30",
+      "Open": 298.45,
+      "High": 298.7,
+      "Low": 298.15,
+      "Close": 298.65,
+      "Volume": 1856,
+      "PricePercentageChange": 0.17
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T13:20:00+05:30",
+      "Open": 298.65,
+      "High": 298.65,
+      "Low": 297.5,
+      "Close": 297.5,
+      "Volume": 5849,
+      "PricePercentageChange": -0.39
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T13:25:00+05:30",
+      "Open": 297.3,
+      "High": 298,
+      "Low": 297.2,
+      "Close": 297.5,
+      "Volume": 6420,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T13:30:00+05:30",
+      "Open": 297.65,
+      "High": 297.95,
+      "Low": 297.3,
+      "Close": 297.6,
+      "Volume": 4171,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T13:35:00+05:30",
+      "Open": 297.6,
+      "High": 297.9,
+      "Low": 297.4,
+      "Close": 297.8,
+      "Volume": 683,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T13:40:00+05:30",
+      "Open": 297.8,
+      "High": 297.9,
+      "Low": 297.3,
+      "Close": 297.8,
+      "Volume": 1992,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T13:45:00+05:30",
+      "Open": 297.8,
+      "High": 297.9,
+      "Low": 297.45,
+      "Close": 297.45,
+      "Volume": 1273,
+      "PricePercentageChange": -0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T13:50:00+05:30",
+      "Open": 297.75,
+      "High": 297.95,
+      "Low": 297.05,
+      "Close": 297.55,
+      "Volume": 8935,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T13:55:00+05:30",
+      "Open": 297.55,
+      "High": 298.9,
+      "Low": 297.1,
+      "Close": 298.55,
+      "Volume": 19769,
+      "PricePercentageChange": 0.33
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T14:00:00+05:30",
+      "Open": 298.55,
+      "High": 298.85,
+      "Low": 298.5,
+      "Close": 298.6,
+      "Volume": 4342,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T14:05:00+05:30",
+      "Open": 298.6,
+      "High": 300,
+      "Low": 298.5,
+      "Close": 299.6,
+      "Volume": 49366,
+      "PricePercentageChange": 0.33
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T14:10:00+05:30",
+      "Open": 299.6,
+      "High": 299.6,
+      "Low": 299.1,
+      "Close": 299.35,
+      "Volume": 8330,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T14:15:00+05:30",
+      "Open": 299.35,
+      "High": 299.35,
+      "Low": 298,
+      "Close": 298.2,
+      "Volume": 5965,
+      "PricePercentageChange": -0.39
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T14:20:00+05:30",
+      "Open": 298.2,
+      "High": 298.4,
+      "Low": 297.5,
+      "Close": 297.5,
+      "Volume": 6772,
+      "PricePercentageChange": -0.24
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T14:25:00+05:30",
+      "Open": 297.5,
+      "High": 297.75,
+      "Low": 297.5,
+      "Close": 297.5,
+      "Volume": 2394,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T14:30:00+05:30",
+      "Open": 297.5,
+      "High": 297.75,
+      "Low": 297.15,
+      "Close": 297.35,
+      "Volume": 10079,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T14:35:00+05:30",
+      "Open": 297.15,
+      "High": 298.05,
+      "Low": 297.15,
+      "Close": 297.65,
+      "Volume": 7327,
+      "PricePercentageChange": 0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T14:40:00+05:30",
+      "Open": 297.65,
+      "High": 297.85,
+      "Low": 297.55,
+      "Close": 297.6,
+      "Volume": 3005,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T14:45:00+05:30",
+      "Open": 297.85,
+      "High": 297.9,
+      "Low": 297.4,
+      "Close": 297.4,
+      "Volume": 5956,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T14:50:00+05:30",
+      "Open": 297.4,
+      "High": 297.5,
+      "Low": 297,
+      "Close": 297,
+      "Volume": 9799,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T14:55:00+05:30",
+      "Open": 297,
+      "High": 297.25,
+      "Low": 297,
+      "Close": 297.05,
+      "Volume": 10815,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T15:00:00+05:30",
+      "Open": 297.05,
+      "High": 297.45,
+      "Low": 297,
+      "Close": 297,
+      "Volume": 10201,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T15:05:00+05:30",
+      "Open": 297,
+      "High": 298.35,
+      "Low": 295.2,
+      "Close": 298.35,
+      "Volume": 83621,
+      "PricePercentageChange": 0.45
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T15:10:00+05:30",
+      "Open": 298.35,
+      "High": 299.2,
+      "Low": 297,
+      "Close": 297.2,
+      "Volume": 13436,
+      "PricePercentageChange": -0.39
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T15:15:00+05:30",
+      "Open": 297.05,
+      "High": 297.1,
+      "Low": 296.1,
+      "Close": 296.9,
+      "Volume": 22707,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T15:20:00+05:30",
+      "Open": 296.7,
+      "High": 297.1,
+      "Low": 296.2,
+      "Close": 296.5,
+      "Volume": 22605,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-20T15:25:00+05:30",
+      "Open": 296.5,
+      "High": 296.9,
+      "Low": 296,
+      "Close": 296.05,
+      "Volume": 32154,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T09:15:00+05:30",
+      "Open": 298.95,
+      "High": 301.7,
+      "Low": 298,
+      "Close": 301.2,
+      "Volume": 64621,
+      "PricePercentageChange": 1.71
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T09:20:00+05:30",
+      "Open": 300.9,
+      "High": 300.9,
+      "Low": 300,
+      "Close": 300.8,
+      "Volume": 25584,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T09:25:00+05:30",
+      "Open": 300.75,
+      "High": 301.5,
+      "Low": 298.6,
+      "Close": 300.75,
+      "Volume": 35701,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T09:30:00+05:30",
+      "Open": 300.5,
+      "High": 301,
+      "Low": 298.65,
+      "Close": 300.5,
+      "Volume": 34107,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T09:35:00+05:30",
+      "Open": 300.5,
+      "High": 307.8,
+      "Low": 300.5,
+      "Close": 307.4,
+      "Volume": 191343,
+      "PricePercentageChange": 2.24
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T09:40:00+05:30",
+      "Open": 307.4,
+      "High": 309.7,
+      "Low": 306.75,
+      "Close": 307,
+      "Volume": 117571,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T09:45:00+05:30",
+      "Open": 306.8,
+      "High": 308.5,
+      "Low": 305.9,
+      "Close": 307,
+      "Volume": 38890,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T09:50:00+05:30",
+      "Open": 307,
+      "High": 307,
+      "Low": 305.55,
+      "Close": 306.75,
+      "Volume": 13539,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T09:55:00+05:30",
+      "Open": 306.5,
+      "High": 307,
+      "Low": 305.55,
+      "Close": 305.75,
+      "Volume": 17405,
+      "PricePercentageChange": -0.33
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T10:00:00+05:30",
+      "Open": 305.75,
+      "High": 307.3,
+      "Low": 305.55,
+      "Close": 305.85,
+      "Volume": 26298,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T10:05:00+05:30",
+      "Open": 306.2,
+      "High": 307.9,
+      "Low": 305.6,
+      "Close": 306.2,
+      "Volume": 14793,
+      "PricePercentageChange": 0.11
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T10:10:00+05:30",
+      "Open": 306.2,
+      "High": 306.7,
+      "Low": 305.6,
+      "Close": 305.95,
+      "Volume": 14065,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T10:15:00+05:30",
+      "Open": 305.95,
+      "High": 306,
+      "Low": 305.55,
+      "Close": 305.8,
+      "Volume": 12975,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T10:20:00+05:30",
+      "Open": 305.8,
+      "High": 306.95,
+      "Low": 305.8,
+      "Close": 306.1,
+      "Volume": 8499,
+      "PricePercentageChange": 0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T10:25:00+05:30",
+      "Open": 306.1,
+      "High": 306.55,
+      "Low": 305.55,
+      "Close": 305.55,
+      "Volume": 7399,
+      "PricePercentageChange": -0.18
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T10:30:00+05:30",
+      "Open": 305.55,
+      "High": 308,
+      "Low": 305.55,
+      "Close": 307.35,
+      "Volume": 32589,
+      "PricePercentageChange": 0.59
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T10:35:00+05:30",
+      "Open": 307.35,
+      "High": 308.6,
+      "Low": 306.25,
+      "Close": 307.65,
+      "Volume": 41651,
+      "PricePercentageChange": 0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T10:40:00+05:30",
+      "Open": 307.65,
+      "High": 307.95,
+      "Low": 306.25,
+      "Close": 306.55,
+      "Volume": 14452,
+      "PricePercentageChange": -0.36
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T10:45:00+05:30",
+      "Open": 306.55,
+      "High": 307.15,
+      "Low": 305.55,
+      "Close": 306.9,
+      "Volume": 16576,
+      "PricePercentageChange": 0.11
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T10:50:00+05:30",
+      "Open": 307.2,
+      "High": 307.5,
+      "Low": 305.95,
+      "Close": 306.65,
+      "Volume": 11809,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T10:55:00+05:30",
+      "Open": 306.65,
+      "High": 307.1,
+      "Low": 306.5,
+      "Close": 306.85,
+      "Volume": 3022,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T11:00:00+05:30",
+      "Open": 306.5,
+      "High": 306.55,
+      "Low": 305.55,
+      "Close": 305.6,
+      "Volume": 8321,
+      "PricePercentageChange": -0.41
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T11:05:00+05:30",
+      "Open": 305.6,
+      "High": 306.9,
+      "Low": 305.55,
+      "Close": 306.65,
+      "Volume": 15473,
+      "PricePercentageChange": 0.34
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T11:10:00+05:30",
+      "Open": 306.85,
+      "High": 307,
+      "Low": 305.7,
+      "Close": 306.95,
+      "Volume": 18528,
+      "PricePercentageChange": 0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T11:15:00+05:30",
+      "Open": 307.25,
+      "High": 308.15,
+      "Low": 307.1,
+      "Close": 307.15,
+      "Volume": 31361,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T11:20:00+05:30",
+      "Open": 307.15,
+      "High": 307.75,
+      "Low": 307.1,
+      "Close": 307.3,
+      "Volume": 7383,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T11:25:00+05:30",
+      "Open": 307.3,
+      "High": 307.95,
+      "Low": 307.1,
+      "Close": 307.4,
+      "Volume": 9571,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T11:30:00+05:30",
+      "Open": 307.4,
+      "High": 307.4,
+      "Low": 306.35,
+      "Close": 306.35,
+      "Volume": 18778,
+      "PricePercentageChange": -0.34
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T11:35:00+05:30",
+      "Open": 306.35,
+      "High": 306.5,
+      "Low": 306,
+      "Close": 306.1,
+      "Volume": 12052,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T11:40:00+05:30",
+      "Open": 306.05,
+      "High": 306.3,
+      "Low": 306.05,
+      "Close": 306.05,
+      "Volume": 1961,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T11:45:00+05:30",
+      "Open": 306.25,
+      "High": 306.45,
+      "Low": 306,
+      "Close": 306.2,
+      "Volume": 3918,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T11:50:00+05:30",
+      "Open": 306.2,
+      "High": 306.2,
+      "Low": 305.55,
+      "Close": 305.55,
+      "Volume": 11446,
+      "PricePercentageChange": -0.21
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T11:55:00+05:30",
+      "Open": 305.55,
+      "High": 305.8,
+      "Low": 305.05,
+      "Close": 305.25,
+      "Volume": 20674,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T12:00:00+05:30",
+      "Open": 305.25,
+      "High": 305.45,
+      "Low": 305,
+      "Close": 305,
+      "Volume": 6514,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T12:05:00+05:30",
+      "Open": 305,
+      "High": 305.05,
+      "Low": 304.05,
+      "Close": 304.1,
+      "Volume": 17901,
+      "PricePercentageChange": -0.30
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T12:10:00+05:30",
+      "Open": 303.55,
+      "High": 304.3,
+      "Low": 303.55,
+      "Close": 303.85,
+      "Volume": 20627,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T12:15:00+05:30",
+      "Open": 303.85,
+      "High": 304,
+      "Low": 303.55,
+      "Close": 303.55,
+      "Volume": 6927,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T12:20:00+05:30",
+      "Open": 303.55,
+      "High": 303.75,
+      "Low": 303.55,
+      "Close": 303.75,
+      "Volume": 3411,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T12:25:00+05:30",
+      "Open": 303.75,
+      "High": 303.75,
+      "Low": 303.55,
+      "Close": 303.55,
+      "Volume": 9854,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T12:30:00+05:30",
+      "Open": 303.55,
+      "High": 303.85,
+      "Low": 303.55,
+      "Close": 303.55,
+      "Volume": 1837,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T12:35:00+05:30",
+      "Open": 303.55,
+      "High": 303.95,
+      "Low": 303.55,
+      "Close": 303.55,
+      "Volume": 5754,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T12:40:00+05:30",
+      "Open": 303.55,
+      "High": 303.65,
+      "Low": 303.05,
+      "Close": 303.05,
+      "Volume": 6224,
+      "PricePercentageChange": -0.16
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T12:45:00+05:30",
+      "Open": 303.05,
+      "High": 303.9,
+      "Low": 303.05,
+      "Close": 303.35,
+      "Volume": 4317,
+      "PricePercentageChange": 0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T12:50:00+05:30",
+      "Open": 303.35,
+      "High": 303.55,
+      "Low": 303.1,
+      "Close": 303.1,
+      "Volume": 844,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T12:55:00+05:30",
+      "Open": 303.1,
+      "High": 303.55,
+      "Low": 303.1,
+      "Close": 303.15,
+      "Volume": 1590,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T13:00:00+05:30",
+      "Open": 303.15,
+      "High": 303.95,
+      "Low": 303.15,
+      "Close": 303.5,
+      "Volume": 1838,
+      "PricePercentageChange": 0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T13:05:00+05:30",
+      "Open": 303.5,
+      "High": 303.75,
+      "Low": 303.3,
+      "Close": 303.75,
+      "Volume": 1028,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T13:10:00+05:30",
+      "Open": 303.75,
+      "High": 304.6,
+      "Low": 303.6,
+      "Close": 303.6,
+      "Volume": 3847,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T13:15:00+05:30",
+      "Open": 303.6,
+      "High": 304.2,
+      "Low": 303.1,
+      "Close": 303.1,
+      "Volume": 3304,
+      "PricePercentageChange": -0.16
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T13:20:00+05:30",
+      "Open": 303.1,
+      "High": 303.7,
+      "Low": 303.05,
+      "Close": 303.15,
+      "Volume": 7268,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T13:25:00+05:30",
+      "Open": 303.1,
+      "High": 303.4,
+      "Low": 302.75,
+      "Close": 302.9,
+      "Volume": 6637,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T13:30:00+05:30",
+      "Open": 302.9,
+      "High": 302.9,
+      "Low": 302.05,
+      "Close": 302.3,
+      "Volume": 10129,
+      "PricePercentageChange": -0.20
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T13:35:00+05:30",
+      "Open": 302.3,
+      "High": 302.45,
+      "Low": 302.05,
+      "Close": 302.1,
+      "Volume": 1481,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T13:40:00+05:30",
+      "Open": 302.5,
+      "High": 302.55,
+      "Low": 302.05,
+      "Close": 302.1,
+      "Volume": 7938,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T13:45:00+05:30",
+      "Open": 302.1,
+      "High": 302.8,
+      "Low": 302.05,
+      "Close": 302.05,
+      "Volume": 6048,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T13:50:00+05:30",
+      "Open": 302.2,
+      "High": 302.6,
+      "Low": 302.2,
+      "Close": 302.35,
+      "Volume": 1515,
+      "PricePercentageChange": 0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T13:55:00+05:30",
+      "Open": 302.35,
+      "High": 302.8,
+      "Low": 302.3,
+      "Close": 302.35,
+      "Volume": 77980,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T14:00:00+05:30",
+      "Open": 302.35,
+      "High": 302.35,
+      "Low": 301.55,
+      "Close": 301.55,
+      "Volume": 5934,
+      "PricePercentageChange": -0.27
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T14:05:00+05:30",
+      "Open": 301.55,
+      "High": 302.3,
+      "Low": 301.55,
+      "Close": 302.3,
+      "Volume": 5705,
+      "PricePercentageChange": 0.25
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T14:10:00+05:30",
+      "Open": 302.3,
+      "High": 303,
+      "Low": 302.2,
+      "Close": 302.9,
+      "Volume": 2436,
+      "PricePercentageChange": 0.20
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T14:15:00+05:30",
+      "Open": 302.8,
+      "High": 303,
+      "Low": 302.35,
+      "Close": 302.65,
+      "Volume": 4073,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T14:20:00+05:30",
+      "Open": 302.65,
+      "High": 304,
+      "Low": 302.55,
+      "Close": 303.55,
+      "Volume": 5809,
+      "PricePercentageChange": 0.30
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T14:25:00+05:30",
+      "Open": 303.2,
+      "High": 303.85,
+      "Low": 302.8,
+      "Close": 303.05,
+      "Volume": 5135,
+      "PricePercentageChange": -0.16
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T14:30:00+05:30",
+      "Open": 303.05,
+      "High": 303.3,
+      "Low": 302.55,
+      "Close": 303.05,
+      "Volume": 5503,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T14:35:00+05:30",
+      "Open": 303.35,
+      "High": 303.95,
+      "Low": 303.15,
+      "Close": 303.7,
+      "Volume": 5569,
+      "PricePercentageChange": 0.21
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T14:40:00+05:30",
+      "Open": 303.35,
+      "High": 303.65,
+      "Low": 303,
+      "Close": 303.05,
+      "Volume": 2382,
+      "PricePercentageChange": -0.21
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T14:45:00+05:30",
+      "Open": 303.15,
+      "High": 303.25,
+      "Low": 302.75,
+      "Close": 303,
+      "Volume": 4711,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T14:50:00+05:30",
+      "Open": 303.2,
+      "High": 303.5,
+      "Low": 303.05,
+      "Close": 303.05,
+      "Volume": 4458,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T14:55:00+05:30",
+      "Open": 303.05,
+      "High": 303.7,
+      "Low": 302.8,
+      "Close": 303,
+      "Volume": 4117,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T15:00:00+05:30",
+      "Open": 303,
+      "High": 303.4,
+      "Low": 302.6,
+      "Close": 303.15,
+      "Volume": 7279,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T15:05:00+05:30",
+      "Open": 303.15,
+      "High": 305,
+      "Low": 303,
+      "Close": 305,
+      "Volume": 32885,
+      "PricePercentageChange": 0.61
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T15:10:00+05:30",
+      "Open": 305.25,
+      "High": 305.9,
+      "Low": 304.35,
+      "Close": 304.75,
+      "Volume": 23692,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T15:15:00+05:30",
+      "Open": 304.75,
+      "High": 304.75,
+      "Low": 303.15,
+      "Close": 303.35,
+      "Volume": 12384,
+      "PricePercentageChange": -0.46
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T15:20:00+05:30",
+      "Open": 303.35,
+      "High": 303.9,
+      "Low": 303,
+      "Close": 303.05,
+      "Volume": 15447,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-21T15:25:00+05:30",
+      "Open": 303.05,
+      "High": 303.35,
+      "Low": 303,
+      "Close": 303,
+      "Volume": 24279,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T09:15:00+05:30",
+      "Open": 306.2,
+      "High": 315.85,
+      "Low": 306.2,
+      "Close": 313,
+      "Volume": 324300,
+      "PricePercentageChange": 3.19
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T09:20:00+05:30",
+      "Open": 312.85,
+      "High": 317.8,
+      "Low": 312.85,
+      "Close": 315.1,
+      "Volume": 344359,
+      "PricePercentageChange": 0.67
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T09:25:00+05:30",
+      "Open": 315.1,
+      "High": 323.3,
+      "Low": 314.8,
+      "Close": 322.65,
+      "Volume": 571260,
+      "PricePercentageChange": 2.34
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T09:30:00+05:30",
+      "Open": 322.4,
+      "High": 322.8,
+      "Low": 317.2,
+      "Close": 317.55,
+      "Volume": 310264,
+      "PricePercentageChange": -1.61
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T09:35:00+05:30",
+      "Open": 317.95,
+      "High": 318.5,
+      "Low": 313,
+      "Close": 314.8,
+      "Volume": 317914,
+      "PricePercentageChange": -0.87
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T09:40:00+05:30",
+      "Open": 314.1,
+      "High": 318.65,
+      "Low": 314.05,
+      "Close": 318.65,
+      "Volume": 114862,
+      "PricePercentageChange": 1.21
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T09:45:00+05:30",
+      "Open": 318.15,
+      "High": 320.8,
+      "Low": 317.1,
+      "Close": 317.15,
+      "Volume": 178638,
+      "PricePercentageChange": -0.47
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T09:50:00+05:30",
+      "Open": 317.15,
+      "High": 317.75,
+      "Low": 315.85,
+      "Close": 316.75,
+      "Volume": 67342,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T09:55:00+05:30",
+      "Open": 316.75,
+      "High": 318.4,
+      "Low": 315.15,
+      "Close": 318.4,
+      "Volume": 95605,
+      "PricePercentageChange": 0.52
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T10:00:00+05:30",
+      "Open": 318.4,
+      "High": 319.3,
+      "Low": 316.05,
+      "Close": 316.3,
+      "Volume": 62168,
+      "PricePercentageChange": -0.66
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T10:05:00+05:30",
+      "Open": 316.35,
+      "High": 316.35,
+      "Low": 312,
+      "Close": 312.75,
+      "Volume": 159683,
+      "PricePercentageChange": -1.14
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T10:10:00+05:30",
+      "Open": 312.65,
+      "High": 313.5,
+      "Low": 311.5,
+      "Close": 313.25,
+      "Volume": 70920,
+      "PricePercentageChange": 0.16
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T10:15:00+05:30",
+      "Open": 313.15,
+      "High": 313.6,
+      "Low": 312.5,
+      "Close": 313.25,
+      "Volume": 22311,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T10:20:00+05:30",
+      "Open": 313.25,
+      "High": 314.6,
+      "Low": 313.25,
+      "Close": 313.5,
+      "Volume": 28820,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T10:25:00+05:30",
+      "Open": 313.5,
+      "High": 313.8,
+      "Low": 312.3,
+      "Close": 312.6,
+      "Volume": 22372,
+      "PricePercentageChange": -0.29
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T10:30:00+05:30",
+      "Open": 312.65,
+      "High": 313.95,
+      "Low": 312.65,
+      "Close": 313.65,
+      "Volume": 17387,
+      "PricePercentageChange": 0.33
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T10:35:00+05:30",
+      "Open": 313.65,
+      "High": 313.75,
+      "Low": 312.05,
+      "Close": 312.25,
+      "Volume": 19370,
+      "PricePercentageChange": -0.45
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T10:40:00+05:30",
+      "Open": 312.25,
+      "High": 312.25,
+      "Low": 310.15,
+      "Close": 310.7,
+      "Volume": 56622,
+      "PricePercentageChange": -0.50
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T10:45:00+05:30",
+      "Open": 310.7,
+      "High": 311.3,
+      "Low": 305.55,
+      "Close": 308.35,
+      "Volume": 171679,
+      "PricePercentageChange": -0.76
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T10:50:00+05:30",
+      "Open": 308.35,
+      "High": 310.5,
+      "Low": 308,
+      "Close": 309.2,
+      "Volume": 110819,
+      "PricePercentageChange": 0.27
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T10:55:00+05:30",
+      "Open": 309.2,
+      "High": 310.8,
+      "Low": 309.2,
+      "Close": 309.75,
+      "Volume": 27196,
+      "PricePercentageChange": 0.18
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T11:00:00+05:30",
+      "Open": 309.75,
+      "High": 310.6,
+      "Low": 309.75,
+      "Close": 309.8,
+      "Volume": 15668,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T11:05:00+05:30",
+      "Open": 309.8,
+      "High": 310.5,
+      "Low": 309.55,
+      "Close": 309.9,
+      "Volume": 13466,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T11:10:00+05:30",
+      "Open": 310.25,
+      "High": 312.5,
+      "Low": 309.9,
+      "Close": 312.45,
+      "Volume": 31827,
+      "PricePercentageChange": 0.82
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T11:15:00+05:30",
+      "Open": 312.45,
+      "High": 314.4,
+      "Low": 312,
+      "Close": 314,
+      "Volume": 57457,
+      "PricePercentageChange": 0.49
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T11:20:00+05:30",
+      "Open": 313.55,
+      "High": 314.7,
+      "Low": 313.55,
+      "Close": 314.6,
+      "Volume": 26428,
+      "PricePercentageChange": 0.19
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T11:25:00+05:30",
+      "Open": 314.6,
+      "High": 317.5,
+      "Low": 314,
+      "Close": 316.4,
+      "Volume": 96006,
+      "PricePercentageChange": 0.57
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T11:30:00+05:30",
+      "Open": 316.4,
+      "High": 316.4,
+      "Low": 313.6,
+      "Close": 314.05,
+      "Volume": 43742,
+      "PricePercentageChange": -0.75
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T11:35:00+05:30",
+      "Open": 314.1,
+      "High": 314.5,
+      "Low": 314,
+      "Close": 314.25,
+      "Volume": 10481,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T11:40:00+05:30",
+      "Open": 314.25,
+      "High": 317,
+      "Low": 314,
+      "Close": 316.7,
+      "Volume": 44530,
+      "PricePercentageChange": 0.77
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T11:45:00+05:30",
+      "Open": 317,
+      "High": 317,
+      "Low": 315.4,
+      "Close": 315.45,
+      "Volume": 13392,
+      "PricePercentageChange": -0.40
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T11:50:00+05:30",
+      "Open": 315.7,
+      "High": 315.8,
+      "Low": 315.05,
+      "Close": 315.35,
+      "Volume": 7399,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T11:55:00+05:30",
+      "Open": 315.7,
+      "High": 317.05,
+      "Low": 315.2,
+      "Close": 316.9,
+      "Volume": 27093,
+      "PricePercentageChange": 0.49
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T12:00:00+05:30",
+      "Open": 316.9,
+      "High": 317.7,
+      "Low": 316.4,
+      "Close": 317.45,
+      "Volume": 49926,
+      "PricePercentageChange": 0.17
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T12:05:00+05:30",
+      "Open": 317,
+      "High": 317.6,
+      "Low": 316.6,
+      "Close": 316.65,
+      "Volume": 22937,
+      "PricePercentageChange": -0.25
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T12:10:00+05:30",
+      "Open": 316.65,
+      "High": 317.25,
+      "Low": 315.3,
+      "Close": 316.5,
+      "Volume": 26189,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T12:15:00+05:30",
+      "Open": 316.5,
+      "High": 316.5,
+      "Low": 315,
+      "Close": 315.1,
+      "Volume": 16158,
+      "PricePercentageChange": -0.44
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T12:20:00+05:30",
+      "Open": 315.05,
+      "High": 315.95,
+      "Low": 315.05,
+      "Close": 315.8,
+      "Volume": 6385,
+      "PricePercentageChange": 0.22
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T12:25:00+05:30",
+      "Open": 315.55,
+      "High": 315.95,
+      "Low": 315.3,
+      "Close": 315.6,
+      "Volume": 7834,
+      "PricePercentageChange": -0.06
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T12:30:00+05:30",
+      "Open": 315.6,
+      "High": 315.65,
+      "Low": 315.2,
+      "Close": 315.6,
+      "Volume": 4028,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T12:35:00+05:30",
+      "Open": 315.6,
+      "High": 315.8,
+      "Low": 315.35,
+      "Close": 315.65,
+      "Volume": 5972,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T12:40:00+05:30",
+      "Open": 315.65,
+      "High": 315.75,
+      "Low": 315.3,
+      "Close": 315.6,
+      "Volume": 3334,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T12:45:00+05:30",
+      "Open": 315.6,
+      "High": 315.8,
+      "Low": 315.1,
+      "Close": 315.7,
+      "Volume": 7217,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T12:50:00+05:30",
+      "Open": 315.5,
+      "High": 315.75,
+      "Low": 315.3,
+      "Close": 315.75,
+      "Volume": 2977,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T12:55:00+05:30",
+      "Open": 315.6,
+      "High": 316.15,
+      "Low": 315.5,
+      "Close": 316.15,
+      "Volume": 5244,
+      "PricePercentageChange": 0.13
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T13:00:00+05:30",
+      "Open": 316.15,
+      "High": 317.5,
+      "Low": 316,
+      "Close": 316.1,
+      "Volume": 30228,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T13:05:00+05:30",
+      "Open": 316.1,
+      "High": 316.35,
+      "Low": 315.75,
+      "Close": 315.75,
+      "Volume": 6099,
+      "PricePercentageChange": -0.11
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T13:10:00+05:30",
+      "Open": 315.75,
+      "High": 316.05,
+      "Low": 315.55,
+      "Close": 315.95,
+      "Volume": 1896,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T13:15:00+05:30",
+      "Open": 315.95,
+      "High": 316.05,
+      "Low": 315.55,
+      "Close": 315.6,
+      "Volume": 4535,
+      "PricePercentageChange": -0.11
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T13:20:00+05:30",
+      "Open": 315.6,
+      "High": 316.7,
+      "Low": 315.6,
+      "Close": 316.5,
+      "Volume": 5205,
+      "PricePercentageChange": 0.28
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T13:25:00+05:30",
+      "Open": 316.5,
+      "High": 317.15,
+      "Low": 315.55,
+      "Close": 315.9,
+      "Volume": 7596,
+      "PricePercentageChange": -0.19
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T13:30:00+05:30",
+      "Open": 315.9,
+      "High": 316.85,
+      "Low": 315.65,
+      "Close": 316.65,
+      "Volume": 6383,
+      "PricePercentageChange": 0.24
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T13:35:00+05:30",
+      "Open": 316.65,
+      "High": 319.65,
+      "Low": 316.6,
+      "Close": 318.95,
+      "Volume": 55354,
+      "PricePercentageChange": 0.72
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T13:40:00+05:30",
+      "Open": 319.2,
+      "High": 322.7,
+      "Low": 319.1,
+      "Close": 322,
+      "Volume": 218564,
+      "PricePercentageChange": 0.95
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T13:45:00+05:30",
+      "Open": 322,
+      "High": 327,
+      "Low": 321.35,
+      "Close": 325.9,
+      "Volume": 549129,
+      "PricePercentageChange": 1.20
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T13:50:00+05:30",
+      "Open": 325.9,
+      "High": 326.45,
+      "Low": 320,
+      "Close": 321,
+      "Volume": 226766,
+      "PricePercentageChange": -1.53
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T13:55:00+05:30",
+      "Open": 321,
+      "High": 322.65,
+      "Low": 317.1,
+      "Close": 317.95,
+      "Volume": 138704,
+      "PricePercentageChange": -0.96
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T14:00:00+05:30",
+      "Open": 317.95,
+      "High": 318.05,
+      "Low": 316.45,
+      "Close": 316.7,
+      "Volume": 57888,
+      "PricePercentageChange": -0.39
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T14:05:00+05:30",
+      "Open": 316.7,
+      "High": 317.25,
+      "Low": 314.05,
+      "Close": 314.7,
+      "Volume": 118318,
+      "PricePercentageChange": -0.64
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T14:10:00+05:30",
+      "Open": 314.7,
+      "High": 315.45,
+      "Low": 312,
+      "Close": 312.95,
+      "Volume": 81704,
+      "PricePercentageChange": -0.56
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T14:15:00+05:30",
+      "Open": 313.05,
+      "High": 313.75,
+      "Low": 312.1,
+      "Close": 313.2,
+      "Volume": 53423,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T14:20:00+05:30",
+      "Open": 313.2,
+      "High": 313.45,
+      "Low": 312.4,
+      "Close": 312.7,
+      "Volume": 22972,
+      "PricePercentageChange": -0.16
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T14:25:00+05:30",
+      "Open": 312.7,
+      "High": 313.65,
+      "Low": 312.7,
+      "Close": 313.45,
+      "Volume": 19867,
+      "PricePercentageChange": 0.24
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T14:30:00+05:30",
+      "Open": 313.45,
+      "High": 314.95,
+      "Low": 312.8,
+      "Close": 313.2,
+      "Volume": 22433,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T14:35:00+05:30",
+      "Open": 313.25,
+      "High": 314.4,
+      "Low": 312.6,
+      "Close": 314.3,
+      "Volume": 21067,
+      "PricePercentageChange": 0.35
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T14:40:00+05:30",
+      "Open": 314.3,
+      "High": 315.25,
+      "Low": 313.85,
+      "Close": 314.75,
+      "Volume": 19967,
+      "PricePercentageChange": 0.14
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T14:45:00+05:30",
+      "Open": 314.75,
+      "High": 314.95,
+      "Low": 313.7,
+      "Close": 313.95,
+      "Volume": 18569,
+      "PricePercentageChange": -0.25
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T14:50:00+05:30",
+      "Open": 313.95,
+      "High": 314.6,
+      "Low": 313,
+      "Close": 313.5,
+      "Volume": 19869,
+      "PricePercentageChange": -0.14
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T14:55:00+05:30",
+      "Open": 313.45,
+      "High": 317.3,
+      "Low": 313.15,
+      "Close": 316.35,
+      "Volume": 71176,
+      "PricePercentageChange": 0.90
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T15:00:00+05:30",
+      "Open": 316.2,
+      "High": 316.2,
+      "Low": 314,
+      "Close": 314.25,
+      "Volume": 30153,
+      "PricePercentageChange": -0.67
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T15:05:00+05:30",
+      "Open": 314.3,
+      "High": 316.65,
+      "Low": 314,
+      "Close": 316.55,
+      "Volume": 50422,
+      "PricePercentageChange": 0.73
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T15:10:00+05:30",
+      "Open": 316.65,
+      "High": 316.7,
+      "Low": 315,
+      "Close": 315.2,
+      "Volume": 43219,
+      "PricePercentageChange": -0.43
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T15:15:00+05:30",
+      "Open": 315.4,
+      "High": 315.5,
+      "Low": 313.95,
+      "Close": 314.8,
+      "Volume": 90089,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T15:20:00+05:30",
+      "Open": 314.8,
+      "High": 315.2,
+      "Low": 313.1,
+      "Close": 315.15,
+      "Volume": 57616,
+      "PricePercentageChange": 0.11
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-22T15:25:00+05:30",
+      "Open": 315.05,
+      "High": 317,
+      "Low": 314.8,
+      "Close": 315.35,
+      "Volume": 78409,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T09:15:00+05:30",
+      "Open": 318.8,
+      "High": 331,
+      "Low": 318.75,
+      "Close": 324.65,
+      "Volume": 704469,
+      "PricePercentageChange": 2.86
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T09:20:00+05:30",
+      "Open": 324.45,
+      "High": 327.1,
+      "Low": 322.5,
+      "Close": 326.5,
+      "Volume": 143350,
+      "PricePercentageChange": 0.57
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T09:25:00+05:30",
+      "Open": 326.45,
+      "High": 330,
+      "Low": 325.5,
+      "Close": 329.85,
+      "Volume": 205210,
+      "PricePercentageChange": 1.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T09:30:00+05:30",
+      "Open": 329.8,
+      "High": 334.9,
+      "Low": 327.4,
+      "Close": 327.75,
+      "Volume": 503378,
+      "PricePercentageChange": -0.64
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T09:35:00+05:30",
+      "Open": 327.8,
+      "High": 329,
+      "Low": 325.4,
+      "Close": 328.9,
+      "Volume": 123413,
+      "PricePercentageChange": 0.35
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T09:40:00+05:30",
+      "Open": 328.95,
+      "High": 330.55,
+      "Low": 328.5,
+      "Close": 329.1,
+      "Volume": 94600,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T09:45:00+05:30",
+      "Open": 329.15,
+      "High": 329.75,
+      "Low": 325.1,
+      "Close": 325.35,
+      "Volume": 99433,
+      "PricePercentageChange": -1.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T09:50:00+05:30",
+      "Open": 325.45,
+      "High": 329.35,
+      "Low": 325.05,
+      "Close": 327.6,
+      "Volume": 90112,
+      "PricePercentageChange": 0.69
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T09:55:00+05:30",
+      "Open": 327.6,
+      "High": 327.95,
+      "Low": 325.55,
+      "Close": 325.6,
+      "Volume": 32101,
+      "PricePercentageChange": -0.61
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T10:00:00+05:30",
+      "Open": 325.65,
+      "High": 327.4,
+      "Low": 325.65,
+      "Close": 326.4,
+      "Volume": 22299,
+      "PricePercentageChange": 0.25
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T10:05:00+05:30",
+      "Open": 326.7,
+      "High": 326.7,
+      "Low": 323,
+      "Close": 325.65,
+      "Volume": 95298,
+      "PricePercentageChange": -0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T10:10:00+05:30",
+      "Open": 325.65,
+      "High": 325.8,
+      "Low": 325,
+      "Close": 325.2,
+      "Volume": 18845,
+      "PricePercentageChange": -0.14
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T10:15:00+05:30",
+      "Open": 325.2,
+      "High": 328.55,
+      "Low": 324.25,
+      "Close": 328.3,
+      "Volume": 61327,
+      "PricePercentageChange": 0.94
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T10:20:00+05:30",
+      "Open": 328.3,
+      "High": 329,
+      "Low": 327.65,
+      "Close": 328.5,
+      "Volume": 36983,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T10:25:00+05:30",
+      "Open": 328.5,
+      "High": 328.5,
+      "Low": 327.1,
+      "Close": 327.4,
+      "Volume": 19264,
+      "PricePercentageChange": -0.34
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T10:30:00+05:30",
+      "Open": 327.5,
+      "High": 328.45,
+      "Low": 326.6,
+      "Close": 326.6,
+      "Volume": 27491,
+      "PricePercentageChange": -0.24
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T10:35:00+05:30",
+      "Open": 326.65,
+      "High": 326.8,
+      "Low": 325.4,
+      "Close": 326.1,
+      "Volume": 14434,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T10:40:00+05:30",
+      "Open": 326.15,
+      "High": 326.7,
+      "Low": 326,
+      "Close": 326.25,
+      "Volume": 14897,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T10:45:00+05:30",
+      "Open": 326,
+      "High": 327.05,
+      "Low": 326,
+      "Close": 326.8,
+      "Volume": 11561,
+      "PricePercentageChange": 0.17
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T10:50:00+05:30",
+      "Open": 326.8,
+      "High": 327.85,
+      "Low": 326.8,
+      "Close": 327.05,
+      "Volume": 15319,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T10:55:00+05:30",
+      "Open": 327.05,
+      "High": 327.4,
+      "Low": 327.05,
+      "Close": 327.1,
+      "Volume": 5592,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T11:00:00+05:30",
+      "Open": 327.1,
+      "High": 332.8,
+      "Low": 327.1,
+      "Close": 331.05,
+      "Volume": 117588,
+      "PricePercentageChange": 1.19
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T11:05:00+05:30",
+      "Open": 331.1,
+      "High": 332.4,
+      "Low": 329.35,
+      "Close": 331.8,
+      "Volume": 85356,
+      "PricePercentageChange": 0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T11:10:00+05:30",
+      "Open": 331.85,
+      "High": 334.7,
+      "Low": 331.15,
+      "Close": 332.35,
+      "Volume": 209583,
+      "PricePercentageChange": 0.17
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T11:15:00+05:30",
+      "Open": 332.55,
+      "High": 332.55,
+      "Low": 331,
+      "Close": 331.2,
+      "Volume": 31016,
+      "PricePercentageChange": -0.35
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T11:20:00+05:30",
+      "Open": 331.5,
+      "High": 331.5,
+      "Low": 330.35,
+      "Close": 330.6,
+      "Volume": 29093,
+      "PricePercentageChange": -0.18
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T11:25:00+05:30",
+      "Open": 330.6,
+      "High": 331.8,
+      "Low": 329,
+      "Close": 330.2,
+      "Volume": 64095,
+      "PricePercentageChange": -0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T11:30:00+05:30",
+      "Open": 330.2,
+      "High": 330.5,
+      "Low": 328.5,
+      "Close": 329.2,
+      "Volume": 37010,
+      "PricePercentageChange": -0.30
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T11:35:00+05:30",
+      "Open": 329.2,
+      "High": 332.7,
+      "Low": 328.1,
+      "Close": 331.55,
+      "Volume": 73300,
+      "PricePercentageChange": 0.71
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T11:40:00+05:30",
+      "Open": 331.5,
+      "High": 331.95,
+      "Low": 330,
+      "Close": 330.8,
+      "Volume": 17068,
+      "PricePercentageChange": -0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T11:45:00+05:30",
+      "Open": 331.05,
+      "High": 331.05,
+      "Low": 330,
+      "Close": 330.1,
+      "Volume": 12170,
+      "PricePercentageChange": -0.21
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T11:50:00+05:30",
+      "Open": 330.35,
+      "High": 330.35,
+      "Low": 329.3,
+      "Close": 329.65,
+      "Volume": 13414,
+      "PricePercentageChange": -0.14
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T11:55:00+05:30",
+      "Open": 329.65,
+      "High": 331,
+      "Low": 329,
+      "Close": 329.45,
+      "Volume": 23621,
+      "PricePercentageChange": -0.06
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T12:00:00+05:30",
+      "Open": 329.2,
+      "High": 330.05,
+      "Low": 329.2,
+      "Close": 329.35,
+      "Volume": 12226,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T12:05:00+05:30",
+      "Open": 329.35,
+      "High": 330.65,
+      "Low": 329.2,
+      "Close": 329.2,
+      "Volume": 20106,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T12:10:00+05:30",
+      "Open": 329.2,
+      "High": 329.5,
+      "Low": 327.2,
+      "Close": 327.2,
+      "Volume": 36690,
+      "PricePercentageChange": -0.61
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T12:15:00+05:30",
+      "Open": 327.2,
+      "High": 329,
+      "Low": 326.7,
+      "Close": 328.25,
+      "Volume": 35807,
+      "PricePercentageChange": 0.32
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T12:20:00+05:30",
+      "Open": 328.5,
+      "High": 328.85,
+      "Low": 327,
+      "Close": 327.15,
+      "Volume": 14277,
+      "PricePercentageChange": -0.34
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T12:25:00+05:30",
+      "Open": 327.05,
+      "High": 327.4,
+      "Low": 325.55,
+      "Close": 326.45,
+      "Volume": 40167,
+      "PricePercentageChange": -0.21
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T12:30:00+05:30",
+      "Open": 326.45,
+      "High": 327,
+      "Low": 326.1,
+      "Close": 326.1,
+      "Volume": 17603,
+      "PricePercentageChange": -0.11
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T12:35:00+05:30",
+      "Open": 326.1,
+      "High": 327.05,
+      "Low": 325.95,
+      "Close": 326.95,
+      "Volume": 19828,
+      "PricePercentageChange": 0.26
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T12:40:00+05:30",
+      "Open": 326.95,
+      "High": 327.8,
+      "Low": 326.5,
+      "Close": 327.1,
+      "Volume": 10814,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T12:45:00+05:30",
+      "Open": 327.4,
+      "High": 327.5,
+      "Low": 326.1,
+      "Close": 326.1,
+      "Volume": 7885,
+      "PricePercentageChange": -0.31
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T12:50:00+05:30",
+      "Open": 326.4,
+      "High": 326.5,
+      "Low": 326,
+      "Close": 326,
+      "Volume": 6580,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T12:55:00+05:30",
+      "Open": 326,
+      "High": 326.35,
+      "Low": 324.35,
+      "Close": 325,
+      "Volume": 32942,
+      "PricePercentageChange": -0.31
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T13:00:00+05:30",
+      "Open": 324.9,
+      "High": 325.1,
+      "Low": 324.3,
+      "Close": 324.6,
+      "Volume": 16796,
+      "PricePercentageChange": -0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T13:05:00+05:30",
+      "Open": 324.4,
+      "High": 325.45,
+      "Low": 324.4,
+      "Close": 325.4,
+      "Volume": 9134,
+      "PricePercentageChange": 0.25
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T13:10:00+05:30",
+      "Open": 325.4,
+      "High": 325.85,
+      "Low": 324.7,
+      "Close": 325.5,
+      "Volume": 9827,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T13:15:00+05:30",
+      "Open": 325.5,
+      "High": 325.9,
+      "Low": 324.9,
+      "Close": 325.9,
+      "Volume": 13016,
+      "PricePercentageChange": 0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T13:20:00+05:30",
+      "Open": 325.85,
+      "High": 327.5,
+      "Low": 325.5,
+      "Close": 326.45,
+      "Volume": 27062,
+      "PricePercentageChange": 0.17
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T13:25:00+05:30",
+      "Open": 326.45,
+      "High": 330.5,
+      "Low": 326.45,
+      "Close": 330.3,
+      "Volume": 62406,
+      "PricePercentageChange": 1.17
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T13:30:00+05:30",
+      "Open": 330.3,
+      "High": 331,
+      "Low": 329.55,
+      "Close": 329.55,
+      "Volume": 43872,
+      "PricePercentageChange": -0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T13:35:00+05:30",
+      "Open": 329.55,
+      "High": 330.9,
+      "Low": 329.1,
+      "Close": 329.7,
+      "Volume": 29163,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T13:40:00+05:30",
+      "Open": 329.65,
+      "High": 329.9,
+      "Low": 328.4,
+      "Close": 329.4,
+      "Volume": 16785,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T13:45:00+05:30",
+      "Open": 329.7,
+      "High": 330,
+      "Low": 329.3,
+      "Close": 329.85,
+      "Volume": 5450,
+      "PricePercentageChange": 0.14
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T13:50:00+05:30",
+      "Open": 329.4,
+      "High": 330.75,
+      "Low": 329.15,
+      "Close": 330.4,
+      "Volume": 11011,
+      "PricePercentageChange": 0.17
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T13:55:00+05:30",
+      "Open": 329.95,
+      "High": 330.5,
+      "Low": 329,
+      "Close": 329.4,
+      "Volume": 21958,
+      "PricePercentageChange": -0.30
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T14:00:00+05:30",
+      "Open": 329.45,
+      "High": 329.45,
+      "Low": 328.35,
+      "Close": 328.55,
+      "Volume": 16427,
+      "PricePercentageChange": -0.26
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T14:05:00+05:30",
+      "Open": 328.55,
+      "High": 329.5,
+      "Low": 328.5,
+      "Close": 329.15,
+      "Volume": 12906,
+      "PricePercentageChange": 0.18
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T14:10:00+05:30",
+      "Open": 329.15,
+      "High": 329.25,
+      "Low": 328.4,
+      "Close": 329,
+      "Volume": 4825,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T14:15:00+05:30",
+      "Open": 328.95,
+      "High": 329.65,
+      "Low": 328.75,
+      "Close": 329.25,
+      "Volume": 26827,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T14:20:00+05:30",
+      "Open": 329.25,
+      "High": 329.75,
+      "Low": 328.45,
+      "Close": 329.75,
+      "Volume": 7964,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T14:25:00+05:30",
+      "Open": 329.6,
+      "High": 332.2,
+      "Low": 329.3,
+      "Close": 330.25,
+      "Volume": 70643,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T14:30:00+05:30",
+      "Open": 330.5,
+      "High": 331.85,
+      "Low": 330.15,
+      "Close": 330.15,
+      "Volume": 22745,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T14:35:00+05:30",
+      "Open": 330.15,
+      "High": 330.3,
+      "Low": 327.8,
+      "Close": 327.8,
+      "Volume": 38064,
+      "PricePercentageChange": -0.72
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T14:40:00+05:30",
+      "Open": 327.8,
+      "High": 328,
+      "Low": 327.15,
+      "Close": 327.7,
+      "Volume": 15833,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T14:45:00+05:30",
+      "Open": 327.6,
+      "High": 327.95,
+      "Low": 326.35,
+      "Close": 326.75,
+      "Volume": 27104,
+      "PricePercentageChange": -0.29
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T14:50:00+05:30",
+      "Open": 327,
+      "High": 327,
+      "Low": 325,
+      "Close": 326,
+      "Volume": 35356,
+      "PricePercentageChange": -0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T14:55:00+05:30",
+      "Open": 325.8,
+      "High": 326.3,
+      "Low": 325.75,
+      "Close": 326.3,
+      "Volume": 9610,
+      "PricePercentageChange": 0.09
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T15:00:00+05:30",
+      "Open": 326.1,
+      "High": 326.4,
+      "Low": 326.05,
+      "Close": 326.1,
+      "Volume": 10830,
+      "PricePercentageChange": -0.06
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T15:05:00+05:30",
+      "Open": 325.8,
+      "High": 327.85,
+      "Low": 325.25,
+      "Close": 327.2,
+      "Volume": 147687,
+      "PricePercentageChange": 0.34
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T15:10:00+05:30",
+      "Open": 327.2,
+      "High": 328.65,
+      "Low": 326.8,
+      "Close": 326.95,
+      "Volume": 37289,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T15:15:00+05:30",
+      "Open": 327.6,
+      "High": 330.35,
+      "Low": 326.4,
+      "Close": 328.6,
+      "Volume": 121312,
+      "PricePercentageChange": 0.50
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T15:20:00+05:30",
+      "Open": 328.6,
+      "High": 329.3,
+      "Low": 327.5,
+      "Close": 327.95,
+      "Volume": 97988,
+      "PricePercentageChange": -0.20
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-25T15:25:00+05:30",
+      "Open": 327.95,
+      "High": 330.5,
+      "Low": 327.95,
+      "Close": 329.05,
+      "Volume": 80920,
+      "PricePercentageChange": 0.33
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T09:15:00+05:30",
+      "Open": 329,
+      "High": 329.35,
+      "Low": 323.45,
+      "Close": 323.9,
+      "Volume": 99125,
+      "PricePercentageChange": -1.59
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T09:20:00+05:30",
+      "Open": 323.75,
+      "High": 323.8,
+      "Low": 320.45,
+      "Close": 320.45,
+      "Volume": 89099,
+      "PricePercentageChange": -1.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T09:25:00+05:30",
+      "Open": 320.45,
+      "High": 321,
+      "Low": 313.15,
+      "Close": 316.3,
+      "Volume": 194392,
+      "PricePercentageChange": -1.31
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T09:30:00+05:30",
+      "Open": 316.55,
+      "High": 316.55,
+      "Low": 312.15,
+      "Close": 313.5,
+      "Volume": 139034,
+      "PricePercentageChange": -0.89
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T09:35:00+05:30",
+      "Open": 313.5,
+      "High": 314.9,
+      "Low": 312.3,
+      "Close": 313.75,
+      "Volume": 62496,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T09:40:00+05:30",
+      "Open": 313.6,
+      "High": 315.15,
+      "Low": 312.55,
+      "Close": 312.65,
+      "Volume": 48113,
+      "PricePercentageChange": -0.35
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T09:45:00+05:30",
+      "Open": 312.65,
+      "High": 315.5,
+      "Low": 312.5,
+      "Close": 315.5,
+      "Volume": 53846,
+      "PricePercentageChange": 0.90
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T09:50:00+05:30",
+      "Open": 315.5,
+      "High": 315.5,
+      "Low": 314.25,
+      "Close": 315,
+      "Volume": 27366,
+      "PricePercentageChange": -0.16
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T09:55:00+05:30",
+      "Open": 315.25,
+      "High": 317.8,
+      "Low": 314.5,
+      "Close": 317.5,
+      "Volume": 61881,
+      "PricePercentageChange": 0.79
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T10:00:00+05:30",
+      "Open": 317.35,
+      "High": 317.35,
+      "Low": 315.85,
+      "Close": 316.35,
+      "Volume": 20785,
+      "PricePercentageChange": -0.36
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T10:05:00+05:30",
+      "Open": 316.5,
+      "High": 317.15,
+      "Low": 315.3,
+      "Close": 316.3,
+      "Volume": 21199,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T10:10:00+05:30",
+      "Open": 316.3,
+      "High": 316.3,
+      "Low": 314.7,
+      "Close": 314.7,
+      "Volume": 16929,
+      "PricePercentageChange": -0.51
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T10:15:00+05:30",
+      "Open": 314.7,
+      "High": 314.8,
+      "Low": 313.4,
+      "Close": 314.1,
+      "Volume": 26909,
+      "PricePercentageChange": -0.19
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T10:20:00+05:30",
+      "Open": 314,
+      "High": 315.25,
+      "Low": 314,
+      "Close": 314.3,
+      "Volume": 18773,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T10:25:00+05:30",
+      "Open": 314.35,
+      "High": 314.8,
+      "Low": 313.75,
+      "Close": 313.75,
+      "Volume": 9075,
+      "PricePercentageChange": -0.18
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T10:30:00+05:30",
+      "Open": 314,
+      "High": 314.5,
+      "Low": 313.6,
+      "Close": 313.95,
+      "Volume": 8074,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T10:35:00+05:30",
+      "Open": 313.95,
+      "High": 314.3,
+      "Low": 313.8,
+      "Close": 314.3,
+      "Volume": 2045,
+      "PricePercentageChange": 0.11
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T10:40:00+05:30",
+      "Open": 314.3,
+      "High": 314.45,
+      "Low": 313.8,
+      "Close": 313.8,
+      "Volume": 3743,
+      "PricePercentageChange": -0.16
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T10:45:00+05:30",
+      "Open": 313.8,
+      "High": 313.9,
+      "Low": 312.8,
+      "Close": 312.8,
+      "Volume": 10286,
+      "PricePercentageChange": -0.32
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T10:50:00+05:30",
+      "Open": 312.8,
+      "High": 313.5,
+      "Low": 308.15,
+      "Close": 308.35,
+      "Volume": 118184,
+      "PricePercentageChange": -1.44
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T10:55:00+05:30",
+      "Open": 308.4,
+      "High": 309.3,
+      "Low": 305.4,
+      "Close": 306.65,
+      "Volume": 153491,
+      "PricePercentageChange": -0.55
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T11:00:00+05:30",
+      "Open": 306.65,
+      "High": 307.3,
+      "Low": 305.4,
+      "Close": 306.5,
+      "Volume": 84869,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T11:05:00+05:30",
+      "Open": 306.5,
+      "High": 306.85,
+      "Low": 305.4,
+      "Close": 306.3,
+      "Volume": 46699,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T11:10:00+05:30",
+      "Open": 306.3,
+      "High": 308.55,
+      "Low": 305.8,
+      "Close": 308.25,
+      "Volume": 49310,
+      "PricePercentageChange": 0.63
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T11:15:00+05:30",
+      "Open": 308.25,
+      "High": 309.35,
+      "Low": 307.75,
+      "Close": 308.75,
+      "Volume": 38664,
+      "PricePercentageChange": 0.16
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T11:20:00+05:30",
+      "Open": 308.65,
+      "High": 309.85,
+      "Low": 308.05,
+      "Close": 309.35,
+      "Volume": 31286,
+      "PricePercentageChange": 0.19
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T11:25:00+05:30",
+      "Open": 309.3,
+      "High": 310.4,
+      "Low": 308.45,
+      "Close": 310.1,
+      "Volume": 23382,
+      "PricePercentageChange": 0.24
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T11:30:00+05:30",
+      "Open": 310.35,
+      "High": 311.8,
+      "Low": 310.25,
+      "Close": 311.3,
+      "Volume": 37035,
+      "PricePercentageChange": 0.39
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T11:35:00+05:30",
+      "Open": 311.3,
+      "High": 311.7,
+      "Low": 310.75,
+      "Close": 311.2,
+      "Volume": 15554,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T11:40:00+05:30",
+      "Open": 311.2,
+      "High": 311.5,
+      "Low": 309,
+      "Close": 309.75,
+      "Volume": 26837,
+      "PricePercentageChange": -0.47
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T11:45:00+05:30",
+      "Open": 309.6,
+      "High": 310.2,
+      "Low": 309.1,
+      "Close": 309.1,
+      "Volume": 12796,
+      "PricePercentageChange": -0.21
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T11:50:00+05:30",
+      "Open": 309.1,
+      "High": 310.5,
+      "Low": 309,
+      "Close": 309.8,
+      "Volume": 8588,
+      "PricePercentageChange": 0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T11:55:00+05:30",
+      "Open": 309.8,
+      "High": 310.45,
+      "Low": 309.6,
+      "Close": 309.8,
+      "Volume": 6670,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T12:00:00+05:30",
+      "Open": 309.8,
+      "High": 309.9,
+      "Low": 308.1,
+      "Close": 308.5,
+      "Volume": 28981,
+      "PricePercentageChange": -0.42
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T12:05:00+05:30",
+      "Open": 308.55,
+      "High": 309.75,
+      "Low": 308.15,
+      "Close": 309.75,
+      "Volume": 8624,
+      "PricePercentageChange": 0.40
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T12:10:00+05:30",
+      "Open": 309.75,
+      "High": 310.4,
+      "Low": 309,
+      "Close": 310.35,
+      "Volume": 9703,
+      "PricePercentageChange": 0.19
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T12:15:00+05:30",
+      "Open": 310.35,
+      "High": 311.1,
+      "Low": 310.35,
+      "Close": 311,
+      "Volume": 13849,
+      "PricePercentageChange": 0.21
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T12:20:00+05:30",
+      "Open": 311,
+      "High": 311.1,
+      "Low": 310.15,
+      "Close": 310.35,
+      "Volume": 6519,
+      "PricePercentageChange": -0.21
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T12:25:00+05:30",
+      "Open": 310.35,
+      "High": 310.35,
+      "Low": 309.4,
+      "Close": 309.9,
+      "Volume": 7506,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T12:30:00+05:30",
+      "Open": 309.9,
+      "High": 310.45,
+      "Low": 309.15,
+      "Close": 310.4,
+      "Volume": 8987,
+      "PricePercentageChange": 0.16
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T12:35:00+05:30",
+      "Open": 310.05,
+      "High": 310.6,
+      "Low": 309.85,
+      "Close": 310.4,
+      "Volume": 3398,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T12:40:00+05:30",
+      "Open": 310.4,
+      "High": 310.6,
+      "Low": 309.05,
+      "Close": 309.1,
+      "Volume": 5145,
+      "PricePercentageChange": -0.42
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T12:45:00+05:30",
+      "Open": 309.1,
+      "High": 309.4,
+      "Low": 308.15,
+      "Close": 308.4,
+      "Volume": 8667,
+      "PricePercentageChange": -0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T12:50:00+05:30",
+      "Open": 308.35,
+      "High": 308.75,
+      "Low": 307.85,
+      "Close": 308.65,
+      "Volume": 3259,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T12:55:00+05:30",
+      "Open": 308.65,
+      "High": 308.95,
+      "Low": 308.1,
+      "Close": 308.85,
+      "Volume": 3042,
+      "PricePercentageChange": 0.06
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T13:00:00+05:30",
+      "Open": 308.85,
+      "High": 309,
+      "Low": 308.2,
+      "Close": 308.65,
+      "Volume": 3457,
+      "PricePercentageChange": -0.06
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T13:05:00+05:30",
+      "Open": 308.65,
+      "High": 309,
+      "Low": 308.1,
+      "Close": 309,
+      "Volume": 4501,
+      "PricePercentageChange": 0.11
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T13:10:00+05:30",
+      "Open": 309,
+      "High": 309.7,
+      "Low": 308.55,
+      "Close": 309.1,
+      "Volume": 8888,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T13:15:00+05:30",
+      "Open": 309.1,
+      "High": 309.1,
+      "Low": 308.45,
+      "Close": 309,
+      "Volume": 9511,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T13:20:00+05:30",
+      "Open": 309,
+      "High": 309.1,
+      "Low": 308.65,
+      "Close": 309.1,
+      "Volume": 6131,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T13:25:00+05:30",
+      "Open": 309.1,
+      "High": 309.45,
+      "Low": 308.6,
+      "Close": 309.45,
+      "Volume": 13583,
+      "PricePercentageChange": 0.11
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T13:30:00+05:30",
+      "Open": 309.05,
+      "High": 309.2,
+      "Low": 308.8,
+      "Close": 309,
+      "Volume": 1821,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T13:35:00+05:30",
+      "Open": 309,
+      "High": 309.25,
+      "Low": 308.4,
+      "Close": 308.7,
+      "Volume": 1495,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T13:40:00+05:30",
+      "Open": 308.7,
+      "High": 309.3,
+      "Low": 308.3,
+      "Close": 308.5,
+      "Volume": 7819,
+      "PricePercentageChange": -0.06
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T13:45:00+05:30",
+      "Open": 308.5,
+      "High": 309,
+      "Low": 308.15,
+      "Close": 309,
+      "Volume": 8524,
+      "PricePercentageChange": 0.16
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T13:50:00+05:30",
+      "Open": 309,
+      "High": 309.45,
+      "Low": 308.95,
+      "Close": 309.05,
+      "Volume": 5025,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T13:55:00+05:30",
+      "Open": 309.05,
+      "High": 309.3,
+      "Low": 308.35,
+      "Close": 308.7,
+      "Volume": 2544,
+      "PricePercentageChange": -0.11
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T14:00:00+05:30",
+      "Open": 308.7,
+      "High": 309.1,
+      "Low": 308.3,
+      "Close": 308.8,
+      "Volume": 3922,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T14:05:00+05:30",
+      "Open": 308.8,
+      "High": 309.05,
+      "Low": 308.25,
+      "Close": 308.5,
+      "Volume": 8925,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T14:10:00+05:30",
+      "Open": 308.5,
+      "High": 309,
+      "Low": 307.9,
+      "Close": 308.3,
+      "Volume": 24675,
+      "PricePercentageChange": -0.06
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T14:15:00+05:30",
+      "Open": 308.3,
+      "High": 308.5,
+      "Low": 307.05,
+      "Close": 307.6,
+      "Volume": 22599,
+      "PricePercentageChange": -0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T14:20:00+05:30",
+      "Open": 307.65,
+      "High": 308.1,
+      "Low": 307.3,
+      "Close": 307.85,
+      "Volume": 17600,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T14:25:00+05:30",
+      "Open": 307.85,
+      "High": 308.5,
+      "Low": 307.25,
+      "Close": 308.2,
+      "Volume": 15720,
+      "PricePercentageChange": 0.11
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T14:30:00+05:30",
+      "Open": 308.2,
+      "High": 309.85,
+      "Low": 308.2,
+      "Close": 309.85,
+      "Volume": 21816,
+      "PricePercentageChange": 0.53
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T14:35:00+05:30",
+      "Open": 309.5,
+      "High": 309.8,
+      "Low": 308.6,
+      "Close": 308.6,
+      "Volume": 12717,
+      "PricePercentageChange": -0.41
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T14:40:00+05:30",
+      "Open": 308.6,
+      "High": 308.95,
+      "Low": 308.1,
+      "Close": 308.6,
+      "Volume": 5919,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T14:45:00+05:30",
+      "Open": 308.6,
+      "High": 309,
+      "Low": 308.15,
+      "Close": 308.55,
+      "Volume": 6555,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T14:50:00+05:30",
+      "Open": 308.75,
+      "High": 309,
+      "Low": 308.45,
+      "Close": 308.9,
+      "Volume": 5043,
+      "PricePercentageChange": 0.11
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T14:55:00+05:30",
+      "Open": 308.9,
+      "High": 308.9,
+      "Low": 307.35,
+      "Close": 307.35,
+      "Volume": 3396,
+      "PricePercentageChange": -0.50
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T15:00:00+05:30",
+      "Open": 307.65,
+      "High": 307.65,
+      "Low": 302.1,
+      "Close": 303.3,
+      "Volume": 114837,
+      "PricePercentageChange": -1.34
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T15:05:00+05:30",
+      "Open": 303.4,
+      "High": 303.45,
+      "Low": 301.65,
+      "Close": 302,
+      "Volume": 62771,
+      "PricePercentageChange": -0.43
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T15:10:00+05:30",
+      "Open": 302.5,
+      "High": 303.15,
+      "Low": 301.25,
+      "Close": 302.25,
+      "Volume": 47249,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T15:15:00+05:30",
+      "Open": 301.55,
+      "High": 303.95,
+      "Low": 301.05,
+      "Close": 302.9,
+      "Volume": 96614,
+      "PricePercentageChange": 0.21
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T15:20:00+05:30",
+      "Open": 302.9,
+      "High": 303.35,
+      "Low": 301.25,
+      "Close": 303.05,
+      "Volume": 75843,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-26T15:25:00+05:30",
+      "Open": 303.05,
+      "High": 304.8,
+      "Low": 303.05,
+      "Close": 304,
+      "Volume": 44057,
+      "PricePercentageChange": 0.31
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T09:15:00+05:30",
+      "Open": 303,
+      "High": 308.7,
+      "Low": 302.9,
+      "Close": 306.3,
+      "Volume": 126728,
+      "PricePercentageChange": 0.75
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T09:20:00+05:30",
+      "Open": 306.45,
+      "High": 306.75,
+      "Low": 301.9,
+      "Close": 303.2,
+      "Volume": 47427,
+      "PricePercentageChange": -1.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T09:25:00+05:30",
+      "Open": 303.2,
+      "High": 305.05,
+      "Low": 302.5,
+      "Close": 304.35,
+      "Volume": 38622,
+      "PricePercentageChange": 0.38
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T09:30:00+05:30",
+      "Open": 304.6,
+      "High": 304.6,
+      "Low": 302.5,
+      "Close": 304.05,
+      "Volume": 45746,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T09:35:00+05:30",
+      "Open": 304.05,
+      "High": 306,
+      "Low": 304,
+      "Close": 305.4,
+      "Volume": 37272,
+      "PricePercentageChange": 0.44
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T09:40:00+05:30",
+      "Open": 305.2,
+      "High": 306.45,
+      "Low": 304.2,
+      "Close": 304.2,
+      "Volume": 29648,
+      "PricePercentageChange": -0.39
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T09:45:00+05:30",
+      "Open": 304.15,
+      "High": 306,
+      "Low": 303.85,
+      "Close": 305.7,
+      "Volume": 15801,
+      "PricePercentageChange": 0.49
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T09:50:00+05:30",
+      "Open": 306,
+      "High": 306.35,
+      "Low": 305.5,
+      "Close": 305.8,
+      "Volume": 10964,
+      "PricePercentageChange": 0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T09:55:00+05:30",
+      "Open": 305.95,
+      "High": 306.35,
+      "Low": 305.75,
+      "Close": 306.15,
+      "Volume": 10567,
+      "PricePercentageChange": 0.11
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T10:00:00+05:30",
+      "Open": 306.3,
+      "High": 306.3,
+      "Low": 305.45,
+      "Close": 306,
+      "Volume": 9856,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T10:05:00+05:30",
+      "Open": 305.8,
+      "High": 306.15,
+      "Low": 304.8,
+      "Close": 304.8,
+      "Volume": 14363,
+      "PricePercentageChange": -0.39
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T10:10:00+05:30",
+      "Open": 304.5,
+      "High": 305.95,
+      "Low": 304.5,
+      "Close": 305.8,
+      "Volume": 11601,
+      "PricePercentageChange": 0.33
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T10:15:00+05:30",
+      "Open": 305.8,
+      "High": 305.95,
+      "Low": 304.55,
+      "Close": 304.55,
+      "Volume": 4429,
+      "PricePercentageChange": -0.41
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T10:20:00+05:30",
+      "Open": 304.5,
+      "High": 305.6,
+      "Low": 304.3,
+      "Close": 305.15,
+      "Volume": 8727,
+      "PricePercentageChange": 0.20
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T10:25:00+05:30",
+      "Open": 305.15,
+      "High": 306,
+      "Low": 305.15,
+      "Close": 306,
+      "Volume": 3481,
+      "PricePercentageChange": 0.28
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T10:30:00+05:30",
+      "Open": 306,
+      "High": 306,
+      "Low": 301.1,
+      "Close": 302.6,
+      "Volume": 111712,
+      "PricePercentageChange": -1.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T10:35:00+05:30",
+      "Open": 302.6,
+      "High": 304.55,
+      "Low": 302.6,
+      "Close": 303.4,
+      "Volume": 20354,
+      "PricePercentageChange": 0.26
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T10:40:00+05:30",
+      "Open": 303.4,
+      "High": 303.7,
+      "Low": 303,
+      "Close": 303.35,
+      "Volume": 6001,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T10:45:00+05:30",
+      "Open": 303.35,
+      "High": 304.3,
+      "Low": 303.35,
+      "Close": 303.95,
+      "Volume": 9169,
+      "PricePercentageChange": 0.20
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T10:50:00+05:30",
+      "Open": 304.45,
+      "High": 304.5,
+      "Low": 303.85,
+      "Close": 303.85,
+      "Volume": 6608,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T10:55:00+05:30",
+      "Open": 303.85,
+      "High": 304.8,
+      "Low": 303.65,
+      "Close": 304.4,
+      "Volume": 11956,
+      "PricePercentageChange": 0.18
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T11:00:00+05:30",
+      "Open": 304.45,
+      "High": 304.55,
+      "Low": 303.25,
+      "Close": 303.6,
+      "Volume": 14724,
+      "PricePercentageChange": -0.26
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T11:05:00+05:30",
+      "Open": 303.3,
+      "High": 304.05,
+      "Low": 303.3,
+      "Close": 303.8,
+      "Volume": 6854,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T11:10:00+05:30",
+      "Open": 303.8,
+      "High": 303.8,
+      "Low": 302.5,
+      "Close": 302.85,
+      "Volume": 11853,
+      "PricePercentageChange": -0.31
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T11:15:00+05:30",
+      "Open": 302.85,
+      "High": 303.25,
+      "Low": 302.2,
+      "Close": 302.8,
+      "Volume": 13817,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T11:20:00+05:30",
+      "Open": 302.8,
+      "High": 302.9,
+      "Low": 302.05,
+      "Close": 302.1,
+      "Volume": 3315,
+      "PricePercentageChange": -0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T11:25:00+05:30",
+      "Open": 302.3,
+      "High": 302.5,
+      "Low": 302.15,
+      "Close": 302.5,
+      "Volume": 2834,
+      "PricePercentageChange": 0.13
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T11:30:00+05:30",
+      "Open": 302.5,
+      "High": 303.75,
+      "Low": 302.15,
+      "Close": 303.1,
+      "Volume": 31015,
+      "PricePercentageChange": 0.20
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T11:35:00+05:30",
+      "Open": 303.1,
+      "High": 304,
+      "Low": 302.9,
+      "Close": 303.5,
+      "Volume": 8504,
+      "PricePercentageChange": 0.13
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T11:40:00+05:30",
+      "Open": 303.5,
+      "High": 303.95,
+      "Low": 303,
+      "Close": 303.75,
+      "Volume": 2559,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T11:45:00+05:30",
+      "Open": 303.5,
+      "High": 304,
+      "Low": 303.5,
+      "Close": 303.8,
+      "Volume": 1659,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T11:50:00+05:30",
+      "Open": 303.8,
+      "High": 303.9,
+      "Low": 303.15,
+      "Close": 303.25,
+      "Volume": 3477,
+      "PricePercentageChange": -0.18
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T11:55:00+05:30",
+      "Open": 303.25,
+      "High": 303.55,
+      "Low": 303.15,
+      "Close": 303.4,
+      "Volume": 749,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T12:00:00+05:30",
+      "Open": 303.4,
+      "High": 303.4,
+      "Low": 302.55,
+      "Close": 302.85,
+      "Volume": 5386,
+      "PricePercentageChange": -0.18
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T12:05:00+05:30",
+      "Open": 302.85,
+      "High": 302.85,
+      "Low": 302.15,
+      "Close": 302.5,
+      "Volume": 5629,
+      "PricePercentageChange": -0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T12:10:00+05:30",
+      "Open": 302.5,
+      "High": 302.55,
+      "Low": 302.05,
+      "Close": 302.35,
+      "Volume": 2952,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T12:15:00+05:30",
+      "Open": 302.35,
+      "High": 302.75,
+      "Low": 300.55,
+      "Close": 300.55,
+      "Volume": 20034,
+      "PricePercentageChange": -0.60
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T12:20:00+05:30",
+      "Open": 300.55,
+      "High": 300.9,
+      "Low": 299.55,
+      "Close": 299.7,
+      "Volume": 19816,
+      "PricePercentageChange": -0.28
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T12:25:00+05:30",
+      "Open": 299.7,
+      "High": 301.05,
+      "Low": 299.3,
+      "Close": 300.95,
+      "Volume": 9598,
+      "PricePercentageChange": 0.42
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T12:30:00+05:30",
+      "Open": 300.95,
+      "High": 301.4,
+      "Low": 299.9,
+      "Close": 300.2,
+      "Volume": 9568,
+      "PricePercentageChange": -0.25
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T12:35:00+05:30",
+      "Open": 300.2,
+      "High": 300.4,
+      "Low": 299.55,
+      "Close": 300.25,
+      "Volume": 5155,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T12:40:00+05:30",
+      "Open": 300.25,
+      "High": 300.3,
+      "Low": 299.35,
+      "Close": 300,
+      "Volume": 4900,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T12:45:00+05:30",
+      "Open": 300,
+      "High": 300.4,
+      "Low": 299.6,
+      "Close": 300,
+      "Volume": 3101,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T12:50:00+05:30",
+      "Open": 300.1,
+      "High": 302.1,
+      "Low": 300.1,
+      "Close": 301.85,
+      "Volume": 16060,
+      "PricePercentageChange": 0.61
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T12:55:00+05:30",
+      "Open": 301.85,
+      "High": 302.45,
+      "Low": 301.55,
+      "Close": 302.4,
+      "Volume": 3436,
+      "PricePercentageChange": 0.18
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T13:00:00+05:30",
+      "Open": 302.35,
+      "High": 302.35,
+      "Low": 300.7,
+      "Close": 300.7,
+      "Volume": 4594,
+      "PricePercentageChange": -0.57
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T13:05:00+05:30",
+      "Open": 300.6,
+      "High": 300.95,
+      "Low": 299.8,
+      "Close": 300,
+      "Volume": 12586,
+      "PricePercentageChange": -0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T13:10:00+05:30",
+      "Open": 300,
+      "High": 300.25,
+      "Low": 299.8,
+      "Close": 300,
+      "Volume": 3461,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T13:15:00+05:30",
+      "Open": 299.9,
+      "High": 300.25,
+      "Low": 299.05,
+      "Close": 299.8,
+      "Volume": 7096,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T13:20:00+05:30",
+      "Open": 299.8,
+      "High": 299.8,
+      "Low": 299.05,
+      "Close": 299.35,
+      "Volume": 4383,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T13:25:00+05:30",
+      "Open": 299.35,
+      "High": 299.8,
+      "Low": 299.05,
+      "Close": 299.6,
+      "Volume": 1609,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T13:30:00+05:30",
+      "Open": 299.6,
+      "High": 299.6,
+      "Low": 298.45,
+      "Close": 298.55,
+      "Volume": 5553,
+      "PricePercentageChange": -0.35
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T13:35:00+05:30",
+      "Open": 298.55,
+      "High": 299.45,
+      "Low": 298.15,
+      "Close": 298.35,
+      "Volume": 8794,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T13:40:00+05:30",
+      "Open": 298.35,
+      "High": 298.6,
+      "Low": 298.1,
+      "Close": 298.25,
+      "Volume": 3521,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T13:45:00+05:30",
+      "Open": 298.25,
+      "High": 298.95,
+      "Low": 298.2,
+      "Close": 298.75,
+      "Volume": 3081,
+      "PricePercentageChange": 0.17
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T13:50:00+05:30",
+      "Open": 298.75,
+      "High": 299.25,
+      "Low": 298.15,
+      "Close": 298.65,
+      "Volume": 14500,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T13:55:00+05:30",
+      "Open": 298.65,
+      "High": 298.95,
+      "Low": 298.1,
+      "Close": 298.45,
+      "Volume": 3244,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T14:00:00+05:30",
+      "Open": 298.45,
+      "High": 300.45,
+      "Low": 298.3,
+      "Close": 300,
+      "Volume": 11079,
+      "PricePercentageChange": 0.52
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T14:05:00+05:30",
+      "Open": 300.05,
+      "High": 300.45,
+      "Low": 299.45,
+      "Close": 299.7,
+      "Volume": 1555,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T14:10:00+05:30",
+      "Open": 299.7,
+      "High": 300.4,
+      "Low": 299.4,
+      "Close": 299.7,
+      "Volume": 3783,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T14:15:00+05:30",
+      "Open": 299.7,
+      "High": 300.25,
+      "Low": 299.5,
+      "Close": 299.7,
+      "Volume": 5953,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T14:20:00+05:30",
+      "Open": 299.7,
+      "High": 300.05,
+      "Low": 299.25,
+      "Close": 299.95,
+      "Volume": 4167,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T14:25:00+05:30",
+      "Open": 299.95,
+      "High": 300.25,
+      "Low": 298.1,
+      "Close": 298.95,
+      "Volume": 7980,
+      "PricePercentageChange": -0.33
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T14:30:00+05:30",
+      "Open": 299,
+      "High": 299.65,
+      "Low": 298.75,
+      "Close": 298.8,
+      "Volume": 2374,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T14:35:00+05:30",
+      "Open": 298.8,
+      "High": 299.05,
+      "Low": 298.5,
+      "Close": 298.5,
+      "Volume": 987,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T14:40:00+05:30",
+      "Open": 298.5,
+      "High": 299,
+      "Low": 298.4,
+      "Close": 298.5,
+      "Volume": 7315,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T14:45:00+05:30",
+      "Open": 298.5,
+      "High": 298.5,
+      "Low": 297.45,
+      "Close": 297.85,
+      "Volume": 19689,
+      "PricePercentageChange": -0.22
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T14:50:00+05:30",
+      "Open": 297.85,
+      "High": 298.2,
+      "Low": 297.6,
+      "Close": 298.2,
+      "Volume": 5123,
+      "PricePercentageChange": 0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T14:55:00+05:30",
+      "Open": 298.2,
+      "High": 298.95,
+      "Low": 297.55,
+      "Close": 298.9,
+      "Volume": 7620,
+      "PricePercentageChange": 0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T15:00:00+05:30",
+      "Open": 298.6,
+      "High": 298.9,
+      "Low": 298.15,
+      "Close": 298.4,
+      "Volume": 7030,
+      "PricePercentageChange": -0.17
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T15:05:00+05:30",
+      "Open": 298.4,
+      "High": 298.7,
+      "Low": 298.2,
+      "Close": 298.7,
+      "Volume": 7090,
+      "PricePercentageChange": 0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T15:10:00+05:30",
+      "Open": 298.7,
+      "High": 298.7,
+      "Low": 297.85,
+      "Close": 298,
+      "Volume": 19647,
+      "PricePercentageChange": -0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T15:15:00+05:30",
+      "Open": 298,
+      "High": 298.25,
+      "Low": 295,
+      "Close": 296.8,
+      "Volume": 79687,
+      "PricePercentageChange": -0.40
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T15:20:00+05:30",
+      "Open": 296.55,
+      "High": 297,
+      "Low": 295,
+      "Close": 295.95,
+      "Volume": 29650,
+      "PricePercentageChange": -0.29
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-28T15:25:00+05:30",
+      "Open": 295.95,
+      "High": 298.25,
+      "Low": 295.3,
+      "Close": 298,
+      "Volume": 25352,
+      "PricePercentageChange": 0.69
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T09:15:00+05:30",
+      "Open": 297.1,
+      "High": 302.45,
+      "Low": 297.1,
+      "Close": 297.65,
+      "Volume": 56783,
+      "PricePercentageChange": -0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T09:20:00+05:30",
+      "Open": 298.3,
+      "High": 299.4,
+      "Low": 297.95,
+      "Close": 298.45,
+      "Volume": 30180,
+      "PricePercentageChange": 0.27
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T09:25:00+05:30",
+      "Open": 298,
+      "High": 298.6,
+      "Low": 295.55,
+      "Close": 295.95,
+      "Volume": 14700,
+      "PricePercentageChange": -0.84
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T09:30:00+05:30",
+      "Open": 295.95,
+      "High": 297.3,
+      "Low": 295.8,
+      "Close": 296.95,
+      "Volume": 21159,
+      "PricePercentageChange": 0.34
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T09:35:00+05:30",
+      "Open": 296.9,
+      "High": 297.4,
+      "Low": 295.65,
+      "Close": 297.4,
+      "Volume": 10613,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T09:40:00+05:30",
+      "Open": 297.4,
+      "High": 298.2,
+      "Low": 296.35,
+      "Close": 297.85,
+      "Volume": 13613,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T09:45:00+05:30",
+      "Open": 297.8,
+      "High": 297.9,
+      "Low": 296.4,
+      "Close": 297.4,
+      "Volume": 18618,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T09:50:00+05:30",
+      "Open": 297,
+      "High": 297.55,
+      "Low": 296.1,
+      "Close": 296.7,
+      "Volume": 6755,
+      "PricePercentageChange": -0.24
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T09:55:00+05:30",
+      "Open": 296.7,
+      "High": 296.9,
+      "Low": 296,
+      "Close": 296.35,
+      "Volume": 3051,
+      "PricePercentageChange": -0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T10:00:00+05:30",
+      "Open": 296.35,
+      "High": 296.55,
+      "Low": 294.5,
+      "Close": 295.2,
+      "Volume": 20063,
+      "PricePercentageChange": -0.39
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T10:05:00+05:30",
+      "Open": 295.2,
+      "High": 295.4,
+      "Low": 294.5,
+      "Close": 295,
+      "Volume": 4731,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T10:10:00+05:30",
+      "Open": 294.95,
+      "High": 295,
+      "Low": 294.6,
+      "Close": 295,
+      "Volume": 3191,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T10:15:00+05:30",
+      "Open": 295,
+      "High": 295.2,
+      "Low": 294.6,
+      "Close": 295.15,
+      "Volume": 6241,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T10:20:00+05:30",
+      "Open": 295.15,
+      "High": 296,
+      "Low": 294.85,
+      "Close": 295.7,
+      "Volume": 11430,
+      "PricePercentageChange": 0.19
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T10:25:00+05:30",
+      "Open": 295.45,
+      "High": 295.9,
+      "Low": 295.4,
+      "Close": 295.45,
+      "Volume": 6908,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T10:30:00+05:30",
+      "Open": 295.45,
+      "High": 295.65,
+      "Low": 295.35,
+      "Close": 295.65,
+      "Volume": 2526,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T10:35:00+05:30",
+      "Open": 295.65,
+      "High": 296.95,
+      "Low": 295.5,
+      "Close": 296.1,
+      "Volume": 9981,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T10:40:00+05:30",
+      "Open": 296.45,
+      "High": 296.75,
+      "Low": 296.15,
+      "Close": 296.75,
+      "Volume": 5239,
+      "PricePercentageChange": 0.22
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T10:45:00+05:30",
+      "Open": 296.75,
+      "High": 297.65,
+      "Low": 296.75,
+      "Close": 297.5,
+      "Volume": 4568,
+      "PricePercentageChange": 0.25
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T10:50:00+05:30",
+      "Open": 297.5,
+      "High": 297.5,
+      "Low": 297.05,
+      "Close": 297.15,
+      "Volume": 3763,
+      "PricePercentageChange": -0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T10:55:00+05:30",
+      "Open": 297.15,
+      "High": 297.4,
+      "Low": 296.8,
+      "Close": 297,
+      "Volume": 4317,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T11:00:00+05:30",
+      "Open": 297,
+      "High": 298.9,
+      "Low": 296.6,
+      "Close": 298.7,
+      "Volume": 12970,
+      "PricePercentageChange": 0.57
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T11:05:00+05:30",
+      "Open": 298.7,
+      "High": 298.7,
+      "Low": 297.6,
+      "Close": 297.85,
+      "Volume": 5322,
+      "PricePercentageChange": -0.29
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T11:10:00+05:30",
+      "Open": 297.85,
+      "High": 298.5,
+      "Low": 297,
+      "Close": 297,
+      "Volume": 16308,
+      "PricePercentageChange": -0.29
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T11:15:00+05:30",
+      "Open": 297,
+      "High": 297.65,
+      "Low": 296.9,
+      "Close": 297.35,
+      "Volume": 1641,
+      "PricePercentageChange": 0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T11:20:00+05:30",
+      "Open": 297.7,
+      "High": 297.9,
+      "Low": 297.15,
+      "Close": 297.15,
+      "Volume": 5344,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T11:25:00+05:30",
+      "Open": 297.15,
+      "High": 297.35,
+      "Low": 296.85,
+      "Close": 296.9,
+      "Volume": 1068,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T11:30:00+05:30",
+      "Open": 296.9,
+      "High": 298.5,
+      "Low": 296,
+      "Close": 297.8,
+      "Volume": 9309,
+      "PricePercentageChange": 0.30
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T11:35:00+05:30",
+      "Open": 297.8,
+      "High": 298.8,
+      "Low": 297.35,
+      "Close": 298.45,
+      "Volume": 6486,
+      "PricePercentageChange": 0.22
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T11:40:00+05:30",
+      "Open": 298.45,
+      "High": 298.8,
+      "Low": 298.1,
+      "Close": 298.8,
+      "Volume": 3523,
+      "PricePercentageChange": 0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T11:45:00+05:30",
+      "Open": 298.8,
+      "High": 299.9,
+      "Low": 298.55,
+      "Close": 299.5,
+      "Volume": 10514,
+      "PricePercentageChange": 0.23
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T11:50:00+05:30",
+      "Open": 299.45,
+      "High": 299.85,
+      "Low": 299.2,
+      "Close": 299.2,
+      "Volume": 4616,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T11:55:00+05:30",
+      "Open": 299.2,
+      "High": 299.45,
+      "Low": 298.7,
+      "Close": 299.2,
+      "Volume": 6293,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T12:00:00+05:30",
+      "Open": 299.2,
+      "High": 299.2,
+      "Low": 298,
+      "Close": 298.25,
+      "Volume": 7428,
+      "PricePercentageChange": -0.32
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T12:05:00+05:30",
+      "Open": 298.25,
+      "High": 298.45,
+      "Low": 297.45,
+      "Close": 297.45,
+      "Volume": 898,
+      "PricePercentageChange": -0.27
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T12:10:00+05:30",
+      "Open": 297.45,
+      "High": 297.85,
+      "Low": 297.45,
+      "Close": 297.5,
+      "Volume": 1589,
+      "PricePercentageChange": 0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T12:15:00+05:30",
+      "Open": 297.5,
+      "High": 297.8,
+      "Low": 296.8,
+      "Close": 297.35,
+      "Volume": 1981,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T12:20:00+05:30",
+      "Open": 297.35,
+      "High": 297.35,
+      "Low": 297,
+      "Close": 297,
+      "Volume": 1250,
+      "PricePercentageChange": -0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T12:25:00+05:30",
+      "Open": 297,
+      "High": 297.3,
+      "Low": 297,
+      "Close": 297.25,
+      "Volume": 2274,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T12:30:00+05:30",
+      "Open": 297.25,
+      "High": 297.45,
+      "Low": 296.15,
+      "Close": 296.25,
+      "Volume": 9029,
+      "PricePercentageChange": -0.34
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T12:35:00+05:30",
+      "Open": 296.2,
+      "High": 296.5,
+      "Low": 296.15,
+      "Close": 296.2,
+      "Volume": 1128,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T12:40:00+05:30",
+      "Open": 296.2,
+      "High": 297.25,
+      "Low": 296.05,
+      "Close": 296.35,
+      "Volume": 12274,
+      "PricePercentageChange": 0.05
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T12:45:00+05:30",
+      "Open": 296.35,
+      "High": 296.5,
+      "Low": 296.05,
+      "Close": 296.15,
+      "Volume": 2087,
+      "PricePercentageChange": -0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T12:50:00+05:30",
+      "Open": 296.15,
+      "High": 297.3,
+      "Low": 296.15,
+      "Close": 296.75,
+      "Volume": 3159,
+      "PricePercentageChange": 0.20
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T12:55:00+05:30",
+      "Open": 296.75,
+      "High": 296.9,
+      "Low": 296.3,
+      "Close": 296.65,
+      "Volume": 6506,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T13:00:00+05:30",
+      "Open": 296.65,
+      "High": 296.8,
+      "Low": 296.1,
+      "Close": 296.4,
+      "Volume": 3350,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T13:05:00+05:30",
+      "Open": 296.4,
+      "High": 296.4,
+      "Low": 296,
+      "Close": 296,
+      "Volume": 4102,
+      "PricePercentageChange": -0.14
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T13:10:00+05:30",
+      "Open": 296,
+      "High": 296.25,
+      "Low": 296,
+      "Close": 296.25,
+      "Volume": 131,
+      "PricePercentageChange": 0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T13:15:00+05:30",
+      "Open": 296.25,
+      "High": 296.5,
+      "Low": 296,
+      "Close": 296,
+      "Volume": 3755,
+      "PricePercentageChange": -0.08
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T13:20:00+05:30",
+      "Open": 296,
+      "High": 296.4,
+      "Low": 296,
+      "Close": 296.4,
+      "Volume": 750,
+      "PricePercentageChange": 0.13
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T13:25:00+05:30",
+      "Open": 296.45,
+      "High": 296.7,
+      "Low": 296.05,
+      "Close": 296.3,
+      "Volume": 1484,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T13:30:00+05:30",
+      "Open": 296.3,
+      "High": 296.75,
+      "Low": 296.25,
+      "Close": 296.6,
+      "Volume": 1870,
+      "PricePercentageChange": 0.10
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T13:35:00+05:30",
+      "Open": 296.6,
+      "High": 296.95,
+      "Low": 296.35,
+      "Close": 296.95,
+      "Volume": 541,
+      "PricePercentageChange": 0.12
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T13:40:00+05:30",
+      "Open": 296.95,
+      "High": 297.3,
+      "Low": 296.6,
+      "Close": 296.9,
+      "Volume": 12833,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T13:45:00+05:30",
+      "Open": 296.9,
+      "High": 297.05,
+      "Low": 296.25,
+      "Close": 296.5,
+      "Volume": 12940,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T13:50:00+05:30",
+      "Open": 296.5,
+      "High": 296.5,
+      "Low": 296.1,
+      "Close": 296.1,
+      "Volume": 2689,
+      "PricePercentageChange": -0.14
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T13:55:00+05:30",
+      "Open": 296,
+      "High": 296,
+      "Low": 294.5,
+      "Close": 294.7,
+      "Volume": 10595,
+      "PricePercentageChange": -0.48
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T14:00:00+05:30",
+      "Open": 294.8,
+      "High": 295.25,
+      "Low": 294.6,
+      "Close": 294.65,
+      "Volume": 5180,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T14:05:00+05:30",
+      "Open": 294.65,
+      "High": 294.85,
+      "Low": 294.55,
+      "Close": 294.85,
+      "Volume": 2718,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T14:10:00+05:30",
+      "Open": 294.85,
+      "High": 295,
+      "Low": 294.6,
+      "Close": 294.85,
+      "Volume": 1539,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T14:15:00+05:30",
+      "Open": 294.85,
+      "High": 295.4,
+      "Low": 294.55,
+      "Close": 295.35,
+      "Volume": 17690,
+      "PricePercentageChange": 0.17
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T14:20:00+05:30",
+      "Open": 295.35,
+      "High": 296.25,
+      "Low": 295.2,
+      "Close": 295.75,
+      "Volume": 1203,
+      "PricePercentageChange": 0.14
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T14:25:00+05:30",
+      "Open": 295.75,
+      "High": 297.25,
+      "Low": 295.75,
+      "Close": 296.7,
+      "Volume": 2881,
+      "PricePercentageChange": 0.32
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T14:30:00+05:30",
+      "Open": 296.95,
+      "High": 296.95,
+      "Low": 295.75,
+      "Close": 296.1,
+      "Volume": 7270,
+      "PricePercentageChange": -0.20
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T14:35:00+05:30",
+      "Open": 296.1,
+      "High": 296.15,
+      "Low": 295.6,
+      "Close": 295.65,
+      "Volume": 1646,
+      "PricePercentageChange": -0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T14:40:00+05:30",
+      "Open": 295.65,
+      "High": 295.8,
+      "Low": 295.1,
+      "Close": 295.1,
+      "Volume": 5578,
+      "PricePercentageChange": -0.19
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T14:45:00+05:30",
+      "Open": 295.1,
+      "High": 295.4,
+      "Low": 295.1,
+      "Close": 295.3,
+      "Volume": 2859,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T14:50:00+05:30",
+      "Open": 295.3,
+      "High": 295.5,
+      "Low": 295.2,
+      "Close": 295.2,
+      "Volume": 1258,
+      "PricePercentageChange": -0.03
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T14:55:00+05:30",
+      "Open": 295.2,
+      "High": 296.35,
+      "Low": 295.1,
+      "Close": 296.15,
+      "Volume": 4730,
+      "PricePercentageChange": 0.32
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T15:00:00+05:30",
+      "Open": 296.15,
+      "High": 296.75,
+      "Low": 296.1,
+      "Close": 296.35,
+      "Volume": 1656,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T15:05:00+05:30",
+      "Open": 296.35,
+      "High": 297.2,
+      "Low": 296.05,
+      "Close": 296.8,
+      "Volume": 14475,
+      "PricePercentageChange": 0.15
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T15:10:00+05:30",
+      "Open": 296.45,
+      "High": 296.45,
+      "Low": 295.3,
+      "Close": 296,
+      "Volume": 9015,
+      "PricePercentageChange": -0.27
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T15:15:00+05:30",
+      "Open": 296.2,
+      "High": 298.9,
+      "Low": 295.5,
+      "Close": 297.6,
+      "Volume": 25370,
+      "PricePercentageChange": 0.54
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T15:20:00+05:30",
+      "Open": 297.6,
+      "High": 297.8,
+      "Low": 297.15,
+      "Close": 297.8,
+      "Volume": 9259,
+      "PricePercentageChange": 0.07
+    },
+    {
+      "stockName": "ALL TIME PLASTICS",
+      "TimeStamp": "2025-08-29T15:25:00+05:30",
+      "Open": 297.8,
+      "High": 298.3,
+      "Low": 296.7,
+      "Close": 297,
+      "Volume": 13856,
+      "PricePercentageChange": -0.27
+    }
+  ]
+}

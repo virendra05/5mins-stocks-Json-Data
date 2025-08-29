@@ -1,0 +1,4165 @@
+{
+  "stockName": "C P S SHAPERS",
+  "candles": [
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-02T11:20:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-02T12:25:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-02T12:45:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-02T13:30:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-02T14:30:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-04T13:35:00+05:30",
+      "Open": 725.1,
+      "High": 725.1,
+      "Low": 725.1,
+      "Close": 725.1,
+      "Volume": 0,
+      "PricePercentageChange": -4.81
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-04T13:40:00+05:30",
+      "Open": 725,
+      "High": 725,
+      "Low": 725,
+      "Close": 725,
+      "Volume": 300,
+      "PricePercentageChange": -0.01
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-04T13:45:00+05:30",
+      "Open": 725,
+      "High": 749.95,
+      "Low": 725,
+      "Close": 749.95,
+      "Volume": 300,
+      "PricePercentageChange": 3.33
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-04T13:50:00+05:30",
+      "Open": 722.05,
+      "High": 722.05,
+      "Low": 722.05,
+      "Close": 722.05,
+      "Volume": 300,
+      "PricePercentageChange": -3.86
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-04T13:55:00+05:30",
+      "Open": 722.05,
+      "High": 722.05,
+      "Low": 722.05,
+      "Close": 722.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-04T14:30:00+05:30",
+      "Open": 722.05,
+      "High": 722.05,
+      "Low": 722.05,
+      "Close": 722.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-04T15:10:00+05:30",
+      "Open": 722.05,
+      "High": 722.05,
+      "Low": 722.05,
+      "Close": 722.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-04T15:20:00+05:30",
+      "Open": 722.05,
+      "High": 722.05,
+      "Low": 722.05,
+      "Close": 722.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-04T15:25:00+05:30",
+      "Open": 759.95,
+      "High": 759.95,
+      "Low": 759.95,
+      "Close": 759.95,
+      "Volume": 300,
+      "PricePercentageChange": 4.99
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T09:30:00+05:30",
+      "Open": 779.9,
+      "High": 779.9,
+      "Low": 779.9,
+      "Close": 779.9,
+      "Volume": 0,
+      "PricePercentageChange": 2.56
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T09:50:00+05:30",
+      "Open": 779.9,
+      "High": 779.9,
+      "Low": 779.9,
+      "Close": 779.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T09:55:00+05:30",
+      "Open": 779.9,
+      "High": 779.9,
+      "Low": 779.9,
+      "Close": 779.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T10:00:00+05:30",
+      "Open": 779.9,
+      "High": 779.9,
+      "Low": 779.9,
+      "Close": 779.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T10:05:00+05:30",
+      "Open": 779.9,
+      "High": 779.9,
+      "Low": 779.9,
+      "Close": 779.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T10:15:00+05:30",
+      "Open": 779.9,
+      "High": 779.9,
+      "Low": 779.9,
+      "Close": 779.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T11:00:00+05:30",
+      "Open": 779.9,
+      "High": 779.9,
+      "Low": 779.9,
+      "Close": 779.9,
+      "Volume": 300,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T11:05:00+05:30",
+      "Open": 780,
+      "High": 780,
+      "Low": 780,
+      "Close": 780,
+      "Volume": 300,
+      "PricePercentageChange": 0.01
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T11:10:00+05:30",
+      "Open": 770,
+      "High": 770,
+      "Low": 770,
+      "Close": 770,
+      "Volume": 300,
+      "PricePercentageChange": -1.30
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T11:20:00+05:30",
+      "Open": 770,
+      "High": 770,
+      "Low": 770,
+      "Close": 770,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T11:40:00+05:30",
+      "Open": 770,
+      "High": 770,
+      "Low": 770,
+      "Close": 770,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T12:10:00+05:30",
+      "Open": 770,
+      "High": 770,
+      "Low": 770,
+      "Close": 770,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T12:25:00+05:30",
+      "Open": 770,
+      "High": 770,
+      "Low": 770,
+      "Close": 770,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T12:35:00+05:30",
+      "Open": 750.05,
+      "High": 750.05,
+      "Low": 750.05,
+      "Close": 750.05,
+      "Volume": 300,
+      "PricePercentageChange": -2.66
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T13:30:00+05:30",
+      "Open": 750.05,
+      "High": 750.05,
+      "Low": 750.05,
+      "Close": 750.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T13:40:00+05:30",
+      "Open": 750.05,
+      "High": 750.05,
+      "Low": 750.05,
+      "Close": 750.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T14:20:00+05:30",
+      "Open": 750.05,
+      "High": 750.05,
+      "Low": 750.05,
+      "Close": 750.05,
+      "Volume": 300,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T14:25:00+05:30",
+      "Open": 750.05,
+      "High": 750.05,
+      "Low": 750.05,
+      "Close": 750.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T14:30:00+05:30",
+      "Open": 750.05,
+      "High": 750.05,
+      "Low": 750.05,
+      "Close": 750.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T14:55:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 300,
+      "PricePercentageChange": -0.01
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T15:00:00+05:30",
+      "Open": 750,
+      "High": 755,
+      "Low": 750,
+      "Close": 755,
+      "Volume": 300,
+      "PricePercentageChange": 0.66
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-05T15:25:00+05:30",
+      "Open": 780,
+      "High": 780,
+      "Low": 780,
+      "Close": 780,
+      "Volume": 1800,
+      "PricePercentageChange": 3.21
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-10T12:00:00+05:30",
+      "Open": 794.9,
+      "High": 794.9,
+      "Low": 794.9,
+      "Close": 794.9,
+      "Volume": 0,
+      "PricePercentageChange": 1.87
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-10T12:05:00+05:30",
+      "Open": 794.9,
+      "High": 809,
+      "Low": 794.9,
+      "Close": 809,
+      "Volume": 1500,
+      "PricePercentageChange": 1.74
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-10T12:10:00+05:30",
+      "Open": 809,
+      "High": 809.95,
+      "Low": 809,
+      "Close": 809.95,
+      "Volume": 1500,
+      "PricePercentageChange": 0.12
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-10T12:15:00+05:30",
+      "Open": 809.95,
+      "High": 809.95,
+      "Low": 809.95,
+      "Close": 809.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-10T12:20:00+05:30",
+      "Open": 809.95,
+      "High": 809.95,
+      "Low": 809.95,
+      "Close": 809.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-10T12:25:00+05:30",
+      "Open": 771,
+      "High": 771,
+      "Low": 771,
+      "Close": 771,
+      "Volume": 5400,
+      "PricePercentageChange": -5.05
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-10T12:35:00+05:30",
+      "Open": 771.05,
+      "High": 771.05,
+      "Low": 771.05,
+      "Close": 771.05,
+      "Volume": 600,
+      "PricePercentageChange": 0.01
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-10T12:40:00+05:30",
+      "Open": 771.05,
+      "High": 771.05,
+      "Low": 771.05,
+      "Close": 771.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-10T13:25:00+05:30",
+      "Open": 771.05,
+      "High": 771.05,
+      "Low": 771.05,
+      "Close": 771.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-10T13:50:00+05:30",
+      "Open": 771.05,
+      "High": 771.05,
+      "Low": 771.05,
+      "Close": 771.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-10T14:10:00+05:30",
+      "Open": 771.05,
+      "High": 795,
+      "Low": 771.05,
+      "Close": 795,
+      "Volume": 4200,
+      "PricePercentageChange": 3.01
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-10T14:15:00+05:30",
+      "Open": 795,
+      "High": 809,
+      "Low": 795,
+      "Close": 809,
+      "Volume": 900,
+      "PricePercentageChange": 1.73
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-10T14:20:00+05:30",
+      "Open": 809,
+      "High": 809,
+      "Low": 809,
+      "Close": 809,
+      "Volume": 300,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-10T14:25:00+05:30",
+      "Open": 809,
+      "High": 809,
+      "Low": 809,
+      "Close": 809,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-10T14:30:00+05:30",
+      "Open": 809,
+      "High": 809,
+      "Low": 809,
+      "Close": 809,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-10T14:55:00+05:30",
+      "Open": 809,
+      "High": 809,
+      "Low": 809,
+      "Close": 809,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T09:20:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 4.48
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T09:40:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T10:15:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T10:35:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T10:40:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T11:15:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T11:20:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T11:55:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T12:00:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T12:20:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T12:30:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T12:35:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T13:25:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T13:50:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T13:55:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T14:30:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T14:55:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T15:00:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-11T15:25:00+05:30",
+      "Open": 846.9,
+      "High": 846.9,
+      "Low": 846.9,
+      "Close": 846.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-12T15:20:00+05:30",
+      "Open": 835.05,
+      "High": 835.05,
+      "Low": 835,
+      "Close": 835,
+      "Volume": 300,
+      "PricePercentageChange": -1.43
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-12T15:25:00+05:30",
+      "Open": 835,
+      "High": 835,
+      "Low": 835,
+      "Close": 835,
+      "Volume": 300,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-13T13:30:00+05:30",
+      "Open": 850,
+      "High": 850,
+      "Low": 850,
+      "Close": 850,
+      "Volume": 0,
+      "PricePercentageChange": 1.76
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-13T13:45:00+05:30",
+      "Open": 850,
+      "High": 850,
+      "Low": 850,
+      "Close": 850,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-13T13:50:00+05:30",
+      "Open": 850,
+      "High": 850,
+      "Low": 850,
+      "Close": 850,
+      "Volume": 300,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-13T14:00:00+05:30",
+      "Open": 850,
+      "High": 875,
+      "Low": 850,
+      "Close": 875,
+      "Volume": 900,
+      "PricePercentageChange": 2.86
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-13T14:25:00+05:30",
+      "Open": 875,
+      "High": 875,
+      "Low": 875,
+      "Close": 875,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-13T14:30:00+05:30",
+      "Open": 875,
+      "High": 875,
+      "Low": 875,
+      "Close": 875,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-13T15:25:00+05:30",
+      "Open": 876.75,
+      "High": 876.75,
+      "Low": 876.75,
+      "Close": 876.75,
+      "Volume": 1200,
+      "PricePercentageChange": 0.20
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-16T13:50:00+05:30",
+      "Open": 876.75,
+      "High": 876.75,
+      "Low": 876.75,
+      "Close": 876.75,
+      "Volume": 300,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-16T14:10:00+05:30",
+      "Open": 876.75,
+      "High": 876.75,
+      "Low": 876.75,
+      "Close": 876.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-16T14:30:00+05:30",
+      "Open": 876.75,
+      "High": 876.75,
+      "Low": 876.75,
+      "Close": 876.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-16T15:25:00+05:30",
+      "Open": 876.75,
+      "High": 876.75,
+      "Low": 876.75,
+      "Close": 876.75,
+      "Volume": 300,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-17T10:50:00+05:30",
+      "Open": 834,
+      "High": 835.05,
+      "Low": 834,
+      "Close": 834,
+      "Volume": 0,
+      "PricePercentageChange": -5.13
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-17T10:55:00+05:30",
+      "Open": 834,
+      "High": 834,
+      "Low": 834,
+      "Close": 834,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-17T11:20:00+05:30",
+      "Open": 834,
+      "High": 834,
+      "Low": 834,
+      "Close": 834,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-17T11:40:00+05:30",
+      "Open": 834,
+      "High": 834,
+      "Low": 834,
+      "Close": 834,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-17T11:45:00+05:30",
+      "Open": 834,
+      "High": 834,
+      "Low": 834,
+      "Close": 834,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-17T11:50:00+05:30",
+      "Open": 834,
+      "High": 834,
+      "Low": 834,
+      "Close": 834,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-17T12:00:00+05:30",
+      "Open": 834,
+      "High": 834,
+      "Low": 834,
+      "Close": 834,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-17T12:05:00+05:30",
+      "Open": 834,
+      "High": 834,
+      "Low": 834,
+      "Close": 834,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-17T12:25:00+05:30",
+      "Open": 834,
+      "High": 834,
+      "Low": 834,
+      "Close": 834,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-17T13:25:00+05:30",
+      "Open": 834,
+      "High": 834,
+      "Low": 834,
+      "Close": 834,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-17T14:30:00+05:30",
+      "Open": 834,
+      "High": 834,
+      "Low": 834,
+      "Close": 834,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-17T15:05:00+05:30",
+      "Open": 834,
+      "High": 834,
+      "Low": 834,
+      "Close": 834,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-17T15:15:00+05:30",
+      "Open": 834,
+      "High": 834,
+      "Low": 834,
+      "Close": 834,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-17T15:20:00+05:30",
+      "Open": 834,
+      "High": 834,
+      "Low": 834,
+      "Close": 834,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-17T15:25:00+05:30",
+      "Open": 834,
+      "High": 880,
+      "Low": 834,
+      "Close": 880,
+      "Volume": 300,
+      "PricePercentageChange": 5.23
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-25T12:40:00+05:30",
+      "Open": 836,
+      "High": 836,
+      "Low": 836,
+      "Close": 836,
+      "Volume": 300,
+      "PricePercentageChange": -5.26
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-25T13:20:00+05:30",
+      "Open": 836,
+      "High": 836,
+      "Low": 836,
+      "Close": 836,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-25T13:25:00+05:30",
+      "Open": 836,
+      "High": 836,
+      "Low": 836,
+      "Close": 836,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-25T14:30:00+05:30",
+      "Open": 836,
+      "High": 836,
+      "Low": 836,
+      "Close": 836,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-26T10:05:00+05:30",
+      "Open": 795.25,
+      "High": 795.25,
+      "Low": 795.25,
+      "Close": 795.25,
+      "Volume": 0,
+      "PricePercentageChange": -5.12
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-26T10:15:00+05:30",
+      "Open": 795.25,
+      "High": 795.25,
+      "Low": 795.25,
+      "Close": 795.25,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-26T10:25:00+05:30",
+      "Open": 795.25,
+      "High": 795.25,
+      "Low": 795.25,
+      "Close": 795.25,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-26T11:00:00+05:30",
+      "Open": 795.25,
+      "High": 795.25,
+      "Low": 795.25,
+      "Close": 795.25,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-26T11:15:00+05:30",
+      "Open": 795.25,
+      "High": 795.25,
+      "Low": 795.25,
+      "Close": 795.25,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-26T11:30:00+05:30",
+      "Open": 795.25,
+      "High": 795.25,
+      "Low": 795.25,
+      "Close": 795.25,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-26T11:35:00+05:30",
+      "Open": 795.25,
+      "High": 795.25,
+      "Low": 795.25,
+      "Close": 795.25,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-26T12:20:00+05:30",
+      "Open": 795.25,
+      "High": 795.25,
+      "Low": 795.25,
+      "Close": 795.25,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-26T13:10:00+05:30",
+      "Open": 795.25,
+      "High": 795.25,
+      "Low": 795.25,
+      "Close": 795.25,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-26T13:25:00+05:30",
+      "Open": 795.25,
+      "High": 795.25,
+      "Low": 795.25,
+      "Close": 795.25,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-26T14:30:00+05:30",
+      "Open": 795.25,
+      "High": 795.25,
+      "Low": 795.25,
+      "Close": 795.25,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-27T15:15:00+05:30",
+      "Open": 769,
+      "High": 769,
+      "Low": 769,
+      "Close": 769,
+      "Volume": 0,
+      "PricePercentageChange": -3.41
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-30T09:35:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": -2.53
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-30T10:10:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-30T10:15:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-30T10:20:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-30T10:50:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-30T11:05:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-30T11:10:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-30T11:20:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-30T11:40:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-30T12:25:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-30T13:25:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-30T13:30:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-30T14:30:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-06-30T14:50:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-01T09:30:00+05:30",
+      "Open": 720.1,
+      "High": 720.1,
+      "Low": 720.1,
+      "Close": 720.1,
+      "Volume": 0,
+      "PricePercentageChange": -4.15
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-01T09:35:00+05:30",
+      "Open": 720.1,
+      "High": 720.1,
+      "Low": 720.1,
+      "Close": 720.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-01T09:40:00+05:30",
+      "Open": 720.1,
+      "High": 720.1,
+      "Low": 720.1,
+      "Close": 720.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-01T09:50:00+05:30",
+      "Open": 720.1,
+      "High": 720.1,
+      "Low": 720.1,
+      "Close": 720.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-01T09:55:00+05:30",
+      "Open": 720.1,
+      "High": 720.1,
+      "Low": 720.1,
+      "Close": 720.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-01T10:15:00+05:30",
+      "Open": 720.1,
+      "High": 720.1,
+      "Low": 720.1,
+      "Close": 720.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-01T10:40:00+05:30",
+      "Open": 720.1,
+      "High": 720.1,
+      "Low": 720.1,
+      "Close": 720.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-01T10:45:00+05:30",
+      "Open": 720.1,
+      "High": 720.1,
+      "Low": 720.1,
+      "Close": 720.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-01T11:00:00+05:30",
+      "Open": 720.1,
+      "High": 720.1,
+      "Low": 720.1,
+      "Close": 720.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-01T11:05:00+05:30",
+      "Open": 720.1,
+      "High": 720.1,
+      "Low": 720.1,
+      "Close": 720.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-01T11:20:00+05:30",
+      "Open": 720.1,
+      "High": 720.1,
+      "Low": 720.1,
+      "Close": 720.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-01T12:25:00+05:30",
+      "Open": 720.1,
+      "High": 720.1,
+      "Low": 720.1,
+      "Close": 720.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-01T13:15:00+05:30",
+      "Open": 720.1,
+      "High": 720.1,
+      "Low": 720.1,
+      "Close": 720.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-01T13:25:00+05:30",
+      "Open": 720.1,
+      "High": 720.1,
+      "Low": 720.1,
+      "Close": 720.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-01T14:30:00+05:30",
+      "Open": 720.1,
+      "High": 720.1,
+      "Low": 720.1,
+      "Close": 720.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-01T14:35:00+05:30",
+      "Open": 730,
+      "High": 730,
+      "Low": 730,
+      "Close": 730,
+      "Volume": 300,
+      "PricePercentageChange": 1.36
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T09:15:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 2.67
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T09:35:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T09:40:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T10:15:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T10:20:00+05:30",
+      "Open": 730,
+      "High": 730,
+      "Low": 730,
+      "Close": 730,
+      "Volume": 300,
+      "PricePercentageChange": -2.74
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T10:25:00+05:30",
+      "Open": 730,
+      "High": 730,
+      "Low": 730,
+      "Close": 730,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T11:20:00+05:30",
+      "Open": 730,
+      "High": 730,
+      "Low": 711,
+      "Close": 711,
+      "Volume": 300,
+      "PricePercentageChange": -2.67
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T11:25:00+05:30",
+      "Open": 711,
+      "High": 711,
+      "Low": 710.05,
+      "Close": 710.05,
+      "Volume": 1200,
+      "PricePercentageChange": -0.13
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T11:30:00+05:30",
+      "Open": 693.5,
+      "High": 693.5,
+      "Low": 693.5,
+      "Close": 693.5,
+      "Volume": 300,
+      "PricePercentageChange": -2.39
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T11:35:00+05:30",
+      "Open": 693.5,
+      "High": 710,
+      "Low": 693.5,
+      "Close": 710,
+      "Volume": 300,
+      "PricePercentageChange": 2.32
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T11:40:00+05:30",
+      "Open": 710,
+      "High": 730,
+      "Low": 710,
+      "Close": 710,
+      "Volume": 1200,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T11:45:00+05:30",
+      "Open": 710,
+      "High": 749.95,
+      "Low": 710,
+      "Close": 749.95,
+      "Volume": 1200,
+      "PricePercentageChange": 5.33
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T11:50:00+05:30",
+      "Open": 740,
+      "High": 740,
+      "Low": 740,
+      "Close": 740,
+      "Volume": 300,
+      "PricePercentageChange": -1.34
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T11:55:00+05:30",
+      "Open": 740,
+      "High": 740,
+      "Low": 740,
+      "Close": 740,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T12:15:00+05:30",
+      "Open": 740,
+      "High": 740,
+      "Low": 740,
+      "Close": 740,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T12:20:00+05:30",
+      "Open": 738,
+      "High": 738,
+      "Low": 738,
+      "Close": 738,
+      "Volume": 300,
+      "PricePercentageChange": -0.27
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T12:25:00+05:30",
+      "Open": 738,
+      "High": 738,
+      "Low": 738,
+      "Close": 738,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T12:30:00+05:30",
+      "Open": 738,
+      "High": 738,
+      "Low": 714.1,
+      "Close": 714.1,
+      "Volume": 1200,
+      "PricePercentageChange": -3.35
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T12:35:00+05:30",
+      "Open": 715,
+      "High": 715,
+      "Low": 715,
+      "Close": 715,
+      "Volume": 300,
+      "PricePercentageChange": 0.13
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T12:40:00+05:30",
+      "Open": 715,
+      "High": 715,
+      "Low": 715,
+      "Close": 715,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T12:45:00+05:30",
+      "Open": 715,
+      "High": 715,
+      "Low": 715,
+      "Close": 715,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T13:00:00+05:30",
+      "Open": 715,
+      "High": 715,
+      "Low": 715,
+      "Close": 715,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T13:05:00+05:30",
+      "Open": 715,
+      "High": 727.9,
+      "Low": 715,
+      "Close": 715.05,
+      "Volume": 600,
+      "PricePercentageChange": 0.01
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T13:10:00+05:30",
+      "Open": 715.05,
+      "High": 715.05,
+      "Low": 715.05,
+      "Close": 715.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T13:15:00+05:30",
+      "Open": 715.05,
+      "High": 715.05,
+      "Low": 715.05,
+      "Close": 715.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T13:20:00+05:30",
+      "Open": 715.05,
+      "High": 715.05,
+      "Low": 715.05,
+      "Close": 715.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T13:30:00+05:30",
+      "Open": 715.05,
+      "High": 720,
+      "Low": 715.05,
+      "Close": 720,
+      "Volume": 900,
+      "PricePercentageChange": 0.69
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T13:35:00+05:30",
+      "Open": 720,
+      "High": 720,
+      "Low": 720,
+      "Close": 720,
+      "Volume": 600,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T13:40:00+05:30",
+      "Open": 720,
+      "High": 720,
+      "Low": 720,
+      "Close": 720,
+      "Volume": 600,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T13:45:00+05:30",
+      "Open": 720,
+      "High": 720,
+      "Low": 720,
+      "Close": 720,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T13:55:00+05:30",
+      "Open": 720,
+      "High": 722,
+      "Low": 720,
+      "Close": 722,
+      "Volume": 8400,
+      "PricePercentageChange": 0.28
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T14:00:00+05:30",
+      "Open": 722,
+      "High": 722,
+      "Low": 722,
+      "Close": 722,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T14:25:00+05:30",
+      "Open": 765,
+      "High": 765,
+      "Low": 765,
+      "Close": 765,
+      "Volume": 300,
+      "PricePercentageChange": 5.62
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T14:30:00+05:30",
+      "Open": 765,
+      "High": 765,
+      "Low": 765,
+      "Close": 765,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T14:40:00+05:30",
+      "Open": 765,
+      "High": 765,
+      "Low": 765,
+      "Close": 765,
+      "Volume": 300,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T14:50:00+05:30",
+      "Open": 765,
+      "High": 765,
+      "Low": 765,
+      "Close": 765,
+      "Volume": 300,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T15:15:00+05:30",
+      "Open": 765,
+      "High": 765,
+      "Low": 765,
+      "Close": 765,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T15:20:00+05:30",
+      "Open": 765,
+      "High": 765,
+      "Low": 723.1,
+      "Close": 723.1,
+      "Volume": 300,
+      "PricePercentageChange": -5.79
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-03T15:25:00+05:30",
+      "Open": 764.95,
+      "High": 764.95,
+      "Low": 764.95,
+      "Close": 764.95,
+      "Volume": 300,
+      "PricePercentageChange": 5.47
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T10:35:00+05:30",
+      "Open": 765,
+      "High": 765,
+      "Low": 765,
+      "Close": 765,
+      "Volume": 0,
+      "PricePercentageChange": 0.01
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T10:40:00+05:30",
+      "Open": 764.95,
+      "High": 764.95,
+      "Low": 764.95,
+      "Close": 764.95,
+      "Volume": 300,
+      "PricePercentageChange": -0.01
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T10:50:00+05:30",
+      "Open": 764.95,
+      "High": 764.95,
+      "Low": 764.95,
+      "Close": 764.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T10:55:00+05:30",
+      "Open": 764.95,
+      "High": 764.95,
+      "Low": 764.95,
+      "Close": 764.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T11:00:00+05:30",
+      "Open": 764.95,
+      "High": 764.95,
+      "Low": 764.95,
+      "Close": 764.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T11:20:00+05:30",
+      "Open": 764.95,
+      "High": 764.95,
+      "Low": 764.95,
+      "Close": 764.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T11:30:00+05:30",
+      "Open": 764.95,
+      "High": 764.95,
+      "Low": 764.95,
+      "Close": 764.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T12:25:00+05:30",
+      "Open": 764.95,
+      "High": 764.95,
+      "Low": 764.95,
+      "Close": 764.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T12:35:00+05:30",
+      "Open": 764.95,
+      "High": 764.95,
+      "Low": 764.95,
+      "Close": 764.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T13:05:00+05:30",
+      "Open": 764.95,
+      "High": 764.95,
+      "Low": 764.95,
+      "Close": 764.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T13:15:00+05:30",
+      "Open": 764.8,
+      "High": 764.8,
+      "Low": 764.8,
+      "Close": 764.8,
+      "Volume": 300,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T13:25:00+05:30",
+      "Open": 764.8,
+      "High": 764.8,
+      "Low": 764.8,
+      "Close": 764.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T13:45:00+05:30",
+      "Open": 764.8,
+      "High": 764.8,
+      "Low": 764.8,
+      "Close": 764.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T14:15:00+05:30",
+      "Open": 764.8,
+      "High": 764.8,
+      "Low": 764.8,
+      "Close": 764.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T14:30:00+05:30",
+      "Open": 764.8,
+      "High": 764.8,
+      "Low": 764.8,
+      "Close": 764.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T14:45:00+05:30",
+      "Open": 764.8,
+      "High": 764.8,
+      "Low": 764.8,
+      "Close": 764.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T15:05:00+05:30",
+      "Open": 764.8,
+      "High": 764.8,
+      "Low": 764.8,
+      "Close": 764.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T15:10:00+05:30",
+      "Open": 764.8,
+      "High": 764.8,
+      "Low": 764.8,
+      "Close": 764.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T15:15:00+05:30",
+      "Open": 764.8,
+      "High": 764.8,
+      "Low": 764.8,
+      "Close": 764.8,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T15:20:00+05:30",
+      "Open": 764.8,
+      "High": 764.8,
+      "Low": 764,
+      "Close": 764,
+      "Volume": 300,
+      "PricePercentageChange": -0.10
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-04T15:25:00+05:30",
+      "Open": 764,
+      "High": 764,
+      "Low": 764,
+      "Close": 764,
+      "Volume": 300,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-08T15:15:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": -0.53
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-08T15:20:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-10T09:55:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-10T10:15:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-10T10:25:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-10T10:50:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-10T11:00:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-10T11:20:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-10T11:40:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-10T12:10:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-10T12:15:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-10T12:25:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-10T13:25:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-10T13:55:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-10T14:10:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-10T14:30:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-10T15:25:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-14T12:15:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-14T12:50:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 760,
+      "Close": 760,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-14T13:10:00+05:30",
+      "Open": 760,
+      "High": 760,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 300,
+      "PricePercentageChange": -1.33
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-14T13:55:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-14T14:00:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-14T14:40:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-14T14:55:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-14T15:25:00+05:30",
+      "Open": 726,
+      "High": 726,
+      "Low": 726,
+      "Close": 726,
+      "Volume": 1200,
+      "PricePercentageChange": -3.31
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T09:15:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": -3.71
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T09:20:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T09:25:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T09:30:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T09:40:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T09:45:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T10:15:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T10:25:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T10:30:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T10:50:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T10:55:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T11:20:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T11:25:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T11:30:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T11:40:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T11:45:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T12:05:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T12:10:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T12:15:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T12:20:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T13:20:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T13:25:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T13:35:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T14:30:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T14:45:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-15T14:50:00+05:30",
+      "Open": 700.05,
+      "High": 700.05,
+      "Low": 700.05,
+      "Close": 700.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-16T15:00:00+05:30",
+      "Open": 735.05,
+      "High": 735.05,
+      "Low": 735,
+      "Close": 735.05,
+      "Volume": 0,
+      "PricePercentageChange": 4.76
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-16T15:05:00+05:30",
+      "Open": 735.05,
+      "High": 735.05,
+      "Low": 735.05,
+      "Close": 735.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-17T15:25:00+05:30",
+      "Open": 771,
+      "High": 771,
+      "Low": 771,
+      "Close": 771,
+      "Volume": 0,
+      "PricePercentageChange": 4.66
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T11:20:00+05:30",
+      "Open": 745,
+      "High": 745,
+      "Low": 745,
+      "Close": 745,
+      "Volume": 0,
+      "PricePercentageChange": -3.49
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T11:25:00+05:30",
+      "Open": 745,
+      "High": 745,
+      "Low": 745,
+      "Close": 745,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T11:30:00+05:30",
+      "Open": 745,
+      "High": 745,
+      "Low": 745,
+      "Close": 745,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T11:40:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 300,
+      "PricePercentageChange": -1.71
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T11:45:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T11:50:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T12:20:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T13:15:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 300,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T13:20:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 300,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T13:25:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T13:30:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T13:35:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T13:40:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T13:45:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T13:50:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T13:55:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T14:00:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T14:10:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T14:30:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T14:40:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-22T15:00:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-23T12:55:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-23T13:00:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-23T13:25:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-23T14:30:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-23T15:10:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-23T15:20:00+05:30",
+      "Open": 732.45,
+      "High": 732.45,
+      "Low": 732.45,
+      "Close": 732.45,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-29T14:20:00+05:30",
+      "Open": 725,
+      "High": 725,
+      "Low": 725,
+      "Close": 725,
+      "Volume": 0,
+      "PricePercentageChange": -1.03
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-29T14:30:00+05:30",
+      "Open": 725,
+      "High": 725,
+      "Low": 725,
+      "Close": 725,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-29T14:50:00+05:30",
+      "Open": 725,
+      "High": 725,
+      "Low": 725,
+      "Close": 725,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-29T15:20:00+05:30",
+      "Open": 695.85,
+      "High": 695.85,
+      "Low": 695.85,
+      "Close": 695.85,
+      "Volume": 900,
+      "PricePercentageChange": -4.19
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-30T13:30:00+05:30",
+      "Open": 697.6,
+      "High": 697.6,
+      "Low": 697.6,
+      "Close": 697.6,
+      "Volume": 0,
+      "PricePercentageChange": 0.25
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-30T13:50:00+05:30",
+      "Open": 697.6,
+      "High": 697.6,
+      "Low": 697.6,
+      "Close": 697.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-30T14:30:00+05:30",
+      "Open": 697.6,
+      "High": 697.6,
+      "Low": 697.6,
+      "Close": 697.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-30T14:40:00+05:30",
+      "Open": 697.6,
+      "High": 697.6,
+      "Low": 697.6,
+      "Close": 697.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-30T14:55:00+05:30",
+      "Open": 697.6,
+      "High": 697.6,
+      "Low": 697.6,
+      "Close": 697.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-30T15:15:00+05:30",
+      "Open": 697.6,
+      "High": 697.6,
+      "Low": 697.6,
+      "Close": 697.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-30T15:25:00+05:30",
+      "Open": 697.6,
+      "High": 697.6,
+      "Low": 697.6,
+      "Close": 697.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T10:00:00+05:30",
+      "Open": 701,
+      "High": 701,
+      "Low": 701,
+      "Close": 701,
+      "Volume": 2700,
+      "PricePercentageChange": 0.49
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T10:10:00+05:30",
+      "Open": 701,
+      "High": 701,
+      "Low": 701,
+      "Close": 701,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T10:15:00+05:30",
+      "Open": 701,
+      "High": 701,
+      "Low": 701,
+      "Close": 701,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T11:15:00+05:30",
+      "Open": 701,
+      "High": 701,
+      "Low": 701,
+      "Close": 701,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T12:20:00+05:30",
+      "Open": 701,
+      "High": 701,
+      "Low": 701,
+      "Close": 701,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T12:35:00+05:30",
+      "Open": 701,
+      "High": 701,
+      "Low": 675,
+      "Close": 675,
+      "Volume": 600,
+      "PricePercentageChange": -3.85
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T12:40:00+05:30",
+      "Open": 675,
+      "High": 675,
+      "Low": 666,
+      "Close": 666,
+      "Volume": 300,
+      "PricePercentageChange": -1.35
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T12:45:00+05:30",
+      "Open": 666,
+      "High": 666,
+      "Low": 666,
+      "Close": 666,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T12:50:00+05:30",
+      "Open": 666,
+      "High": 666,
+      "Low": 666,
+      "Close": 666,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T12:55:00+05:30",
+      "Open": 666,
+      "High": 666,
+      "Low": 666,
+      "Close": 666,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T13:05:00+05:30",
+      "Open": 666,
+      "High": 666,
+      "Low": 666,
+      "Close": 666,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T13:25:00+05:30",
+      "Open": 666,
+      "High": 666,
+      "Low": 666,
+      "Close": 666,
+      "Volume": 300,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T13:40:00+05:30",
+      "Open": 666,
+      "High": 666,
+      "Low": 666,
+      "Close": 666,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T13:50:00+05:30",
+      "Open": 666,
+      "High": 666,
+      "Low": 666,
+      "Close": 666,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T14:05:00+05:30",
+      "Open": 666,
+      "High": 666,
+      "Low": 666,
+      "Close": 666,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T14:30:00+05:30",
+      "Open": 666,
+      "High": 666,
+      "Low": 666,
+      "Close": 666,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T14:35:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 300,
+      "PricePercentageChange": -0.06
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T14:40:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T14:45:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T14:50:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T14:55:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T15:00:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T15:05:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T15:15:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-07-31T15:20:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-01T10:10:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-01T10:15:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-01T10:20:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-01T10:50:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-01T11:15:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-01T12:20:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-01T12:45:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-01T13:25:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-01T14:30:00+05:30",
+      "Open": 665.6,
+      "High": 665.6,
+      "Low": 665.6,
+      "Close": 665.6,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-01T14:40:00+05:30",
+      "Open": 665.6,
+      "High": 679,
+      "Low": 665.6,
+      "Close": 679,
+      "Volume": 300,
+      "PricePercentageChange": 1.97
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-01T15:15:00+05:30",
+      "Open": 679,
+      "High": 679,
+      "Low": 679,
+      "Close": 679,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-01T15:20:00+05:30",
+      "Open": 679,
+      "High": 679,
+      "Low": 679,
+      "Close": 679,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-01T15:25:00+05:30",
+      "Open": 679,
+      "High": 679,
+      "Low": 679,
+      "Close": 679,
+      "Volume": 1200,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-06T09:15:00+05:30",
+      "Open": 684.95,
+      "High": 684.95,
+      "Low": 684.95,
+      "Close": 684.95,
+      "Volume": 0,
+      "PricePercentageChange": 0.87
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-06T09:35:00+05:30",
+      "Open": 684.95,
+      "High": 684.95,
+      "Low": 684.95,
+      "Close": 684.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-06T09:40:00+05:30",
+      "Open": 684.95,
+      "High": 684.95,
+      "Low": 684.95,
+      "Close": 684.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-06T09:45:00+05:30",
+      "Open": 684.95,
+      "High": 684.95,
+      "Low": 684.95,
+      "Close": 684.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-06T09:50:00+05:30",
+      "Open": 684.95,
+      "High": 684.95,
+      "Low": 684.95,
+      "Close": 684.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-06T09:55:00+05:30",
+      "Open": 684.95,
+      "High": 684.95,
+      "Low": 684.95,
+      "Close": 684.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-06T10:15:00+05:30",
+      "Open": 684.95,
+      "High": 684.95,
+      "Low": 684.95,
+      "Close": 684.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-06T11:20:00+05:30",
+      "Open": 684.95,
+      "High": 684.95,
+      "Low": 684.95,
+      "Close": 684.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-06T12:20:00+05:30",
+      "Open": 684.95,
+      "High": 684.95,
+      "Low": 684.95,
+      "Close": 684.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-06T13:25:00+05:30",
+      "Open": 684.95,
+      "High": 684.95,
+      "Low": 684.95,
+      "Close": 684.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-06T14:15:00+05:30",
+      "Open": 684.95,
+      "High": 684.95,
+      "Low": 684.95,
+      "Close": 684.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-06T14:30:00+05:30",
+      "Open": 684.95,
+      "High": 684.95,
+      "Low": 684.95,
+      "Close": 684.95,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-08T13:45:00+05:30",
+      "Open": 674,
+      "High": 674,
+      "Low": 674,
+      "Close": 674,
+      "Volume": 0,
+      "PricePercentageChange": -1.62
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-08T14:30:00+05:30",
+      "Open": 674,
+      "High": 674,
+      "Low": 674,
+      "Close": 674,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-08T15:15:00+05:30",
+      "Open": 674,
+      "High": 674,
+      "Low": 674,
+      "Close": 674,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-11T09:40:00+05:30",
+      "Open": 674,
+      "High": 674,
+      "Low": 674,
+      "Close": 674,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-11T10:15:00+05:30",
+      "Open": 674,
+      "High": 674,
+      "Low": 674,
+      "Close": 674,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-11T11:20:00+05:30",
+      "Open": 674,
+      "High": 674,
+      "Low": 674,
+      "Close": 674,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-11T12:25:00+05:30",
+      "Open": 674,
+      "High": 674,
+      "Low": 674,
+      "Close": 674,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-11T13:25:00+05:30",
+      "Open": 674,
+      "High": 674,
+      "Low": 674,
+      "Close": 674,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-11T14:30:00+05:30",
+      "Open": 674,
+      "High": 674,
+      "Low": 674,
+      "Close": 674,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-12T14:50:00+05:30",
+      "Open": 660,
+      "High": 660,
+      "Low": 660,
+      "Close": 660,
+      "Volume": 0,
+      "PricePercentageChange": -2.12
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-12T15:10:00+05:30",
+      "Open": 660,
+      "High": 660,
+      "Low": 660,
+      "Close": 660,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-12T15:15:00+05:30",
+      "Open": 660,
+      "High": 660,
+      "Low": 660,
+      "Close": 660,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-18T10:35:00+05:30",
+      "Open": 683.95,
+      "High": 693,
+      "Low": 683.95,
+      "Close": 693,
+      "Volume": 2100,
+      "PricePercentageChange": 4.76
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-18T10:40:00+05:30",
+      "Open": 693,
+      "High": 693,
+      "Low": 693,
+      "Close": 693,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-18T10:45:00+05:30",
+      "Open": 693,
+      "High": 693,
+      "Low": 693,
+      "Close": 693,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-18T11:20:00+05:30",
+      "Open": 693,
+      "High": 693,
+      "Low": 693,
+      "Close": 693,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-18T11:40:00+05:30",
+      "Open": 693,
+      "High": 693,
+      "Low": 693,
+      "Close": 693,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-18T12:25:00+05:30",
+      "Open": 693,
+      "High": 693,
+      "Low": 693,
+      "Close": 693,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-18T13:05:00+05:30",
+      "Open": 693,
+      "High": 693,
+      "Low": 693,
+      "Close": 693,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-18T13:30:00+05:30",
+      "Open": 693,
+      "High": 693,
+      "Low": 693,
+      "Close": 693,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-18T14:35:00+05:30",
+      "Open": 693,
+      "High": 693,
+      "Low": 693,
+      "Close": 693,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-18T15:15:00+05:30",
+      "Open": 693,
+      "High": 693,
+      "Low": 693,
+      "Close": 693,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-18T15:25:00+05:30",
+      "Open": 693,
+      "High": 693,
+      "Low": 693,
+      "Close": 693,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-20T13:35:00+05:30",
+      "Open": 709,
+      "High": 727,
+      "Low": 708,
+      "Close": 727,
+      "Volume": 600,
+      "PricePercentageChange": 4.68
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-20T13:45:00+05:30",
+      "Open": 727,
+      "High": 727.65,
+      "Low": 727,
+      "Close": 727.65,
+      "Volume": 300,
+      "PricePercentageChange": 0.09
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-20T13:50:00+05:30",
+      "Open": 727.65,
+      "High": 727.65,
+      "Low": 727.65,
+      "Close": 727.65,
+      "Volume": 300,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-20T13:55:00+05:30",
+      "Open": 727.65,
+      "High": 727.65,
+      "Low": 727.65,
+      "Close": 727.65,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-20T14:25:00+05:30",
+      "Open": 727.65,
+      "High": 727.65,
+      "Low": 727.65,
+      "Close": 727.65,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-20T14:30:00+05:30",
+      "Open": 727.65,
+      "High": 727.65,
+      "Low": 727.65,
+      "Close": 727.65,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-20T14:40:00+05:30",
+      "Open": 727,
+      "High": 727,
+      "Low": 727,
+      "Close": 727,
+      "Volume": 600,
+      "PricePercentageChange": -0.09
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-20T14:50:00+05:30",
+      "Open": 727,
+      "High": 727,
+      "Low": 727,
+      "Close": 727,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-20T14:55:00+05:30",
+      "Open": 727,
+      "High": 727,
+      "Low": 727,
+      "Close": 727,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-20T15:00:00+05:30",
+      "Open": 727,
+      "High": 727,
+      "Low": 727,
+      "Close": 727,
+      "Volume": 300,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-20T15:05:00+05:30",
+      "Open": 727,
+      "High": 727,
+      "Low": 727,
+      "Close": 727,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-20T15:10:00+05:30",
+      "Open": 727,
+      "High": 727,
+      "Low": 727,
+      "Close": 727,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-20T15:15:00+05:30",
+      "Open": 727,
+      "High": 727,
+      "Low": 727,
+      "Close": 727,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T09:40:00+05:30",
+      "Open": 760,
+      "High": 763.35,
+      "Low": 760,
+      "Close": 763.35,
+      "Volume": 600,
+      "PricePercentageChange": 4.76
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T09:45:00+05:30",
+      "Open": 763.35,
+      "High": 763.35,
+      "Low": 763.35,
+      "Close": 763.35,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T09:50:00+05:30",
+      "Open": 730.1,
+      "High": 730.1,
+      "Low": 730.1,
+      "Close": 730.1,
+      "Volume": 600,
+      "PricePercentageChange": -4.55
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T09:55:00+05:30",
+      "Open": 730.1,
+      "High": 730.1,
+      "Low": 730.1,
+      "Close": 730.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T10:15:00+05:30",
+      "Open": 730.1,
+      "High": 730.1,
+      "Low": 730.1,
+      "Close": 730.1,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T10:25:00+05:30",
+      "Open": 730.1,
+      "High": 750,
+      "Low": 730.1,
+      "Close": 750,
+      "Volume": 300,
+      "PricePercentageChange": 2.65
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T10:50:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T11:00:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T11:05:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T11:15:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T11:20:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T12:05:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T12:10:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T12:25:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T12:40:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T13:25:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T13:40:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T14:30:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-26T15:25:00+05:30",
+      "Open": 750,
+      "High": 750,
+      "Low": 750,
+      "Close": 750,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-28T12:40:00+05:30",
+      "Open": 724,
+      "High": 724,
+      "Low": 724,
+      "Close": 724,
+      "Volume": 0,
+      "PricePercentageChange": -3.59
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-28T12:45:00+05:30",
+      "Open": 724,
+      "High": 724,
+      "Low": 724,
+      "Close": 724,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-28T13:05:00+05:30",
+      "Open": 724,
+      "High": 724,
+      "Low": 724,
+      "Close": 724,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-28T13:10:00+05:30",
+      "Open": 724,
+      "High": 724,
+      "Low": 724,
+      "Close": 724,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-28T13:25:00+05:30",
+      "Open": 724,
+      "High": 724,
+      "Low": 724,
+      "Close": 724,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-28T13:35:00+05:30",
+      "Open": 724,
+      "High": 724,
+      "Low": 720,
+      "Close": 720,
+      "Volume": 900,
+      "PricePercentageChange": -0.56
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-28T13:40:00+05:30",
+      "Open": 720,
+      "High": 720,
+      "Low": 720,
+      "Close": 720,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-28T13:45:00+05:30",
+      "Open": 720,
+      "High": 720,
+      "Low": 720,
+      "Close": 720,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-28T13:50:00+05:30",
+      "Open": 720,
+      "High": 720,
+      "Low": 720,
+      "Close": 720,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-28T14:00:00+05:30",
+      "Open": 720,
+      "High": 720,
+      "Low": 720,
+      "Close": 720,
+      "Volume": 300,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-28T14:25:00+05:30",
+      "Open": 720,
+      "High": 720,
+      "Low": 720,
+      "Close": 720,
+      "Volume": 6600,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-28T14:30:00+05:30",
+      "Open": 720,
+      "High": 720,
+      "Low": 720,
+      "Close": 720,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-28T14:35:00+05:30",
+      "Open": 720,
+      "High": 720,
+      "Low": 720,
+      "Close": 720,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "C P S SHAPERS",
+      "TimeStamp": "2025-08-28T14:50:00+05:30",
+      "Open": 720,
+      "High": 720,
+      "Low": 720,
+      "Close": 720,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    }
+  ]
+}

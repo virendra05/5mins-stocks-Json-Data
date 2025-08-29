@@ -1,0 +1,1185 @@
+{
+  "stockName": "FOCE INDIA",
+  "candles": [
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-02T15:05:00+05:30",
+      "Open": 1633.05,
+      "High": 1633.05,
+      "Low": 1633.05,
+      "Close": 1633.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-02T15:10:00+05:30",
+      "Open": 1710,
+      "High": 1710,
+      "Low": 1710,
+      "Close": 1710,
+      "Volume": 100,
+      "PricePercentageChange": 4.50
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-02T15:20:00+05:30",
+      "Open": 1710,
+      "High": 1710,
+      "Low": 1710,
+      "Close": 1710,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-02T15:25:00+05:30",
+      "Open": 1710,
+      "High": 1710,
+      "Low": 1710,
+      "Close": 1710,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-03T11:05:00+05:30",
+      "Open": 1625,
+      "High": 1625,
+      "Low": 1625,
+      "Close": 1625,
+      "Volume": 0,
+      "PricePercentageChange": -5.23
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-03T11:15:00+05:30",
+      "Open": 1625,
+      "High": 1625,
+      "Low": 1625,
+      "Close": 1625,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-03T12:15:00+05:30",
+      "Open": 1625,
+      "High": 1625,
+      "Low": 1625,
+      "Close": 1625,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-03T12:20:00+05:30",
+      "Open": 1625,
+      "High": 1625,
+      "Low": 1625,
+      "Close": 1625,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-03T12:45:00+05:30",
+      "Open": 1625,
+      "High": 1625,
+      "Low": 1625,
+      "Close": 1625,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-03T12:50:00+05:30",
+      "Open": 1625,
+      "High": 1625,
+      "Low": 1625,
+      "Close": 1625,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-03T13:25:00+05:30",
+      "Open": 1625,
+      "High": 1625,
+      "Low": 1625,
+      "Close": 1625,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-03T14:25:00+05:30",
+      "Open": 1625,
+      "High": 1625,
+      "Low": 1625,
+      "Close": 1625,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-03T14:55:00+05:30",
+      "Open": 1625,
+      "High": 1625,
+      "Low": 1625,
+      "Close": 1625,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-03T15:00:00+05:30",
+      "Open": 1625,
+      "High": 1625,
+      "Low": 1625,
+      "Close": 1625,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-03T15:25:00+05:30",
+      "Open": 1625,
+      "High": 1625,
+      "Low": 1625,
+      "Close": 1625,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T09:45:00+05:30",
+      "Open": 1543.75,
+      "High": 1543.75,
+      "Low": 1543.75,
+      "Close": 1543.75,
+      "Volume": 0,
+      "PricePercentageChange": -5.26
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T09:50:00+05:30",
+      "Open": 1543.75,
+      "High": 1543.75,
+      "Low": 1543.75,
+      "Close": 1543.75,
+      "Volume": 100,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T09:55:00+05:30",
+      "Open": 1543.75,
+      "High": 1543.75,
+      "Low": 1543.75,
+      "Close": 1543.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T10:05:00+05:30",
+      "Open": 1543.75,
+      "High": 1543.75,
+      "Low": 1543.75,
+      "Close": 1543.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T10:25:00+05:30",
+      "Open": 1543.75,
+      "High": 1543.75,
+      "Low": 1543.75,
+      "Close": 1543.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T10:35:00+05:30",
+      "Open": 1543.75,
+      "High": 1543.75,
+      "Low": 1543.75,
+      "Close": 1543.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T10:40:00+05:30",
+      "Open": 1543.75,
+      "High": 1543.75,
+      "Low": 1543.75,
+      "Close": 1543.75,
+      "Volume": 100,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T11:05:00+05:30",
+      "Open": 1543.75,
+      "High": 1543.75,
+      "Low": 1543.75,
+      "Close": 1543.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T11:10:00+05:30",
+      "Open": 1543.75,
+      "High": 1543.75,
+      "Low": 1543.75,
+      "Close": 1543.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T11:35:00+05:30",
+      "Open": 1543.75,
+      "High": 1543.75,
+      "Low": 1543.75,
+      "Close": 1543.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T12:15:00+05:30",
+      "Open": 1543.75,
+      "High": 1543.75,
+      "Low": 1543.75,
+      "Close": 1543.75,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T12:50:00+05:30",
+      "Open": 1543.75,
+      "High": 1598.9,
+      "Low": 1543.75,
+      "Close": 1598.9,
+      "Volume": 200,
+      "PricePercentageChange": 3.45
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T12:55:00+05:30",
+      "Open": 1598.95,
+      "High": 1700,
+      "Low": 1598.95,
+      "Close": 1700,
+      "Volume": 2000,
+      "PricePercentageChange": 5.95
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T13:20:00+05:30",
+      "Open": 1700,
+      "High": 1700,
+      "Low": 1700,
+      "Close": 1700,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T13:30:00+05:30",
+      "Open": 1700,
+      "High": 1700,
+      "Low": 1700,
+      "Close": 1700,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T13:35:00+05:30",
+      "Open": 1700,
+      "High": 1700,
+      "Low": 1700,
+      "Close": 1700,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T14:20:00+05:30",
+      "Open": 1700,
+      "High": 1700,
+      "Low": 1700,
+      "Close": 1700,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T14:40:00+05:30",
+      "Open": 1700,
+      "High": 1700,
+      "Low": 1600,
+      "Close": 1600,
+      "Volume": 100,
+      "PricePercentageChange": -6.25
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T14:45:00+05:30",
+      "Open": 1600,
+      "High": 1600,
+      "Low": 1600,
+      "Close": 1600,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T14:50:00+05:30",
+      "Open": 1600,
+      "High": 1600,
+      "Low": 1600,
+      "Close": 1600,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T14:55:00+05:30",
+      "Open": 1600,
+      "High": 1600,
+      "Low": 1600,
+      "Close": 1600,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T15:10:00+05:30",
+      "Open": 1600,
+      "High": 1600,
+      "Low": 1600,
+      "Close": 1600,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T15:15:00+05:30",
+      "Open": 1600,
+      "High": 1600,
+      "Low": 1600,
+      "Close": 1600,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T15:20:00+05:30",
+      "Open": 1600,
+      "High": 1700,
+      "Low": 1600,
+      "Close": 1700,
+      "Volume": 100,
+      "PricePercentageChange": 5.88
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-12T15:25:00+05:30",
+      "Open": 1700,
+      "High": 1700,
+      "Low": 1700,
+      "Close": 1700,
+      "Volume": 100,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T11:10:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 4.23
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T11:15:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 500,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T11:50:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T11:55:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T12:15:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T12:35:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T12:40:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T12:45:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T12:50:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T13:00:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T13:20:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T13:25:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T14:15:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T14:25:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T14:30:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T14:35:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T14:50:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T14:55:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-13T15:15:00+05:30",
+      "Open": 1775,
+      "High": 1775,
+      "Low": 1775,
+      "Close": 1775,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-16T11:10:00+05:30",
+      "Open": 1826,
+      "High": 1827,
+      "Low": 1825,
+      "Close": 1827,
+      "Volume": 1500,
+      "PricePercentageChange": 2.85
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-16T11:15:00+05:30",
+      "Open": 1827,
+      "High": 1827,
+      "Low": 1827,
+      "Close": 1827,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-16T11:25:00+05:30",
+      "Open": 1827,
+      "High": 1827,
+      "Low": 1827,
+      "Close": 1827,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-16T11:30:00+05:30",
+      "Open": 1827,
+      "High": 1827,
+      "Low": 1827,
+      "Close": 1827,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-16T11:35:00+05:30",
+      "Open": 1827,
+      "High": 1827,
+      "Low": 1827,
+      "Close": 1827,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-16T11:55:00+05:30",
+      "Open": 1827,
+      "High": 1827,
+      "Low": 1827,
+      "Close": 1827,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-16T12:20:00+05:30",
+      "Open": 1827,
+      "High": 1827,
+      "Low": 1827,
+      "Close": 1827,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-16T13:15:00+05:30",
+      "Open": 1827,
+      "High": 1827,
+      "Low": 1827,
+      "Close": 1827,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-16T13:25:00+05:30",
+      "Open": 1827,
+      "High": 1827,
+      "Low": 1827,
+      "Close": 1827,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-16T14:25:00+05:30",
+      "Open": 1827,
+      "High": 1827,
+      "Low": 1827,
+      "Close": 1827,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-17T15:15:00+05:30",
+      "Open": 1840,
+      "High": 1840,
+      "Low": 1840,
+      "Close": 1840,
+      "Volume": 500,
+      "PricePercentageChange": 0.71
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-17T15:20:00+05:30",
+      "Open": 1840,
+      "High": 1840,
+      "Low": 1840,
+      "Close": 1840,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-30T14:45:00+05:30",
+      "Open": 1900,
+      "High": 1900,
+      "Low": 1900,
+      "Close": 1900,
+      "Volume": 0,
+      "PricePercentageChange": 3.16
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-06-30T14:50:00+05:30",
+      "Open": 1900,
+      "High": 1900,
+      "Low": 1900,
+      "Close": 1900,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-02T15:20:00+05:30",
+      "Open": 1950,
+      "High": 1952,
+      "Low": 1950,
+      "Close": 1952,
+      "Volume": 1500,
+      "PricePercentageChange": 2.66
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-03T13:40:00+05:30",
+      "Open": 1960,
+      "High": 1963,
+      "Low": 1960,
+      "Close": 1963,
+      "Volume": 2500,
+      "PricePercentageChange": 0.56
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-03T14:05:00+05:30",
+      "Open": 1963,
+      "High": 1963,
+      "Low": 1963,
+      "Close": 1963,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-03T14:25:00+05:30",
+      "Open": 1963,
+      "High": 1963,
+      "Low": 1963,
+      "Close": 1963,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-03T14:30:00+05:30",
+      "Open": 1963,
+      "High": 1963,
+      "Low": 1963,
+      "Close": 1963,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-03T15:10:00+05:30",
+      "Open": 1963,
+      "High": 1963,
+      "Low": 1963,
+      "Close": 1963,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-04T13:00:00+05:30",
+      "Open": 1950,
+      "High": 1951,
+      "Low": 1950,
+      "Close": 1951,
+      "Volume": 1000,
+      "PricePercentageChange": -0.62
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-04T13:25:00+05:30",
+      "Open": 1951,
+      "High": 1951,
+      "Low": 1951,
+      "Close": 1951,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-04T14:05:00+05:30",
+      "Open": 1951,
+      "High": 1951,
+      "Low": 1951,
+      "Close": 1951,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-04T14:30:00+05:30",
+      "Open": 1951,
+      "High": 1951,
+      "Low": 1951,
+      "Close": 1951,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-08T11:15:00+05:30",
+      "Open": 1950,
+      "High": 1950,
+      "Low": 1950,
+      "Close": 1950,
+      "Volume": 0,
+      "PricePercentageChange": -0.05
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-08T12:20:00+05:30",
+      "Open": 1950,
+      "High": 1950,
+      "Low": 1950,
+      "Close": 1950,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-08T13:25:00+05:30",
+      "Open": 1950,
+      "High": 1950,
+      "Low": 1950,
+      "Close": 1950,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-08T14:30:00+05:30",
+      "Open": 1950,
+      "High": 1950,
+      "Low": 1950,
+      "Close": 1950,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-09T14:05:00+05:30",
+      "Open": 1970,
+      "High": 1971,
+      "Low": 1970,
+      "Close": 1971,
+      "Volume": 600,
+      "PricePercentageChange": 1.07
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-09T14:30:00+05:30",
+      "Open": 1971,
+      "High": 1971,
+      "Low": 1971,
+      "Close": 1971,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-22T13:30:00+05:30",
+      "Open": 1980,
+      "High": 1980,
+      "Low": 1980,
+      "Close": 1980,
+      "Volume": 100,
+      "PricePercentageChange": 0.45
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-22T13:40:00+05:30",
+      "Open": 1980,
+      "High": 1980,
+      "Low": 1980,
+      "Close": 1980,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-22T13:50:00+05:30",
+      "Open": 1980,
+      "High": 1980,
+      "Low": 1980,
+      "Close": 1980,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-22T14:20:00+05:30",
+      "Open": 1980,
+      "High": 1980,
+      "Low": 1980,
+      "Close": 1980,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-22T14:25:00+05:30",
+      "Open": 1980,
+      "High": 1980,
+      "Low": 1980,
+      "Close": 1980,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-22T14:30:00+05:30",
+      "Open": 1980,
+      "High": 1980,
+      "Low": 1980,
+      "Close": 1980,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-07-22T14:40:00+05:30",
+      "Open": 1980,
+      "High": 1980,
+      "Low": 1980,
+      "Close": 1980,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-12T14:25:00+05:30",
+      "Open": 1960,
+      "High": 1962,
+      "Low": 1960,
+      "Close": 1962,
+      "Volume": 2500,
+      "PricePercentageChange": -0.92
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-12T14:30:00+05:30",
+      "Open": 1962,
+      "High": 1962,
+      "Low": 1962,
+      "Close": 1962,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-12T15:10:00+05:30",
+      "Open": 1962,
+      "High": 1962,
+      "Low": 1962,
+      "Close": 1962,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-13T09:45:00+05:30",
+      "Open": 1950,
+      "High": 1950,
+      "Low": 1950,
+      "Close": 1950,
+      "Volume": 0,
+      "PricePercentageChange": -0.62
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-13T10:15:00+05:30",
+      "Open": 1950,
+      "High": 1950,
+      "Low": 1950,
+      "Close": 1950,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-13T11:10:00+05:30",
+      "Open": 1950,
+      "High": 1950,
+      "Low": 1950,
+      "Close": 1950,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-13T11:20:00+05:30",
+      "Open": 1950,
+      "High": 1950,
+      "Low": 1950,
+      "Close": 1950,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-13T12:20:00+05:30",
+      "Open": 1950,
+      "High": 1950,
+      "Low": 1950,
+      "Close": 1950,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-13T13:25:00+05:30",
+      "Open": 1950,
+      "High": 1950,
+      "Low": 1950,
+      "Close": 1950,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-13T14:30:00+05:30",
+      "Open": 1950,
+      "High": 1950,
+      "Low": 1950,
+      "Close": 1950,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-13T15:05:00+05:30",
+      "Open": 1950,
+      "High": 1950,
+      "Low": 1950,
+      "Close": 1950,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-13T15:15:00+05:30",
+      "Open": 1950,
+      "High": 1950,
+      "Low": 1870,
+      "Close": 1870,
+      "Volume": 100,
+      "PricePercentageChange": -4.28
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-14T15:00:00+05:30",
+      "Open": 1780,
+      "High": 1780,
+      "Low": 1780,
+      "Close": 1780,
+      "Volume": 0,
+      "PricePercentageChange": -5.06
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-18T15:20:00+05:30",
+      "Open": 1700,
+      "High": 1700,
+      "Low": 1700,
+      "Close": 1700,
+      "Volume": 0,
+      "PricePercentageChange": -4.71
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-25T11:15:00+05:30",
+      "Open": 1740,
+      "High": 1740,
+      "Low": 1740,
+      "Close": 1740,
+      "Volume": 0,
+      "PricePercentageChange": 2.30
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-25T12:20:00+05:30",
+      "Open": 1740,
+      "High": 1740,
+      "Low": 1740,
+      "Close": 1740,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-25T12:55:00+05:30",
+      "Open": 1740,
+      "High": 1740,
+      "Low": 1740,
+      "Close": 1740,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-25T13:00:00+05:30",
+      "Open": 1740,
+      "High": 1740,
+      "Low": 1740,
+      "Close": 1740,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-25T13:25:00+05:30",
+      "Open": 1740,
+      "High": 1740,
+      "Low": 1740,
+      "Close": 1740,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-25T14:30:00+05:30",
+      "Open": 1740,
+      "High": 1740,
+      "Low": 1740,
+      "Close": 1740,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-25T15:05:00+05:30",
+      "Open": 1630,
+      "High": 1630,
+      "Low": 1630,
+      "Close": 1630,
+      "Volume": 200,
+      "PricePercentageChange": -6.75
+    },
+    {
+      "stockName": "FOCE INDIA",
+      "TimeStamp": "2025-08-26T15:05:00+05:30",
+      "Open": 1560,
+      "High": 1560,
+      "Low": 1560,
+      "Close": 1560,
+      "Volume": 0,
+      "PricePercentageChange": -4.49
+    }
+  ]
+}

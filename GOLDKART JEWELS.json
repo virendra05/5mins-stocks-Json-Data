@@ -1,0 +1,735 @@
+{
+  "stockName": "GOLDKART JEWELS",
+  "candles": [
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-06-20T13:15:00+05:30",
+      "Open": 210,
+      "High": 210,
+      "Low": 210,
+      "Close": 210,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-06-20T13:20:00+05:30",
+      "Open": 210,
+      "High": 210,
+      "Low": 210,
+      "Close": 210,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-06-20T13:25:00+05:30",
+      "Open": 213,
+      "High": 213,
+      "Low": 213,
+      "Close": 213,
+      "Volume": 625,
+      "PricePercentageChange": 1.41
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-06-20T14:30:00+05:30",
+      "Open": 213,
+      "High": 213,
+      "Low": 213,
+      "Close": 213,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-06-20T15:00:00+05:30",
+      "Open": 213,
+      "High": 213,
+      "Low": 213,
+      "Close": 213,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-07-02T14:20:00+05:30",
+      "Open": 213,
+      "High": 213,
+      "Low": 213,
+      "Close": 213,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-07-02T14:30:00+05:30",
+      "Open": 213,
+      "High": 213,
+      "Low": 213,
+      "Close": 213,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-07-14T13:00:00+05:30",
+      "Open": 213,
+      "High": 213,
+      "Low": 213,
+      "Close": 213,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-07-14T13:50:00+05:30",
+      "Open": 213,
+      "High": 213,
+      "Low": 213,
+      "Close": 213,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-07-14T14:55:00+05:30",
+      "Open": 213,
+      "High": 213,
+      "Low": 213,
+      "Close": 213,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-07-14T15:10:00+05:30",
+      "Open": 213,
+      "High": 213,
+      "Low": 213,
+      "Close": 213,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-07-17T14:50:00+05:30",
+      "Open": 202.35,
+      "High": 202.35,
+      "Low": 202.35,
+      "Close": 202.35,
+      "Volume": 0,
+      "PricePercentageChange": -5.26
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-07-17T15:10:00+05:30",
+      "Open": 202.35,
+      "High": 202.35,
+      "Low": 202.35,
+      "Close": 202.35,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-07-17T15:15:00+05:30",
+      "Open": 202.35,
+      "High": 202.35,
+      "Low": 202.35,
+      "Close": 202.35,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-06T15:00:00+05:30",
+      "Open": 205,
+      "High": 206,
+      "Low": 204.9,
+      "Close": 204.9,
+      "Volume": 625,
+      "PricePercentageChange": 1.24
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-06T15:05:00+05:30",
+      "Open": 204.9,
+      "High": 204.9,
+      "Low": 204.9,
+      "Close": 204.9,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-07T14:50:00+05:30",
+      "Open": 204.9,
+      "High": 205,
+      "Low": 204.5,
+      "Close": 204.5,
+      "Volume": 625,
+      "PricePercentageChange": -0.20
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-07T15:00:00+05:30",
+      "Open": 204.5,
+      "High": 204.5,
+      "Low": 204.5,
+      "Close": 204.5,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-11T13:45:00+05:30",
+      "Open": 205.05,
+      "High": 205.05,
+      "Low": 205.05,
+      "Close": 205.05,
+      "Volume": 0,
+      "PricePercentageChange": 0.27
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-11T14:30:00+05:30",
+      "Open": 205.05,
+      "High": 205.05,
+      "Low": 205.05,
+      "Close": 205.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-11T14:45:00+05:30",
+      "Open": 205.05,
+      "High": 205.05,
+      "Low": 205.05,
+      "Close": 205.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-11T15:00:00+05:30",
+      "Open": 205.05,
+      "High": 205.05,
+      "Low": 205,
+      "Close": 205,
+      "Volume": 39375,
+      "PricePercentageChange": -0.02
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-12T13:25:00+05:30",
+      "Open": 200.5,
+      "High": 200.5,
+      "Low": 200.05,
+      "Close": 200.05,
+      "Volume": 625,
+      "PricePercentageChange": -2.47
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-12T13:40:00+05:30",
+      "Open": 200.05,
+      "High": 200.05,
+      "Low": 200.05,
+      "Close": 200.05,
+      "Volume": 1250,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-12T13:45:00+05:30",
+      "Open": 200.05,
+      "High": 200.05,
+      "Low": 200.05,
+      "Close": 200.05,
+      "Volume": 1250,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-12T13:55:00+05:30",
+      "Open": 200.05,
+      "High": 200.05,
+      "Low": 200.05,
+      "Close": 200.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-12T14:20:00+05:30",
+      "Open": 210,
+      "High": 210,
+      "Low": 210,
+      "Close": 210,
+      "Volume": 1250,
+      "PricePercentageChange": 4.74
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-12T14:30:00+05:30",
+      "Open": 210,
+      "High": 210,
+      "Low": 210,
+      "Close": 210,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-12T15:00:00+05:30",
+      "Open": 210,
+      "High": 215,
+      "Low": 210,
+      "Close": 215,
+      "Volume": 625,
+      "PricePercentageChange": 2.33
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-12T15:15:00+05:30",
+      "Open": 215,
+      "High": 215,
+      "Low": 215,
+      "Close": 215,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-12T15:20:00+05:30",
+      "Open": 200.05,
+      "High": 200.05,
+      "Low": 200.05,
+      "Close": 200.05,
+      "Volume": 7500,
+      "PricePercentageChange": -7.47
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-12T15:25:00+05:30",
+      "Open": 200.05,
+      "High": 200.05,
+      "Low": 200.05,
+      "Close": 200.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-13T12:55:00+05:30",
+      "Open": 200.05,
+      "High": 200.05,
+      "Low": 200.05,
+      "Close": 200.05,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-13T13:10:00+05:30",
+      "Open": 200.05,
+      "High": 209,
+      "Low": 200.05,
+      "Close": 209,
+      "Volume": 2500,
+      "PricePercentageChange": 4.28
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-13T13:20:00+05:30",
+      "Open": 209,
+      "High": 209,
+      "Low": 209,
+      "Close": 209,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-13T13:25:00+05:30",
+      "Open": 209,
+      "High": 209,
+      "Low": 209,
+      "Close": 209,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-13T14:00:00+05:30",
+      "Open": 209,
+      "High": 209,
+      "Low": 209,
+      "Close": 209,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-13T14:15:00+05:30",
+      "Open": 210,
+      "High": 210,
+      "Low": 210,
+      "Close": 210,
+      "Volume": 1875,
+      "PricePercentageChange": 0.48
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-13T14:20:00+05:30",
+      "Open": 204,
+      "High": 204,
+      "Low": 204,
+      "Close": 204,
+      "Volume": 625,
+      "PricePercentageChange": -2.94
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-13T14:30:00+05:30",
+      "Open": 204,
+      "High": 204,
+      "Low": 204,
+      "Close": 204,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-13T14:35:00+05:30",
+      "Open": 204,
+      "High": 204,
+      "Low": 204,
+      "Close": 204,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-13T14:45:00+05:30",
+      "Open": 204,
+      "High": 204,
+      "Low": 204,
+      "Close": 204,
+      "Volume": 625,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-14T13:05:00+05:30",
+      "Open": 209.7,
+      "High": 209.7,
+      "Low": 209.7,
+      "Close": 209.7,
+      "Volume": 625,
+      "PricePercentageChange": 2.72
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-14T13:25:00+05:30",
+      "Open": 209.7,
+      "High": 209.7,
+      "Low": 209.7,
+      "Close": 209.7,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-14T13:30:00+05:30",
+      "Open": 209.7,
+      "High": 209.7,
+      "Low": 209.7,
+      "Close": 209.7,
+      "Volume": 1250,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-14T13:40:00+05:30",
+      "Open": 209.7,
+      "High": 209.7,
+      "Low": 209.7,
+      "Close": 209.7,
+      "Volume": 625,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-14T13:55:00+05:30",
+      "Open": 209.7,
+      "High": 209.7,
+      "Low": 209.7,
+      "Close": 209.7,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-14T14:30:00+05:30",
+      "Open": 209.7,
+      "High": 209.7,
+      "Low": 207.9,
+      "Close": 207.9,
+      "Volume": 1250,
+      "PricePercentageChange": -0.87
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-14T14:35:00+05:30",
+      "Open": 209.7,
+      "High": 209.7,
+      "Low": 209.7,
+      "Close": 209.7,
+      "Volume": 1875,
+      "PricePercentageChange": 0.86
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-14T14:45:00+05:30",
+      "Open": 209.7,
+      "High": 209.7,
+      "Low": 209.7,
+      "Close": 209.7,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-14T15:15:00+05:30",
+      "Open": 209.7,
+      "High": 209.7,
+      "Low": 209.7,
+      "Close": 209.7,
+      "Volume": 3750,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-14T15:20:00+05:30",
+      "Open": 210,
+      "High": 210,
+      "Low": 210,
+      "Close": 210,
+      "Volume": 5000,
+      "PricePercentageChange": 0.14
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-22T13:55:00+05:30",
+      "Open": 220,
+      "High": 220,
+      "Low": 220,
+      "Close": 220,
+      "Volume": 0,
+      "PricePercentageChange": 4.55
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-22T14:30:00+05:30",
+      "Open": 220,
+      "High": 220,
+      "Low": 220,
+      "Close": 220,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-22T15:05:00+05:30",
+      "Open": 220,
+      "High": 220,
+      "Low": 220,
+      "Close": 220,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-22T15:10:00+05:30",
+      "Open": 220,
+      "High": 220,
+      "Low": 220,
+      "Close": 220,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-22T15:20:00+05:30",
+      "Open": 220,
+      "High": 220,
+      "Low": 220,
+      "Close": 220,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-25T09:20:00+05:30",
+      "Open": 231,
+      "High": 231,
+      "Low": 231,
+      "Close": 231,
+      "Volume": 0,
+      "PricePercentageChange": 4.76
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-25T09:25:00+05:30",
+      "Open": 231,
+      "High": 231,
+      "Low": 231,
+      "Close": 231,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-25T09:40:00+05:30",
+      "Open": 231,
+      "High": 231,
+      "Low": 231,
+      "Close": 231,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-25T09:55:00+05:30",
+      "Open": 231,
+      "High": 231,
+      "Low": 231,
+      "Close": 231,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-25T10:00:00+05:30",
+      "Open": 231,
+      "High": 231,
+      "Low": 231,
+      "Close": 231,
+      "Volume": 625,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-25T10:10:00+05:30",
+      "Open": 231,
+      "High": 231,
+      "Low": 231,
+      "Close": 231,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-25T10:25:00+05:30",
+      "Open": 231,
+      "High": 231,
+      "Low": 231,
+      "Close": 231,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-25T10:30:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 625,
+      "PricePercentageChange": -2.67
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-25T11:15:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-25T11:20:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-25T12:15:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-25T12:20:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-25T13:00:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-25T13:25:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-25T13:50:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    },
+    {
+      "stockName": "GOLDKART JEWELS",
+      "TimeStamp": "2025-08-25T14:30:00+05:30",
+      "Open": 225,
+      "High": 225,
+      "Low": 225,
+      "Close": 225,
+      "Volume": 0,
+      "PricePercentageChange": 0
+    }
+  ]
+}
